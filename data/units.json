@@ -4291,12 +4291,7 @@
       "4d-u7-等值分數",
       "6u-u2-分數除法"
     ],
-    "tools": [
-      {
-        "name": "快樂分分看",
-        "url": "../happy-division/index.html"
-      }
-    ],
+    "tools": [],
     "notes": "關鍵概念：n/n=1；從單位分數累加建立加法意義；同分母、不進位",
     "concepts": [
       {

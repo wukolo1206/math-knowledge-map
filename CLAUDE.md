@@ -2,9 +2,9 @@
 project: knowledge-map
 category: 學科工具集
 status: 開發中
-version: "互動教具全部接進地圖（24 單元）2026-12-23；前版四上 U6 登錄 tools 2026-11-07"
+version: "互動教具全部接進地圖（23 單元）2026-12-23；前版四上 U6 登錄 tools 2026-11-07"
 url: https://wukolo1206.github.io/math-knowledge-map/
-next_action: 確認 3d-u1 的快樂分分看連結是否放錯；四上 U5～U10 照 docs/單元回寫知識地圖流程.md 補學習表現與易錯影響；裁決 U3「對齊量角器」迷思證據等級；處理 sync-g4a 會清掉四上迷思的風險
+next_action: 四上 U5～U10 照 docs/單元回寫知識地圖流程.md 補學習表現與易錯影響；裁決 U3「對齊量角器」迷思證據等級；處理 sync-g4a 會清掉四上迷思的風險
 updated: 2026-12-23
 ---
 
