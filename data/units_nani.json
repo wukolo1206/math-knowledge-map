@@ -3542,15 +3542,52 @@
   "kx": [
    {
     "id": "4u-u9-分數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "假分數帶分數大小比較",
+      "假分數帶分數加法",
+      "假分數帶分數減法",
+      "分數的整數倍"
+     ],
+     "misconceptions": [
+      "C-FRAC-DENOM-OP"
+     ],
+     "tools": [
+      "https://teacherwu.xdai.tw/fraction/act3.html",
+      "https://teacherwu.xdai.tw/fraction/act3-steps.html",
+      "https://teacherwu.xdai.tw/fraction/act4.html",
+      "https://teacherwu.xdai.tw/fraction/calc.html",
+      "https://teacherwu.xdai.tw/fraction/bakery3d.html"
+     ]
+    }
    },
    {
     "id": "4d-u7-等值分數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "等值分數",
+      "簡單異分母分數大小比較",
+      "簡單異分母分數加減",
+      "分數和小數互換"
+     ],
+     "misconceptions": [],
+     "tools": [
+      "../equivalent-fractions/index.html",
+      "../fraction-add-subtract/index.html"
+     ]
+    }
    }
   ],
   "source": "南一115學年 4上教師手冊 p.119",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "等值分數",
+    "分數數線"
+   ]
+  ]
  },
  {
   "id": "nn-4a-u7",
@@ -3983,7 +4020,22 @@
   "kx": [
    {
     "id": "4u-u9-分數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "假分數與帶分數",
+      "假分數與帶分數互換"
+     ],
+     "misconceptions": [
+      "C-FRAC-MIXED-CONVERT",
+      "C-FRAC-UNIT-WHOLE",
+      "C-FRAC-TYPE-CLASSIFY"
+     ],
+     "tools": [
+      "https://teacherwu.xdai.tw/fraction/act1.html",
+      "https://teacherwu.xdai.tw/fraction/lab.html"
+     ]
+    }
    }
   ],
   "source": "南一115學年 4下教師手冊 p.51",

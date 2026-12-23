@@ -97,24 +97,67 @@ for e in src['edges']:
         other = b if c['in'] == e['from'] else a
         by[c['in']]['corrections'].append({'side': c['side'], 'original': c['original'], 'to': other['id']})
 
-# 概念銜接借用康軒；兩個概念在這個版本的先後和康軒相反時，記在 hide_relations，單元卡不顯示那一條
-owner = {}
+# 康軒一個單元在其他版本拆成兩個單元時，各單元只列自己有教的（依該版手冊的單元目標與活動名稱）。
+# 結果寫進 kx 的 skip（不教的項目）；沒列在這裡的單元照舊全列。
+F, E = '4u-u9-分數', '4d-u7-等值分數'
+TEACH = {
+    'hanlin': {'4上U4': {F: ['假分數與帶分數', '假分數與帶分數互換', '假分數帶分數大小比較'], E: ['分數數線']},
+               '4下U4': {F: ['假分數帶分數加法', '假分數帶分數減法', '分數的整數倍']}},
+    'nani': {'4上U6': {F: ['假分數與帶分數', '假分數與帶分數互換'], E: ['分數數線']},
+             '4下U3': {F: ['假分數帶分數大小比較', '假分數帶分數加法', '假分數帶分數減法', '分數的整數倍']}},
+}[PUB]
+_AS = ['假分數帶分數加法', '假分數帶分數減法']
+ABOUT = {  # 迷思 id、教具網址 → 跟哪些概念有關；ALL＝整個單元都適用
+    'C-FRAC-TYPE-CLASSIFY': ['假分數與帶分數'], 'C-FRAC-UNIT-WHOLE': ['假分數與帶分數'],
+    'C-FRAC-MIXED-CONVERT': ['假分數與帶分數互換'], 'C-FRAC-DENOM-OP': _AS,
+    'https://teacherwu.xdai.tw/fraction/': 'ALL',
+    'https://teacherwu.xdai.tw/fraction/act1.html': ['假分數與帶分數'],
+    'https://teacherwu.xdai.tw/fraction/act2.html': ['假分數與帶分數互換', '假分數帶分數大小比較'],
+    'https://teacherwu.xdai.tw/fraction/lab.html': ['假分數與帶分數', '假分數與帶分數互換'],
+    'https://teacherwu.xdai.tw/fraction/act3.html': _AS, 'https://teacherwu.xdai.tw/fraction/act3-steps.html': _AS,
+    'https://teacherwu.xdai.tw/fraction/calc.html': _AS, 'https://teacherwu.xdai.tw/fraction/bakery3d.html': _AS,
+    'https://teacherwu.xdai.tw/fraction/act4.html': ['分數的整數倍'],
+    '../equivalent-fractions/index.html': ['等值分數'], '../fraction-add-subtract/index.html': ['簡單異分母分數加減'],
+}
+kx_by = {k['id']: k for k in kx}
+for uid, per in TEACH.items():
+    for x in by[uid]['kx']:
+        if x['id'] not in per:
+            continue
+        k, taught = kx_by[x['id']], per[x['id']]
+        assert x['partial'] and set(taught) <= {c['name'] for c in k['concepts']}, (uid, x['id'])
+        no = lambda key: ABOUT[key] != 'ALL' and not set(ABOUT[key]) & set(taught)
+        x['skip'] = {'concepts': [c['name'] for c in k['concepts'] if c['name'] not in taught],
+                     'misconceptions': [m['id'] for m in k['misconceptions'] if no(m['id'])],
+                     'tools': [t['url'] for t in k['tools'] if no(t['url'])]}
+def skipped(x):
+    return x.get('skip', {}).get('concepts', [])
+# 康軒的每個概念，在這個版本至少要有一個單元列出來
 for k in kx:
-    for c in k.get('concepts') or []:
-        owner.setdefault(c['name'], set()).add(k['id'])
+    hit = [x for u in units for x in u['kx'] if x['id'] == k['id']]
+    assert not hit or all(any(c['name'] not in skipped(x) for x in hit) for c in k['concepts']), k['id']
+
+# 概念銜接借用康軒；兩個概念在這個版本的先後和康軒相反時，記在 hide_relations，單元卡不顯示那一條
 when = {}
 for u in units:
     for x in u['kx']:
-        when.setdefault(x['id'], []).append((u['grade'], u['semester'], u['unit_number']))
-kx_by = {k['id']: k for k in kx}
+        for c in kx_by[x['id']].get('concepts') or []:
+            if c['name'] not in skipped(x):
+                when.setdefault(c['name'], []).append((u['grade'], u['semester'], u['unit_number']))
 for u in units:
     hide = []
     for x in u['kx']:
         for r in kx_by[x['id']].get('concept_relations') or []:
-            f = [t for k in owner.get(r['from'], ()) for t in when.get(k, ())]
-            t = [t for k in owner.get(r['to'], ()) for t in when.get(k, ())]
+            f, t, me = when.get(r['from'], []), when.get(r['to'], []), (u['grade'], u['semester'], u['unit_number'])
             pair = [r['from'], r['to']]
-            if r['type'] in ('銜接', '後續', '先備') and f and t and min(f) > max(t) and pair not in hide:
+            late = r['type'] in ('銜接', '後續', '先備') and f and t and min(f) > max(t)
+            if 'skip' in x:
+                own = {c['name'] for c in kx_by[x['id']]['concepts']} - set(skipped(x))
+                if not own & {r['from'], r['to']}:
+                    continue  # 兩端都不是這個單元教的，網頁本來就不列
+            if 'skip' in x and f and t:  # 拆開的單元：以這張卡教的那個概念為準，另一個概念不能順序相反
+                late = late or (r['from'] in skipped(x) and min(f) > me) or (r['to'] in skipped(x) and max(t) < me)
+            if late and pair not in hide:
                 hide.append(pair)
     if hide:
         u['hide_relations'] = hide

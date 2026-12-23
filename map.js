@@ -152,10 +152,28 @@ function buildOtherStrandColors() {
 }
 
 // 內容（概念、迷思、教具）的來源單元：康軒是自己，其他版本是對應的康軒單元
+// kx 有 skip 時（康軒一個單元在這個版本拆成兩個），只留這個單元有教的
+function onlyTaught(k, skip) {
+  if (!skip) return k;
+  var names = (k.concepts || []).map(function(c) { return c.name; });
+  function taught(n) { return names.indexOf(n) !== -1 && skip.concepts.indexOf(n) === -1; }
+  var copy = Object.assign({}, k);
+  copy.concepts = (k.concepts || []).filter(function(c) { return taught(c.name); });
+  copy.misconceptions = (k.misconceptions || []).filter(function(m) { return skip.misconceptions.indexOf(m.id) === -1; });
+  copy.tools = k.tools.filter(function(t) { return skip.tools.indexOf(t.url) === -1; });
+  copy.concept_relations = (k.concept_relations || []).filter(function(r) {
+    return taught(r.from) || taught(r.to);
+  }).map(function(r) {
+    // 康軒在同一單元、這個版本分在不同單元的，改標成銜接
+    return r.type === '同單元' && !(taught(r.from) && taught(r.to)) ? Object.assign({}, r, { type: '銜接' }) : r;
+  });
+  return copy;
+}
 function contentSources(unit) {
   if (unit.publisher === undefined) return [{ unit: unit, partial: false }];
   return (unit.kx || []).map(function(x) {
-    return { unit: pubUnitById('kangxuan', x.id), partial: !!x.partial };
+    var k = pubUnitById('kangxuan', x.id);
+    return { unit: k && onlyTaught(k, x.skip), partial: !!x.partial, picked: !!x.skip };
   }).filter(function(s) { return s.unit; });
 }
 function hasTools(unit) {
@@ -802,7 +820,7 @@ function renderCard(unit, selectedId) {
       var html = render(s.unit);
       if (!html || !isOther) return html;
       return '<div class="borrowed-from">取自康軒 ' + gradeLabel(s.unit.grade, s.unit.semester) + '第' + s.unit.unit_number +
-        '單元「' + s.unit.title + '」' + (s.partial ? '<span class="cross-partial">部分內容相同</span>' : '') + '</div>' + html;
+        '單元「' + s.unit.title + '」' + (s.partial ? '<span class="cross-partial">' + (s.picked ? '只列這個單元有教的' : '部分內容相同') + '</span>' : '') + '</div>' + html;
     }).join('');
   }
   function sourceNote(note, style) {
