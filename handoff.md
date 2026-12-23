@@ -12,6 +12,7 @@
 
 ## 注意事項
 新教具用 `scripts/register_tools.py` 登錄；不可重跑 `sync-g4a-concepts.js`。
+收工時工作區有另一個 session 進行中的翰林單元改動（`index.html`、`map.js`、`.bak`、`data/units_hanlin.json`、`scripts/build_units_hanlin.py`），本 session 未 commit、未 push，由該 session 收尾。
 
 ---
 
