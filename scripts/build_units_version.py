@@ -99,14 +99,66 @@ for e in src['edges']:
 
 # 康軒一個單元在其他版本拆成兩個單元時，各單元只列自己有教的（依該版手冊的單元目標與活動名稱）。
 # 結果寫進 kx 的 skip（不教的項目）；沒列在這裡的單元照舊全列。
-F, E = '4u-u9-分數', '4d-u7-等值分數'
+# 格式：各版單元 → 康軒單元 → 有教的概念。名稱後加「?」＝手冊的目標與活動名稱沒寫到，仍列出並標「待確認」。
 TEACH = {
-    'hanlin': {'4上U4': {F: ['假分數與帶分數', '假分數與帶分數互換', '假分數帶分數大小比較'], E: ['分數數線']},
-               '4下U4': {F: ['假分數帶分數加法', '假分數帶分數減法', '分數的整數倍']}},
-    'nani': {'4上U6': {F: ['假分數與帶分數', '假分數與帶分數互換'], E: ['分數數線']},
-             '4下U3': {F: ['假分數帶分數大小比較', '假分數帶分數加法', '假分數帶分數減法', '分數的整數倍']}},
+    'hanlin': {
+        '1下U5': {'1d-u3': '形狀大小一樣的圖形 排圖形'},
+        '1下U9': {'1d-u3': '分類活動 做紀錄和統計表'},
+        '2上U5': {'2u-u10': '容量直接比較 容量間接比較'},
+        '2下U2': {'2u-u10': '重量直接比較 重量間接比較 重量遞移律'},
+        '3上U1': {'3u-u1': '10000以內的數 使用錢幣表示大數 10000以內數的大小比較'},
+        '3上U3': {'3u-u1': '整數數線'},
+        '3上U4': {'3u-u4': '二位數乘以一位數 三位數乘以一位數 乘法估算'},
+        '3下U1': {'3d-u2': '二位數除以一位數 三位數除以一位數'},
+        '3下U3': {'3u-u4': '連乘的兩步驟問題', '3d-u2': '加與除的兩步驟問題 減與除的兩步驟問題'},
+        '4上U2': {'4d-u1': '三四位數乘以三位數? 末幾位為0的乘法'},  # 手冊只寫一、二位數乘以三位數
+        '4上U4': {'4u-u9': '假分數與帶分數 假分數與帶分數互換 假分數帶分數大小比較', '4d-u7': '分數數線'},
+        '4上U6': {'4d-u1': '三四位數除以三位數 末幾位為0的除法'},
+        '4上U8': {'4u-u8': '加減兩步驟併式 乘除兩步驟併式 加減與乘的併式 加減與除的併式'},
+        '4下U2': {'4u-u8': '加減兩步驟併式 乘除兩步驟併式 加減與乘的併式 加減與除的併式 整數四則混合計算約定'},
+        '4下U4': {'4u-u9': '假分數帶分數加法 假分數帶分數減法 分數的整數倍'},
+        '5上U1': {'5d-u5': '折線圖'},
+        '5上U2': {'5u-u2': '整除? 因數', '5u-u3': '倍數 判別2、5、10的倍數?'},
+        '5上U3': {'5u-u5': '多邊形 三角形的邊長關係 三角形和四邊形的內角和'},
+        '5上U4': {'5u-u2': '公因數和最大公因數', '5u-u3': '公倍數和最小公倍數'},
+        '5上U7': {'5u-u4': '擴分 約分 通分 異分母分數大小比較'},
+        '5上U9': {'5u-u4': '整數相除之分數表示', '5d-u2': '整數乘分數'},
+        '5上U10': {'5u-u5': '扇形與圓心角'},
+        '5下U1': {'5d-u5': '億以上的數 數的十進位結構'},
+        '6上U8': {'6d-u5': '和差問題 組合問題'},
+        '6下U3': {'6d-u2': '平均速率問題 相離和相遇問題?'},
+        '6下U5': {'6d-u5': '年齡問題 雞兔問題', '6d-u2': '追趕問題 流水問題'},
+    },
+    'nani': {
+        '1上U7': {'1u-u5': '堆疊與分類 認識平面圖形', '1d-u3': '排圖形 分類活動'},
+        '1下U5': {'1u-u5': '做造型', '1d-u3': '形狀大小一樣的圖形 排圖形'},
+        '1下U9': {'1d-u3': '分類活動 做紀錄和統計表'},
+        '2上U5': {'2u-u10': '容量直接比較 容量間接比較'},
+        '2下U6': {'2u-u10': '重量直接比較 重量間接比較 重量遞移律'},
+        '3上U3': {'3u-u4': '二位數乘以一位數 三位數乘以一位數 乘法估算'},
+        '3下U1': {'3d-u2': '二位數除以一位數 三位數除以一位數'},
+        '3下U4': {'3u-u4': '連乘的兩步驟問題', '3d-u2': '加與除的兩步驟問題 減與除的兩步驟問題'},
+        '4上U4': {'4u-u4': '四位數除以一位數 二位數除以二位數 三位數除以二位數'},
+        '4上U6': {'4u-u9': '假分數與帶分數 假分數與帶分數互換', '4d-u7': '分數數線'},
+        '4下U1': {'4u-u4': '四位數除以二位數'},
+        '4下U3': {'4u-u9': '假分數帶分數大小比較 假分數帶分數加法 假分數帶分數減法 分數的整數倍'},
+        '5上U1': {'5d-u5': '折線圖'},
+        '5上U3': {'5u-u5': '多邊形 三角形的邊長關係 三角形和四邊形的內角和'},
+        '5上U10': {'5u-u10': '面與面的關係 柱體和錐體的展開圖'},  # 只到正方體、長方體
+        '5下U2': {'5d-u5': '億以上的數 數的十進位結構'},
+        '5下U4': {'5u-u5': '扇形與圓心角'},
+        '6上U4': {'6u-u6': '圓周長公式 認識圓周率', '6u-u7': '圓面積公式'},
+        '6上U6': {'6u-u6': '扇形周長', '6u-u7': '扇形面積'},
+        '6上U7': {'6d-u2': ''},  # 手冊逐節目標只有速率意義、換算與速率＝距離÷時間的應用
+        '6上U8': {'6d-u5': '組合問題'},
+        '6下U5': {'6d-u5': '年齡問題 雞兔問題', '6d-u2': '追趕問題 流水問題'},
+    },
 }[PUB]
+# 手冊逐節目標都沒有的概念：這個版本哪個單元都不列（南一手冊摘錄可逐節查；翰林只有單元目標，不能這樣斷定）
+NOT_TAUGHT = {'hanlin': set(), 'nani': {'平均速率問題', '相離和相遇問題', '和差問題'}}[PUB]
 _AS = ['假分數帶分數加法', '假分數帶分數減法']
+_DIV3 = ['二位數除以一位數', '三位數除以一位數']
+_OP, _DB = 'https://teacherwu.xdai.tw/order-of-ops/', 'https://teacherwu.xdai.tw/division/'
 ABOUT = {  # 迷思 id、教具網址 → 跟哪些概念有關；ALL＝整個單元都適用
     'C-FRAC-TYPE-CLASSIFY': ['假分數與帶分數'], 'C-FRAC-UNIT-WHOLE': ['假分數與帶分數'],
     'C-FRAC-MIXED-CONVERT': ['假分數與帶分數互換'], 'C-FRAC-DENOM-OP': _AS,
@@ -117,25 +169,44 @@ ABOUT = {  # 迷思 id、教具網址 → 跟哪些概念有關；ALL＝整個�
     'https://teacherwu.xdai.tw/fraction/act3.html': _AS, 'https://teacherwu.xdai.tw/fraction/act3-steps.html': _AS,
     'https://teacherwu.xdai.tw/fraction/calc.html': _AS, 'https://teacherwu.xdai.tw/fraction/bakery3d.html': _AS,
     'https://teacherwu.xdai.tw/fraction/act4.html': ['分數的整數倍'],
+    'C-DIVISION-PLACE-VALUE-MISALIGN': _DIV3, '../happy-division/index.html': _DIV3, '../unit7-game/machine.html': _DIV3,
+    'C-ARITH-ORDER-MULDIV': ['整數四則混合計算約定'], 'C-ARITH-ORDER-LEFT': ['乘除兩步驟併式', '整數四則混合計算約定'],
+    'C-ARITH-ADDSUB-REGROUP': ['加減兩步驟併式'],
+    _OP: 'ALL', _OP + 'explore1.html': ['加減兩步驟併式'], _OP + 'addsub.html': ['加減兩步驟併式'],
+    _OP + 'explore2.html': ['乘除兩步驟併式'], _OP + 'muldiv.html': ['乘除兩步驟併式'],
+    _OP + 'explore3.html': ['加減與乘的併式'], _OP + 'addmul.html': ['加減與乘的併式'],
+    _OP + 'explore4.html': ['加減與除的併式'], _OP + 'factory4.html': ['加減與除的併式'], _OP + 'adddiv.html': ['加減與除的併式'],
+    _OP + 'mixed.html': ['整數四則混合計算約定'],
+    'C-DIV-QUOTIENT-PLACE': 'ALL', 'C-DIV-INVERSE-REMAINDER': 'ALL', 'C-DIV-QUOTIENT-ZERO': 'ALL', 'C-DIV-REMAINDER-NOT-LESS': 'ALL',
+    'C-DIV-HALVE-ALL': 'ALL', 'C-DIV-REVERSED-SMALL': ['二位數除以二位數'],
+    _DB: 'ALL', 'https://teacherwu.xdai.tw/wordproblem-4a-div/': 'ALL', _DB + 'act1.html': ['四位數除以一位數'],
+    _DB + 'act2.html': ['二位數除以二位數'], _DB + 'act3.html': ['三位數除以二位數'], _DB + 'act4.html': ['四位數除以二位數'],
+    'https://teacherwu.xdai.tw/solid/': 'ALL',
     '../equivalent-fractions/index.html': ['等值分數'], '../fraction-add-subtract/index.html': ['簡單異分母分數加減'],
 }
 kx_by = {k['id']: k for k in kx}
 for uid, per in TEACH.items():
+    full = {kid: next(k for k in kx_by if k.startswith(kid + '-')) for kid in per}
+    assert set(full.values()) <= {x['id'] for x in by[uid]['kx']}, uid
     for x in by[uid]['kx']:
-        if x['id'] not in per:
+        kid = next((a for a, b in full.items() if b == x['id']), None)
+        if kid is None:
             continue
-        k, taught = kx_by[x['id']], per[x['id']]
-        assert x['partial'] and set(taught) <= {c['name'] for c in k['concepts']}, (uid, x['id'])
+        k, marks = kx_by[x['id']], per[kid].split()
+        taught = [n.rstrip('?') for n in marks]
+        assert set(taught) <= {c['name'] for c in k['concepts']}, (uid, x['id'])
         no = lambda key: ABOUT[key] != 'ALL' and not set(ABOUT[key]) & set(taught)
         x['skip'] = {'concepts': [c['name'] for c in k['concepts'] if c['name'] not in taught],
                      'misconceptions': [m['id'] for m in k['misconceptions'] if no(m['id'])],
                      'tools': [t['url'] for t in k['tools'] if no(t['url'])]}
+        if any(n.endswith('?') for n in marks):
+            x['skip']['unsure'] = [n.rstrip('?') for n in marks if n.endswith('?')]
 def skipped(x):
     return x.get('skip', {}).get('concepts', [])
 # 康軒的每個概念，在這個版本至少要有一個單元列出來
 for k in kx:
     hit = [x for u in units for x in u['kx'] if x['id'] == k['id']]
-    assert not hit or all(any(c['name'] not in skipped(x) for x in hit) for c in k['concepts']), k['id']
+    assert not hit or all(any(c['name'] not in skipped(x) for x in hit) for c in k['concepts'] if c['name'] not in NOT_TAUGHT), k['id']
 
 # 概念銜接借用康軒；兩個概念在這個版本的先後和康軒相反時，記在 hide_relations，單元卡不顯示那一條
 when = {}
@@ -157,6 +228,7 @@ for u in units:
                     continue  # 兩端都不是這個單元教的，網頁本來就不列
             if 'skip' in x and f and t:  # 拆開的單元：以這張卡教的那個概念為準，另一個概念不能順序相反
                 late = late or (r['from'] in skipped(x) and min(f) > me) or (r['to'] in skipped(x) and max(t) < me)
+            late = late or bool({r['from'], r['to']} & NOT_TAUGHT)  # 這個版本沒教的概念，銜接也不列
             if late and pair not in hide:
                 hide.append(pair)
     if hide:

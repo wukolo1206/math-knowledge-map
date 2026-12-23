@@ -728,7 +728,15 @@
   "kx": [
    {
     "id": "1d-u3-圖形與分類",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "分類活動",
+      "做紀錄和統計表"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 1下教師手冊 p.53",
@@ -915,7 +923,15 @@
   "kx": [
    {
     "id": "1d-u3-圖形與分類",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "形狀大小一樣的圖形",
+      "排圖形"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 1下教師手冊 p.85",
@@ -1190,7 +1206,16 @@
   "kx": [
    {
     "id": "2u-u10-容量與重量",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "重量直接比較",
+      "重量間接比較",
+      "重量遞移律"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 2上教師手冊 p.57",
@@ -1552,7 +1577,15 @@
   "kx": [
    {
     "id": "2u-u10-容量與重量",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "容量直接比較",
+      "容量間接比較"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 2下教師手冊 p.35",
@@ -2026,7 +2059,14 @@
   "kx": [
    {
     "id": "3u-u1-10000以內的數",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "整數數線"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 3上教師手冊 p.29",
@@ -2144,7 +2184,16 @@
    },
    {
     "id": "3u-u1-10000以內的數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "10000以內的數",
+      "使用錢幣表示大數",
+      "10000以內數的大小比較"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 3上教師手冊 p.43",
@@ -2203,7 +2252,14 @@
   "kx": [
    {
     "id": "3u-u4-乘法",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "連乘的兩步驟問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 3上教師手冊 p.53",
@@ -2522,7 +2578,15 @@
   "kx": [
    {
     "id": "3d-u2-除法",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "加與除的兩步驟問題",
+      "減與除的兩步驟問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 3下教師手冊 p.29",
@@ -2619,11 +2683,33 @@
   "kx": [
    {
     "id": "3u-u4-乘法",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "二位數乘以一位數",
+      "三位數乘以一位數",
+      "乘法估算"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "3d-u2-除法",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "二位數除以一位數",
+      "三位數除以一位數"
+     ],
+     "misconceptions": [
+      "C-DIVISION-PLACE-VALUE-MISALIGN"
+     ],
+     "tools": [
+      "../happy-division/index.html",
+      "../unit7-game/machine.html"
+     ]
+    }
    }
   ],
   "source": "翰林115學年 3下教師手冊 p.45",
@@ -3018,7 +3104,18 @@
    },
    {
     "id": "4d-u1-多位數的乘與除",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "三四位數除以三位數",
+      "末幾位為0的除法"
+     ],
+     "misconceptions": [],
+     "tools": [],
+     "unsure": [
+      "三四位數乘以三位數"
+     ]
+    }
    }
   ],
   "source": "翰林115學年 4上教師手冊 p.41",
@@ -3296,7 +3393,15 @@
    },
    {
     "id": "4d-u1-多位數的乘與除",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "三四位數乘以三位數",
+      "末幾位為0的乘法"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 4上教師手冊 p.81",
@@ -3414,7 +3519,18 @@
   "kx": [
    {
     "id": "4u-u8-整數四則計算",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "整數四則混合計算約定"
+     ],
+     "misconceptions": [
+      "C-ARITH-ORDER-MULDIV"
+     ],
+     "tools": [
+      "https://teacherwu.xdai.tw/order-of-ops/mixed.html"
+     ]
+    }
    }
   ],
   "source": "翰林115學年 4上教師手冊 p.95",
@@ -3640,7 +3756,12 @@
   "kx": [
    {
     "id": "4u-u8-整數四則計算",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "4d-u8-簡化計算",
@@ -4119,11 +4240,25 @@
   "kx": [
    {
     "id": "5d-u5-大數與折線圖",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "億以上的數",
+      "數的十進位結構"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 5上教師手冊 p.33",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "數的十進位結構",
+    "折線圖"
+   ]
+  ]
  },
  {
   "id": "hl-5a-u2",
@@ -4166,11 +4301,31 @@
   "kx": [
    {
     "id": "5u-u2-因數與公因數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "公因數和最大公因數"
+     ],
+     "misconceptions": [],
+     "tools": [],
+     "unsure": [
+      "整除"
+     ]
+    }
    },
    {
     "id": "5u-u3-倍數與公倍數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "公倍數和最小公倍數"
+     ],
+     "misconceptions": [],
+     "tools": [],
+     "unsure": [
+      "判別2、5、10的倍數"
+     ]
+    }
    }
   ],
   "source": "翰林115學年 5上教師手冊 p.39",
@@ -4220,7 +4375,14 @@
   "kx": [
    {
     "id": "5u-u5-多邊形與扇形",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "扇形與圓心角"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 5上教師手冊 p.47",
@@ -4266,11 +4428,27 @@
   "kx": [
    {
     "id": "5u-u2-因數與公因數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "整除",
+      "因數"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "5u-u3-倍數與公倍數",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "倍數",
+      "判別2、5、10的倍數"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 5上教師手冊 p.55",
@@ -4430,7 +4608,14 @@
   "kx": [
    {
     "id": "5u-u4-擴分-約分與通分",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "整數相除之分數表示"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "5u-u6-異分母分數的加減",
@@ -4438,7 +4623,13 @@
    }
   ],
   "source": "翰林115學年 5上教師手冊 p.79",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "整數相除之分數表示",
+    "擴分"
+   ]
+  ]
  },
  {
   "id": "hl-5a-u8",
@@ -4535,15 +4726,40 @@
   "kx": [
    {
     "id": "5u-u4-擴分-約分與通分",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "擴分",
+      "約分",
+      "通分",
+      "異分母分數大小比較"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "5d-u2-分數的計算",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "分數乘分數",
+      "分數乘法中乘數與積的關係",
+      "分數除以整數"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 5上教師手冊 p.97",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "整數相除之分數表示",
+    "擴分"
+   ]
+  ]
  },
  {
   "id": "hl-5a-u10",
@@ -4588,7 +4804,16 @@
   "kx": [
    {
     "id": "5u-u5-多邊形與扇形",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "多邊形",
+      "三角形的邊長關係",
+      "三角形和四邊形的內角和"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 5上教師手冊 p.107",
@@ -4636,7 +4861,14 @@
   "kx": [
    {
     "id": "5d-u5-大數與折線圖",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "折線圖"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "5u-u1-多位小數與加減",
@@ -4644,7 +4876,13 @@
    }
   ],
   "source": "翰林115學年 5下教師手冊 p.33",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "數的十進位結構",
+    "折線圖"
+   ]
+  ]
  },
  {
   "id": "hl-5b-u2",
@@ -5508,11 +5746,25 @@
    },
    {
     "id": "6d-u5-怎樣解題",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "年齡問題",
+      "雞兔問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 6上教師手冊 p.99",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "雞兔問題",
+    "組合問題"
+   ]
+  ]
  },
  {
   "id": "hl-6b-u1",
@@ -5653,7 +5905,18 @@
    },
    {
     "id": "6d-u2-速率的應用",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "追趕問題",
+      "流水問題"
+     ],
+     "misconceptions": [],
+     "tools": [],
+     "unsure": [
+      "相離和相遇問題"
+     ]
+    }
    }
   ],
   "source": "翰林115學年 6下教師手冊 p.45",
@@ -5767,15 +6030,37 @@
   "kx": [
    {
     "id": "6d-u5-怎樣解題",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "和差問題",
+      "組合問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "6d-u2-速率的應用",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "平均速率問題",
+      "相離和相遇問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "翰林115學年 6下教師手冊 p.65",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "雞兔問題",
+    "組合問題"
+   ]
+  ]
  },
  {
   "id": "hl-6b-u6",

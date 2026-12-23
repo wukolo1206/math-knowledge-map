@@ -48,14 +48,14 @@ with sync_playwright() as p:
         if pub!='kangxuan':
             bad2=pg.evaluate('''()=>{const p=document.getElementById('card-panel'),r=[];units.forEach(u=>{const ks=u.kx.map(x=>{const k=DATA.kangxuan.find(k=>k.id===x.id),s=x.skip;if(!s)return k;const ok=k.concepts.map(c=>c.name).filter(n=>!s.concepts.includes(n));return {...k,concepts:k.concepts.filter(c=>ok.includes(c.name)),misconceptions:k.misconceptions.filter(m=>!s.misconceptions.includes(m.id)),tools:k.tools.filter(t=>!s.tools.includes(t.url)),concept_relations:k.concept_relations.filter(r=>ok.includes(r.from)||ok.includes(r.to))}}),n=f=>ks.reduce((a,k)=>a+(k[f]||[]).length,0);
               cardTab='concepts';selectUnit(u.id);const q=s=>p.querySelectorAll(s).length;
-              if(q('.concept-card')!==n('concepts')||q('.notes-box')!==n('misconceptions')||q('.tool-link')!==n('tools')||!p.innerText.includes('取自康軒 ')||!p.innerText.includes('直接先備'))r.push(u.id);
+              if(q('.concept-card')!==n('concepts')||q('.notes-box')!==n('misconceptions')||q('.tool-link')!==n('tools')||(n('concepts')&&!p.innerText.includes('取自康軒 '))||!p.innerText.includes('直接先備'))r.push(u.id);
               setCardTab('sources');if(!p.innerText.includes('課綱指標')||!p.innerText.includes('教師手冊')||q('.card-tab-btn')!==3||q('.objectives-list li')!==u.objectives.length||!u.objectives.length||q('.activity-item')!==u.activities.length||(!u.activities.length&&!p.innerText.includes('活動名稱待補')))r.push(u.id+'來源');
               setCardTab('relations');const hd=(u.hide_relations||[]).map(x=>x.join('→')),want=ks.reduce((a,k)=>a+(k.concept_relations||[]).filter(r=>!hd.includes(r.from+'→'+r.to)).length,0);if(q('.relation-list li')!==want||!p.innerText.includes(want?'概念銜接（'+want+'條）':'尚無概念銜接資料')||!p.innerText.includes('知識地圖後續'))r.push(u.id+'關聯');cardTab='concepts'});return r}''')
             assert not bad2,bad2
         if pub!='kangxuan':  # 拆開的分數單元只列自己教的
             for i,yes,no in {'hanlin':[('hl-4a-u4','假分數與帶分數|假分數與帶分數互換|假分數帶分數大小比較|分數數線','加法|減法|整數倍|等值'),('hl-4b-u4','假分數帶分數加法|假分數帶分數減法|分數的整數倍','互換|比較|數線')],
                              'nani':[('nn-4a-u6','假分數與帶分數|假分數與帶分數互換|分數數線','加法|減法|整數倍|比較|等值'),('nn-4b-u3','假分數帶分數大小比較|假分數帶分數加法|假分數帶分數減法|分數的整數倍','互換|數線')]}[pub]:
-                got=pg.evaluate("i=>{cardTab='concepts';selectUnit(i);return [...document.querySelectorAll('#card-panel .concept-name')].map(e=>e.innerText)}",i)
+                got=pg.evaluate("i=>{cardTab='concepts';selectUnit(i);return [...document.querySelectorAll('#card-panel .concept-name')].map(e=>e.firstChild.textContent)}",i)
                 assert got==yes.split('|') and not [g for g in got if any(w in g for w in no.split('|'))],(i,got)
         print('地圖',pub,len(idl),'有教具',pg.evaluate('units.filter(hasTools).length')); pg.wait_for_timeout(700)
         pg.evaluate("i=>selectUnit(i)",idl[idl.index({'kangxuan':'3u-u6-面積','hanlin':'hl-3b-u9','nani':'nn-3b-u10'}[pub])]); pg.wait_for_timeout(900); pg.screenshot(path=f'{S}/m_{pub}.png')

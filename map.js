@@ -158,7 +158,9 @@ function onlyTaught(k, skip) {
   var names = (k.concepts || []).map(function(c) { return c.name; });
   function taught(n) { return names.indexOf(n) !== -1 && skip.concepts.indexOf(n) === -1; }
   var copy = Object.assign({}, k);
-  copy.concepts = (k.concepts || []).filter(function(c) { return taught(c.name); });
+  copy.concepts = (k.concepts || []).filter(function(c) { return taught(c.name); }).map(function(c) {
+    return (skip.unsure || []).indexOf(c.name) !== -1 ? Object.assign({}, c, { unsure: true }) : c;
+  });
   copy.misconceptions = (k.misconceptions || []).filter(function(m) { return skip.misconceptions.indexOf(m.id) === -1; });
   copy.tools = k.tools.filter(function(t) { return skip.tools.indexOf(t.url) === -1; });
   copy.concept_relations = (k.concept_relations || []).filter(function(r) {
@@ -820,7 +822,7 @@ function renderCard(unit, selectedId) {
       var html = render(s.unit);
       if (!html || !isOther) return html;
       return '<div class="borrowed-from">取自康軒 ' + gradeLabel(s.unit.grade, s.unit.semester) + '第' + s.unit.unit_number +
-        '單元「' + s.unit.title + '」' + (s.partial ? '<span class="cross-partial">' + (s.picked ? '只列這個單元有教的' : '部分內容相同') + '</span>' : '') + '</div>' + html;
+        '單元「' + s.unit.title + '」' + (s.partial || s.picked ? '<span class="cross-partial">' + (s.picked ? '只列這個單元有教的' : '部分內容相同') + '</span>' : '') + '</div>' + html;
     }).join('');
   }
   function sourceNote(note, style) {
@@ -845,7 +847,7 @@ function renderCard(unit, selectedId) {
   var conceptHTML = fromSources(function(u) {
     return (u.concepts || []).map(function(c) {
       return '<div class="concept-card">' +
-        '<div class="concept-name">' + c.name + '</div>' +
+        '<div class="concept-name">' + c.name + (c.unsure ? '<span class="cross-partial">手冊目標沒寫到，待確認</span>' : '') + '</div>' +
         '<div class="concept-desc">' + c.description + '</div>' +
         sourceNote(c.source_note) +
       '</div>';

@@ -397,15 +397,36 @@
   "kx": [
    {
     "id": "1u-u5-方盒-圓罐-球",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "做造型"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "1d-u3-圖形與分類",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "形狀大小一樣的圖形",
+      "做紀錄和統計表"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 1上教師手冊 p.103",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "形狀大小一樣的圖形",
+    "排圖形"
+   ]
+  ]
  },
  {
   "id": "nn-1a-u8",
@@ -812,11 +833,27 @@
   "kx": [
    {
     "id": "1d-u3-圖形與分類",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "分類活動",
+      "做紀錄和統計表"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "1u-u5-方盒-圓罐-球",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "堆疊與分類",
+      "認識平面圖形"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 1下教師手冊 p.87",
@@ -1032,7 +1069,15 @@
   "kx": [
    {
     "id": "1d-u3-圖形與分類",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "形狀大小一樣的圖形",
+      "排圖形"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 1下教師手冊 p.163",
@@ -1310,7 +1355,16 @@
   "kx": [
    {
     "id": "2u-u10-容量與重量",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "重量直接比較",
+      "重量間接比較",
+      "重量遞移律"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 2上教師手冊 p.85",
@@ -1948,7 +2002,15 @@
   "kx": [
    {
     "id": "2u-u10-容量與重量",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "容量直接比較",
+      "容量間接比較"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 2下教師手冊 p.107",
@@ -2358,7 +2420,14 @@
   "kx": [
    {
     "id": "3u-u4-乘法",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "連乘的兩步驟問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 3上教師手冊 p.55",
@@ -2728,7 +2797,15 @@
   "kx": [
    {
     "id": "3d-u2-除法",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "加與除的兩步驟問題",
+      "減與除的兩步驟問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 3下教師手冊 p.10",
@@ -2875,11 +2952,33 @@
   "kx": [
    {
     "id": "3u-u4-乘法",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "二位數乘以一位數",
+      "三位數乘以一位數",
+      "乘法估算"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "3d-u2-除法",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "二位數除以一位數",
+      "三位數除以一位數"
+     ],
+     "misconceptions": [
+      "C-DIVISION-PLACE-VALUE-MISALIGN"
+     ],
+     "tools": [
+      "../happy-division/index.html",
+      "../unit7-game/machine.html"
+     ]
+    }
    }
   ],
   "source": "南一115學年 3下教師手冊 p.73",
@@ -3421,7 +3520,16 @@
   "kx": [
    {
     "id": "4u-u4-整數的除法",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "四位數除以二位數"
+     ],
+     "misconceptions": [],
+     "tools": [
+      "https://teacherwu.xdai.tw/division/act4.html"
+     ]
+    }
    }
   ],
   "source": "南一115學年 4上教師手冊 p.74",
@@ -3899,7 +4007,22 @@
    },
    {
     "id": "4u-u4-整數的除法",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "四位數除以一位數",
+      "二位數除以二位數",
+      "三位數除以二位數"
+     ],
+     "misconceptions": [
+      "C-DIV-REVERSED-SMALL"
+     ],
+     "tools": [
+      "https://teacherwu.xdai.tw/division/act1.html",
+      "https://teacherwu.xdai.tw/division/act2.html",
+      "https://teacherwu.xdai.tw/division/act3.html"
+     ]
+    }
    }
   ],
   "source": "南一115學年 4下教師手冊 p.10",
@@ -4465,7 +4588,15 @@
   "kx": [
    {
     "id": "5d-u5-大數與折線圖",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "億以上的數",
+      "數的十進位結構"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 5上教師手冊 p.9",
@@ -4475,6 +4606,12 @@
     "original": "6下第2單元",
     "to": "nn-6b-u6"
    }
+  ],
+  "hide_relations": [
+   [
+    "數的十進位結構",
+    "折線圖"
+   ]
   ]
  },
  {
@@ -4579,7 +4716,14 @@
   "kx": [
    {
     "id": "5u-u5-多邊形與扇形",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "扇形與圓心角"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 5上教師手冊 p.55",
@@ -4965,7 +5109,16 @@
    },
    {
     "id": "5u-u10-柱體-錐體和球",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "柱體和錐體的分類與命名",
+      "角柱和角錐的構成要素",
+      "球"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 5上教師手冊 p.213",
@@ -4980,6 +5133,10 @@
    [
     "長方體與正方體的體積",
     "正方體的表面積"
+   ],
+   [
+    "角柱和角錐的構成要素",
+    "面與面的關係"
    ]
   ]
  },
@@ -5090,11 +5247,24 @@
    },
    {
     "id": "5d-u5-大數與折線圖",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "折線圖"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 5下教師手冊 p.35",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "數的十進位結構",
+    "折線圖"
+   ]
+  ]
  },
  {
   "id": "nn-5b-u3",
@@ -5189,7 +5359,16 @@
   "kx": [
    {
     "id": "5u-u5-多邊形與扇形",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "多邊形",
+      "三角形的邊長關係",
+      "三角形和四邊形的內角和"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 5下教師手冊 p.81",
@@ -5754,11 +5933,25 @@
   "kx": [
    {
     "id": "6u-u6-圓周長與扇形周長",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "扇形周長"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "6u-u7-圓面積與扇形面積",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "扇形面積"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 6上教師手冊 p.79",
@@ -5859,11 +6052,26 @@
   "kx": [
    {
     "id": "6u-u6-圓周長與扇形周長",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "圓周長公式",
+      "認識圓周率"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "6u-u7-圓面積與扇形面積",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "圓面積公式"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 6上教師手冊 p.127",
@@ -5924,7 +6132,17 @@
    },
    {
     "id": "6d-u2-速率的應用",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "平均速率問題",
+      "相離和相遇問題",
+      "追趕問題",
+      "流水問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 6上教師手冊 p.143",
@@ -5994,11 +6212,26 @@
    },
    {
     "id": "6d-u5-怎樣解題",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "和差問題",
+      "年齡問題",
+      "雞兔問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 6上教師手冊 p.164",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "雞兔問題",
+    "組合問題"
+   ]
+  ]
  },
  {
   "id": "nn-6b-u1",
@@ -6278,15 +6511,45 @@
   "kx": [
    {
     "id": "6d-u5-怎樣解題",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "和差問題",
+      "組合問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    },
    {
     "id": "6d-u2-速率的應用",
-    "partial": true
+    "partial": true,
+    "skip": {
+     "concepts": [
+      "平均速率問題",
+      "相離和相遇問題"
+     ],
+     "misconceptions": [],
+     "tools": []
+    }
    }
   ],
   "source": "南一115學年 6下教師手冊 p.97",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "和差問題",
+    "年齡問題"
+   ],
+   [
+    "雞兔問題",
+    "組合問題"
+   ],
+   [
+    "相離和相遇問題",
+    "追趕問題"
+   ]
+  ]
  },
  {
   "id": "nn-6b-u6",
