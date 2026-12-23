@@ -8,7 +8,8 @@
 
 ## 下次接續
 1. （已完成）南一版上線。
-2. 搬到校內主機（`vis-network` 要改成本機檔；先讀 `D:\備課ai\中心系統\CLAUDE.md`）。
+2. （已完成）搬到校內主機：https://teacherwu.xdai.tw/math-map/ ，部署用 `../知識地圖工具/center/deploy.sh`，改版時 GitHub 與校內兩邊都要更新。
+3. `vis-network`、`Chart.js` 改成本機檔（需下載，待老師同意），改完兩邊重新部署。
 
 ## 注意事項
 翰林、南一內容改 `../數學學習地圖/<版本>對照/` 的 JSON 再重跑 `scripts/build_units_version.py`，不要手改 `data/units_hanlin.json`、`units_nani.json`。教冊原文不可放上公開網站。
