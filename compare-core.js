@@ -1,0 +1,183 @@
+// 版本比一比：比對邏輯（網頁與 node 測試共用，不碰畫面）
+// 各版以康軒單元為共同對照點：非康軒單元的 kx 欄記錄對應的康軒單元。
+// 加入新版本（如南一）：在 VERSIONS 加一行，資料檔欄位與 units_hanlin.json 相同即可。
+(function(root, factory) {
+  if (typeof module === 'object' && module.exports) module.exports = factory();
+  else root.CompareCore = factory();
+})(typeof self !== 'undefined' ? self : this, function() {
+  var VERSIONS = [
+    { key: 'kangxuan', name: '康軒', file: 'data/units.json', year: '114' },
+    { key: 'hanlin',   name: '翰林', file: 'data/units_hanlin.json', year: '115' },
+  ];
+  var PIVOT = 'kangxuan';
+
+  function sem(u) { return (u.grade - 1) * 2 + u.semester; }
+  function semName(s) { return Math.ceil(s / 2) + (s % 2 ? '上' : '下'); }
+  function order(a, b) { return sem(a) - sem(b) || a.unit_number - b.unit_number; }
+  function uniq(list) { return list.filter(function(x, i) { return list.indexOf(x) === i; }); }
+
+  // data: { 版本key: [單元] }
+  function create(data) {
+    var keys = VERSIONS.map(function(v) { return v.key; }).filter(function(k) { return data[k] && data[k].length; });
+    var byId = {}, verOf = {}, inverse = {};
+    keys.forEach(function(k) {
+      inverse[k] = {};
+      data[k].forEach(function(u) { byId[u.id] = u; verOf[u.id] = k; });
+    });
+    keys.forEach(function(k) {
+      if (k === PIVOT) return;
+      data[k].forEach(function(u) {
+        (u.kx || []).forEach(function(x) { (inverse[k][x.id] = inverse[k][x.id] || []).push(u); });
+      });
+    });
+
+    function toPivot(u) {
+      return verOf[u.id] === PIVOT ? [u] : (u.kx || []).map(function(x) { return byId[x.id]; }).filter(Boolean);
+    }
+    // 單元 u 在 ver 版的對應單元
+    function counterparts(u, ver) {
+      if (verOf[u.id] === ver) return [u];
+      var ps = toPivot(u);
+      if (ver === PIVOT) return ps.slice().sort(order);
+      var out = [];
+      ps.forEach(function(p) { out = out.concat(inverse[ver][p.id] || []); });
+      return uniq(out).sort(order);
+    }
+
+    // 兩個單元是不是「只有部分內容相同」
+    function isPartial(a, b) {
+      function via(u, p) {
+        if (u.id === p.id) return false;
+        var x = (u.kx || []).filter(function(y) { return y.id === p.id; })[0];
+        return x ? !!x.partial : null;
+      }
+      return !toPivot(a).some(function(p) { return via(a, p) === false && via(b, p) === false; });
+    }
+
+    // 原本讀 from、學到第 s 學期結束，轉到 to：to 已教而學生還沒學（或只學一部分）的單元
+    function transferGap(from, to, s) {
+      return data[to].filter(function(u) { return sem(u) <= s; }).sort(order).map(function(u) {
+        var cs = counterparts(u, from);
+        var late = cs.filter(function(c) { return sem(c) > s; });
+        if (!late.length) return null;
+        return { unit: u, whole: late.length === cs.length, late: late,
+                 loose: late.every(function(c) { return isPartial(u, c); }),
+                 done: cs.filter(function(c) { return sem(c) <= s; }) };
+      }).filter(Boolean);
+    }
+
+    // 同一主題的單元歸成一列（有對應關係的連在一起）
+    function progressRows(grade) {
+      var pool = [];
+      keys.forEach(function(k) { pool = pool.concat(data[k].filter(function(u) { return u.grade === grade; })); });
+      // 上學期結束時，任兩版之間學生會缺的單元＝排在不同學期
+      var marks = {};
+      keys.forEach(function(a) { keys.forEach(function(b) {
+        if (a !== b) transferGap(a, b, grade * 2 - 1).forEach(function(g) {
+          [g.unit].concat(g.late).forEach(function(u) {
+            if (marks[u.id] !== 'whole') marks[u.id] = g.whole ? 'whole' : 'part';
+          });
+        });
+      }); });
+      var seen = {}, rows = [];
+      pool.forEach(function(start) {
+        if (seen[start.id]) return;
+        var row = {}, stack = [start];
+        keys.forEach(function(k) { row[k] = []; });
+        seen[start.id] = true;
+        while (stack.length) {
+          var u = stack.pop();
+          row[verOf[u.id]].push(u);
+          keys.forEach(function(k) {
+            counterparts(u, k).forEach(function(c) { if (!seen[c.id]) { seen[c.id] = true; stack.push(c); } });
+          });
+        }
+        var ms = [];
+        keys.forEach(function(k) { row[k].sort(order).forEach(function(u) { if (marks[u.id]) ms.push(marks[u.id]); }); });
+        rows.push({ units: row, marks: marks,
+          shifted: ms.indexOf('whole') >= 0 ? 'whole' : ms.length ? 'part' : '',
+          split: uniq(keys.map(function(k) { return row[k].length; })).length > 1 });
+      });
+      function first(r) { return keys.map(function(k) { return r.units[k][0]; }).filter(Boolean)[0]; }
+      return rows.sort(function(a, b) { return order(first(a), first(b)); });
+    }
+
+    // 單元並排；每個先備／後續／課綱附上「幾版都有列」
+    function compareUnit(u) {
+      var cols = keys.map(function(k) {
+        var us = counterparts(u, k), ids = us.map(function(x) { return x.id; });
+        function gather(field) {
+          var out = [];
+          us.forEach(function(x) { out = out.concat(x[field]); });
+          return uniq(out).filter(function(id) { return ids.indexOf(id) < 0 && byId[id]; })
+            .map(function(id) { return byId[id]; }).sort(order);
+        }
+        var codes = {};
+        us.forEach(function(x) { x.indicators.forEach(function(i) { codes[i.code] = true; }); });
+        return { key: k, units: us, prerequisites: gather('prerequisites'), successors: gather('successors'),
+                 codes: Object.keys(codes).sort(codeOrder) };
+      });
+      function shared(field, item, k) {
+        return cols.filter(function(c) {
+          if (c.key === k) return true;
+          return counterparts(item, c.key).some(function(x) { return c[field].indexOf(x) >= 0; });
+        }).length;
+      }
+      cols.forEach(function(c) {
+        ['prerequisites', 'successors'].forEach(function(f) {
+          c[f + 'Shared'] = c[f].map(function(x) { return shared(f, x, c.key); });
+        });
+        c.codesShared = c.codes.map(function(code) {
+          return cols.filter(function(d) { return d.codes.indexOf(code) >= 0; }).length;
+        });
+      });
+      return cols;
+    }
+
+    function tools(u) {
+      var out = [];
+      toPivot(u).forEach(function(p) {
+        (p.tools || []).forEach(function(t) {
+          if (!out.some(function(o) { return o.url === t.url; })) out.push(t);
+        });
+      });
+      return out;
+    }
+
+    // 學習內容（大寫開頭的代碼）在各版的位置
+    function codeIndex() {
+      var idx = {};
+      keys.slice().reverse().forEach(function(k) {   // 康軒最後放；文字以先放的（取自課綱原文）為準
+        data[k].forEach(function(u) {
+          u.indicators.forEach(function(i) {
+            if (!/^[A-Z]-\d-\d+$/.test(i.code)) return;
+            var e = idx[i.code] = idx[i.code] || { code: i.code, text: i.text, units: {} };
+            (e.units[k] = e.units[k] || []).push(u);
+          });
+        });
+      });
+      return Object.keys(idx).sort(codeOrder).map(function(c) {
+        var e = idx[c];
+        var sets = keys.map(function(k) {
+          e.units[k] = (e.units[k] || []).sort(order);
+          return uniq(e.units[k].map(sem)).join(',');
+        });
+        e.missing = keys.filter(function(k) { return !e.units[k].length; });
+        e.shifted = !e.missing.length && uniq(sets).length > 1;
+        return e;
+      });
+    }
+
+    return { keys: keys, byId: byId, verOf: verOf, data: data, counterparts: counterparts, isPartial: isPartial, transferGap: transferGap,
+             progressRows: progressRows, compareUnit: compareUnit, tools: tools, codeIndex: codeIndex };
+  }
+
+  function codeOrder(a, b) {
+    var x = a.split('-'), y = b.split('-');
+    var up = function(c) { return /[A-Z]/.test(c[0]) ? 0 : 1; };
+    return up(a) - up(b) || (x[1] < y[1] ? -1 : x[1] > y[1] ? 1 : 0) ||
+      'NSRDnsrd'.indexOf(x[0]) - 'NSRDnsrd'.indexOf(y[0]) || x[2] - y[2];
+  }
+
+  return { VERSIONS: VERSIONS, create: create, sem: sem, semName: semName };
+});

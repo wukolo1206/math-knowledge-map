@@ -105,7 +105,10 @@ const STRAND_COLORS = {
   '比率速率':'#d946ef', '綜合解題':'#64748b',
 };
 
-let units = [];
+let units = [];              // 目前顯示的版本
+const DATA = { kangxuan: [], hanlin: [] };
+const PUBLISHERS = { kangxuan: '康軒', hanlin: '翰林' };
+let publisher = 'kangxuan';  // 'kangxuan' | 'hanlin'
 let viewMode   = 'all';    // 'all' | 'click'
 let cardMode   = 'side';   // 'side' | 'float'
 let layoutMode = 'fixed';  // 'fixed' | 'auto'
@@ -133,6 +136,45 @@ function buildStrandColorMap() {
       if (id && !unitStrandColor[id]) unitStrandColor[id] = color;
     });
   });
+}
+
+// 翰林沒有自己的主線歸類，沿用第一個對應康軒單元的顏色
+function buildHanlinStrandColors() {
+  DATA.hanlin.forEach(function(u) {
+    var first = (u.kx || []).find(function(x) { return unitStrandColor[x.id]; });
+    if (first) unitStrandColor[u.id] = unitStrandColor[first.id];
+  });
+}
+
+function pubUnitById(pub, id) {
+  return DATA[pub].find(function(u) { return u.id === id; });
+}
+
+// 切換版本；selectId 可直接打開另一版本的某個單元
+function setPublisher(pub, selectId) {
+  if (!DATA[pub] || !DATA[pub].length) return;
+  if (pub !== publisher) {
+    publisher = pub;
+    units = DATA[pub];
+    filterCode = null;
+    toolsOnly = false;
+    selectedId = null;
+    layoutMode = 'fixed';
+    network.setOptions({ physics: { enabled: false } });
+    nodePositions = buildNodePositions();
+    var ds = buildVisDatasets();
+    nodesDS = ds.nodesDS;
+    edgesDS = ds.edgesDS;
+    network.setData({ nodes: nodesDS, edges: edgesDS });
+    renderToolbar();
+    clearHighlight();
+    var url = new URL(window.location.href);
+    if (pub === 'hanlin') url.searchParams.set('pub', 'hanlin');
+    else url.searchParams.delete('pub');
+    url.searchParams.delete('unit');
+    window.history.replaceState(null, '', url);
+  }
+  if (selectId) selectUnit(selectId);
 }
 
 function buildNodePositions() {
@@ -643,6 +685,40 @@ function selectUnit(id) {
 }
 
 // ── 卡片 ──────────────────────────────────────────────────────
+// 另一個版本的對應單元（AI 依課綱與內容判斷，不是出版社提供）
+function crossPublisherHTML(unit) {
+  var other = publisher === 'hanlin' ? 'kangxuan' : 'hanlin';
+  if (!DATA[other].length) return '';
+  var pairs = publisher === 'hanlin'
+    ? (unit.kx || []).map(function(x) { return { unit: pubUnitById('kangxuan', x.id), partial: x.partial }; })
+    : DATA.hanlin.reduce(function(acc, h) {
+        (h.kx || []).forEach(function(x) {
+          if (x.id === unit.id) acc.push({ unit: h, partial: x.partial });
+        });
+        return acc;
+      }, []);
+  pairs = pairs.filter(function(p) { return p.unit; });
+  if (!pairs.length) return '';
+  return '<div class="section-label">' + PUBLISHERS[other] + '版的對應單元</div>' +
+    pairs.map(function(p) {
+      return '<div class="layer-item cross-item" onclick="setPublisher(\'' + other + '\',\'' + p.unit.id + '\')">' +
+        '<span class="layer-grade">' + p.unit.grade + '年' + semLabel(p.unit.semester) + '</span>' +
+        '<span class="layer-title">' + p.unit.title +
+          (p.partial ? '<span class="cross-partial">部分內容相同</span>' : '') +
+          (p.unit.tools.length ? ' 🎮' : '') + '</span></div>';
+    }).join('') +
+    '<a class="cross-compare" href="compare.html?tab=unit&unit=' + encodeURIComponent(unit.id) + '">並排比較各版 →</a>';
+}
+
+function correctionsHTML(unit) {
+  if (!unit.corrections || !unit.corrections.length) return '';
+  return unit.corrections.map(function(c) {
+    var t = unitById(c.to);
+    return '<div class="source-note">' + c.side + '「' + t.title + '」：手冊印的是「' + c.original +
+      '」，但那一格寫的內容是「' + t.title + '」，所以連到這裡。</div>';
+  }).join('');
+}
+
 function renderCard(unit, selectedId) {
   var panel = cardMode === 'float'
     ? document.getElementById('float-card-body')
@@ -739,8 +815,24 @@ function renderCard(unit, selectedId) {
     ' 個，直接後續 ' + directSucc.length + ' 個。' +
     '</div>';
 
+  var isHanlin = publisher === 'hanlin';
+  var crossHTML = crossPublisherHTML(unit);
+  if (isHanlin) {
+    summaryHTML = '<div class="card-summary">直接先備 ' + directPrereq.length +
+      ' 個，直接後續 ' + directSucc.length + ' 個。</div>';
+  }
+
   var bodyHTML = '';
-  if (cardTab === 'concepts') {
+  if (isHanlin) {
+    bodyHTML = crossHTML +
+      '<div class="section-label">直接先備（' + directPrereq.length + '個）</div>' + prereqHTML +
+      '<div class="section-label">直接後續（' + directSucc.length + '個）</div>' + succHTML +
+      '<div class="section-label">課綱指標</div>' + indHTML +
+      '<div class="section-label">資料來源</div>' +
+      '<div class="source-note">' + unit.source + '「教材地位」與手冊內的「學習地圖」。</div>' +
+      correctionsHTML(unit) +
+      renderExamQuestions(unit);
+  } else if (cardTab === 'concepts') {
     bodyHTML =
       (conceptHTML ? '<div class="section-label">核心概念</div>' + conceptHTML : '<div class="empty-hint">待填入核心概念</div>') +
       (misconceptionHTML ? '<div class="section-label">容易卡住的點</div>' + misconceptionHTML : '') +
@@ -763,15 +855,16 @@ function renderCard(unit, selectedId) {
   panel.innerHTML =
     '<div class="card-content">' +
       '<span class="card-badge" style="background:'+dc.bg+';color:'+dc.text+'">' +
-        gradeLabel(unit.grade,unit.semester)+'・'+unit.domain+'</span>' +
+        (isHanlin ? '翰林・' : '') + gradeLabel(unit.grade,unit.semester)+'・'+unit.domain+'</span>' +
       '<div class="card-title">'+unit.title+'</div>' +
       summaryHTML +
       toolsHTML +
+      (isHanlin ? '' : crossHTML +
       '<div class="card-tabs">' +
         tabButton('concepts', '概念') +
         tabButton('relations', '關聯') +
         tabButton('sources', '來源') +
-      '</div>' +
+      '</div>') +
       bodyHTML +
     '</div>';
 }
@@ -781,6 +874,27 @@ function renderCard(unit, selectedId) {
 function renderToolbar() {
   var tb = document.getElementById('toolbar');
   tb.innerHTML = '';
+
+  // 版本切換
+  if (DATA.hanlin.length) {
+    var pubLbl = document.createElement('span');
+    pubLbl.className = 'tb-label'; pubLbl.textContent = '版本'; pubLbl.style.cursor = 'default';
+    tb.appendChild(pubLbl);
+    Object.keys(PUBLISHERS).forEach(function(pub) {
+      var btn = document.createElement('button');
+      btn.className = 'mode-btn' + (publisher === pub ? ' active' : '');
+      btn.textContent = PUBLISHERS[pub]; btn.dataset.pub = pub;
+      btn.onclick = function() { setPublisher(pub); };
+      tb.appendChild(btn);
+    });
+    var cmpLink = document.createElement('a');
+    cmpLink.href = 'compare.html';
+    cmpLink.id = 'compare-link';
+    cmpLink.textContent = '🔀 版本比一比';
+    cmpLink.style.cssText = 'padding:3px 12px;border-radius:16px;border:1.5px solid #cbd5e1;background:white;color:#64748b;font-size:11px;text-decoration:none;display:inline-flex;align-items:center;gap:4px;';
+    tb.appendChild(cmpLink);
+    var sepPub = document.createElement('div'); sepPub.className = 'tb-sep'; tb.appendChild(sepPub);
+  }
 
   // 主線群組
   var strandLbl = document.createElement('span');
@@ -882,11 +996,14 @@ function renderToolbar() {
 
   renderFilterChip(tb);
 
+  // 互動教具都掛在康軒單元上，翰林版不顯示這顆
+  if (publisher === 'kangxuan') {
   var toolsBtn = document.createElement('button');
   toolsBtn.className = 'mode-btn' + (toolsOnly ? ' active' : '');
   toolsBtn.textContent = '🎮 只看有教具的單元';
   toolsBtn.onclick = toggleToolsOnly;
   tb.appendChild(toolsBtn);
+  }
 
   var sepStats = document.createElement('div'); sepStats.className = 'tb-sep'; tb.appendChild(sepStats);
 
@@ -1043,13 +1160,21 @@ function makeDraggable(el, handle) {
 async function init() {
   try {
     var resp = await fetch('data/units.json');
-    units = await resp.json();
+    DATA.kangxuan = await resp.json();
+    units = DATA.kangxuan;
+
+    // 翰林資料讀不到時，康軒照常可用
+    try {
+      var hResp = await fetch('data/units_hanlin.json');
+      if (hResp.ok) DATA.hanlin = await hResp.json();
+    } catch (e) { DATA.hanlin = []; }
 
     fetch('data/exam_questions.json')
       .then(function(r) { return r.json(); })
       .then(function(qs) { buildExamIndex(qs); });
 
     buildStrandColorMap();
+    buildHanlinStrandColors();
     nodePositions = buildNodePositions();
 
     var ds = buildVisDatasets();
@@ -1108,6 +1233,10 @@ async function init() {
     );
 
     renderToolbar();
+    var startQuery = new URLSearchParams(window.location.search);
+    if (startQuery.get('pub') === 'hanlin') setPublisher('hanlin');
+    var startUnit = startQuery.get('unit');
+    if (startUnit && unitById(startUnit)) selectUnit(startUnit);
   } catch(err) {
     document.getElementById('vis-container').innerHTML =
       '<p style="color:red;padding:16px">資料載入失敗：' + err.message +

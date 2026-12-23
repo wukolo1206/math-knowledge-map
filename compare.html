@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>版本比一比｜國小數學知識地圖</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, "Microsoft JhengHei", sans-serif; background: #f1f5f9; color: #1e293b; font-size: 16px; line-height: 1.6; }
+a { color: inherit; }
+button, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+
+header { background: #fff; border-bottom: 1px solid #e2e8f0; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; }
+h1 { font-size: 22px; }
+.back { font-size: 15px; color: #475569; text-decoration: none; padding: 6px 14px; border: 1.5px solid #cbd5e1; border-radius: 18px; background: #fff; white-space: nowrap; }
+.back:hover { border-color: #64748b; }
+nav { display: flex; gap: 4px; margin-top: 10px; overflow-x: auto; }
+nav button { border: 0; background: none; padding: 10px 18px; color: #64748b; border-bottom: 3px solid transparent; cursor: pointer; white-space: nowrap; }
+nav button:hover { color: #1e293b; }
+nav button[aria-selected=true] { color: #1e293b; font-weight: 700; border-bottom-color: #1e293b; }
+
+main.wrap { padding-top: 20px; padding-bottom: 60px; }
+.lead { color: #475569; margin-bottom: 14px; }
+.controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 16px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; margin-bottom: 20px; }
+.controls label { display: grid; gap: 3px; font-size: 14px; color: #475569; }
+.controls select { padding: 7px 10px; border: 1.5px solid #cbd5e1; border-radius: 8px; background: #fff; font-size: 16px; color: #1e293b; max-width: 100%; }
+.controls label.check { display: flex; align-items: center; gap: 7px; font-size: 16px; color: #1e293b; padding: 7px 0; }
+.controls input[type=checkbox] { width: 18px; height: 18px; }
+.btn { padding: 7px 14px; border: 1.5px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer; }
+.btn:hover { border-color: #64748b; }
+.push { margin-left: auto; }
+
+h2 { font-size: 19px; margin: 26px 0 6px; }
+.printonly { display: none; font-weight: 700; }
+.sub { color: #64748b; font-size: 15px; margin-bottom: 10px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e2e8f0; }
+th { text-align: left; font-size: 14px; color: #475569; background: #f8fafc; padding: 9px 12px; border-bottom: 1px solid #e2e8f0; white-space: nowrap; }
+td { padding: 10px 12px; border-bottom: 1px solid #e9eef4; vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td ul { list-style: none; display: grid; gap: 4px; }
+.muted { color: #94a3b8; }
+
+.unit { display: inline-flex; align-items: baseline; gap: 7px; text-decoration: none; }
+.unit:hover .t { text-decoration: underline; }
+.sem { flex: none; font-size: 13px; font-weight: 700; padding: 0 7px; border-radius: 6px; line-height: 1.6; white-space: nowrap; }
+.sem.s1 { background: #dbeafe; color: #1e40af; }
+.sem.s2 { background: #ffedd5; color: #9a3412; }
+.tag { display: inline-block; font-size: 13px; font-weight: 700; padding: 1px 8px; border-radius: 6px; white-space: nowrap; }
+.tag.whole { background: #fee2e2; color: #991b1b; }
+.tag.part { background: #fef3c7; color: #854d0e; }
+.tag.split { background: #e2e8f0; color: #334155; }
+.tag.share { background: #dcfce7; color: #166534; }
+tr.whole td:first-child { box-shadow: inset 4px 0 #ef4444; }
+tr.part td:first-child { box-shadow: inset 4px 0 #eab308; }
+.tool { color: #1d4ed8; }
+.none { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; }
+.note { font-size: 14px; color: #64748b; margin-top: 22px; }
+
+.cols { display: grid; grid-template-columns: repeat(var(--n), minmax(250px, 1fr)); gap: 0 14px; }
+.cell { background: #fff; border: 1px solid #e2e8f0; border-width: 0 1px; padding: 12px 16px; }
+.cell.first { border-top-width: 1px; border-radius: 12px 12px 0 0; }
+.cell.last { border-bottom-width: 1px; border-radius: 0 0 12px 12px; }
+.cell h3 { font-size: 14px; color: #64748b; margin-bottom: 5px; }
+.cell .ver { font-size: 18px; color: #1e293b; }
+.cell ul { list-style: none; display: grid; gap: 5px; }
+.cell .main .t { font-weight: 700; font-size: 17px; }
+.codes { display: flex; flex-wrap: wrap; gap: 6px; }
+.code { font-size: 14px; padding: 1px 8px; border-radius: 6px; border: 1px solid #cbd5e1; text-decoration: none; background: #fff; }
+.code.on { background: #dcfce7; border-color: #86efac; color: #166534; }
+.quick { display: flex; flex-wrap: wrap; gap: 6px; }
+.codebox { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
+
+@media print {
+  body { background: #fff; font-size: 11pt; line-height: 1.45; }
+  nav, .back, .controls, .noprint { display: none !important; }
+  header { border: 0; }
+  main.wrap { padding: 6px 0 0; }
+  .printonly { display: block; }
+  tr, .cell { break-inside: avoid; }
+  .sem, .tag, .code.on { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top"><h1>版本比一比</h1><a class="back" id="back" href="index.html">← 回知識地圖</a></div>
+    <nav role="tablist" id="tabs"></nav>
+  </div>
+</header>
+<main class="wrap" id="main">資料讀取中…</main>
+<script src="compare-core.js"></script>
+<script src="compare.js"></script>
+</body>
+</html>
