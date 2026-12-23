@@ -1,6 +1,6 @@
 # CHANGELOG — knowledge-map
 
-## @2026-12-23 — 加入南一版（本機完成，尚未上線）
+## @2026-12-23 — 加入南一版（已上線）
 
 - 新增 `data/units_nani.json`（111 單元、236 條先備後續）；產生腳本改名 `scripts/build_units_version.py <hanlin|nani>`，兩版共用，翰林產出內容不變。`data/units.json` 未動。
 - 地圖「版本」多一顆南一，單元卡同時列出另外兩版的對應單元；`?pub=nani` 可直接開。`map.js` 不再寫死翰林，加新版本改 `PUBLISHERS`、`OTHER_PUBS`、`SOURCE_NOTE`。
