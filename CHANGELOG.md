@@ -1,5 +1,12 @@
 # CHANGELOG — knowledge-map
 
+## @2026-12-23 — 加入南一版（本機完成，尚未上線）
+
+- 新增 `data/units_nani.json`（111 單元、236 條先備後續）；產生腳本改名 `scripts/build_units_version.py <hanlin|nani>`，兩版共用，翰林產出內容不變。`data/units.json` 未動。
+- 地圖「版本」多一顆南一，單元卡同時列出另外兩版的對應單元；`?pub=nani` 可直接開。`map.js` 不再寫死翰林，加新版本改 `PUBLISHERS`、`OTHER_PUBS`、`SOURCE_NOTE`。
+- 「版本比一比」四個分頁都變成三版；`docs/三版本比對分析_v0.1.md` 補上三版實際數字（轉學六個方向、換學期主題表）。
+- 驗證：`compare-core.test.js`；`e2e_compare.py`（332 單元、131 課綱、九種版本組合、三版地圖卡片逐張點開）無錯誤；既有檢查腳本通過。
+
 ## @2026-12-23 — 新增「版本比一比」頁（已上線）
 
 - 新頁 `compare.html`（畫面 `compare.js`、比對邏輯 `compare-core.js`），四個分頁：轉學銜接、進度對照表、單元比一比、查課綱。可列印；網址會記住目前選的內容。

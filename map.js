@@ -106,9 +106,12 @@ const STRAND_COLORS = {
 };
 
 let units = [];              // 目前顯示的版本
-const DATA = { kangxuan: [], hanlin: [] };
-const PUBLISHERS = { kangxuan: '康軒', hanlin: '翰林' };
-let publisher = 'kangxuan';  // 'kangxuan' | 'hanlin'
+// 康軒以外的版本都用 kx 欄對到康軒單元；加新版本在這裡加一行（資料檔 data/units_<代號>.json）
+const PUBLISHERS = { kangxuan: '康軒', hanlin: '翰林', nani: '南一' };
+const OTHER_PUBS = ['hanlin', 'nani'];
+const SOURCE_NOTE = { hanlin: '「教材地位」與手冊內的「學習地圖」。', nani: '「教材分析」。' };
+const DATA = { kangxuan: [], hanlin: [], nani: [] };
+let publisher = 'kangxuan';  // PUBLISHERS 的代號
 let viewMode   = 'all';    // 'all' | 'click'
 let cardMode   = 'side';   // 'side' | 'float'
 let layoutMode = 'fixed';  // 'fixed' | 'auto'
@@ -138,11 +141,13 @@ function buildStrandColorMap() {
   });
 }
 
-// 翰林沒有自己的主線歸類，沿用第一個對應康軒單元的顏色
-function buildHanlinStrandColors() {
-  DATA.hanlin.forEach(function(u) {
-    var first = (u.kx || []).find(function(x) { return unitStrandColor[x.id]; });
-    if (first) unitStrandColor[u.id] = unitStrandColor[first.id];
+// 其他版本沒有自己的主線歸類，沿用第一個對應康軒單元的顏色
+function buildOtherStrandColors() {
+  OTHER_PUBS.forEach(function(pub) {
+    DATA[pub].forEach(function(u) {
+      var first = (u.kx || []).find(function(x) { return unitStrandColor[x.id]; });
+      if (first) unitStrandColor[u.id] = unitStrandColor[first.id];
+    });
   });
 }
 
@@ -169,7 +174,7 @@ function setPublisher(pub, selectId) {
     renderToolbar();
     clearHighlight();
     var url = new URL(window.location.href);
-    if (pub === 'hanlin') url.searchParams.set('pub', 'hanlin');
+    if (pub !== 'kangxuan') url.searchParams.set('pub', pub);
     else url.searchParams.delete('pub');
     url.searchParams.delete('unit');
     window.history.replaceState(null, '', url);
@@ -685,28 +690,46 @@ function selectUnit(id) {
 }
 
 // ── 卡片 ──────────────────────────────────────────────────────
-// 另一個版本的對應單元（AI 依課綱與內容判斷，不是出版社提供）
+// 其他版本的對應單元（AI 依課綱與內容判斷，不是出版社提供）
+function unitsForKx(pub, kxId) {
+  var out = [];
+  DATA[pub].forEach(function(u) {
+    (u.kx || []).forEach(function(x) { if (x.id === kxId) out.push({ unit: u, partial: !!x.partial }); });
+  });
+  return out;
+}
+
+function crossPairs(unit, other) {
+  if (publisher === 'kangxuan') return unitsForKx(other, unit.id);
+  if (other === 'kangxuan') {
+    return (unit.kx || []).map(function(x) { return { unit: pubUnitById('kangxuan', x.id), partial: !!x.partial }; });
+  }
+  // 兩個都不是康軒：透過共同對到的康軒單元找；有一條兩邊都完整對到就不算部分
+  var found = {}, out = [];
+  (unit.kx || []).forEach(function(x) {
+    unitsForKx(other, x.id).forEach(function(p) {
+      var partial = !!x.partial || p.partial;
+      if (found[p.unit.id]) found[p.unit.id].partial = found[p.unit.id].partial && partial;
+      else { found[p.unit.id] = { unit: p.unit, partial: partial }; out.push(found[p.unit.id]); }
+    });
+  });
+  return out;
+}
+
 function crossPublisherHTML(unit) {
-  var other = publisher === 'hanlin' ? 'kangxuan' : 'hanlin';
-  if (!DATA[other].length) return '';
-  var pairs = publisher === 'hanlin'
-    ? (unit.kx || []).map(function(x) { return { unit: pubUnitById('kangxuan', x.id), partial: x.partial }; })
-    : DATA.hanlin.reduce(function(acc, h) {
-        (h.kx || []).forEach(function(x) {
-          if (x.id === unit.id) acc.push({ unit: h, partial: x.partial });
-        });
-        return acc;
-      }, []);
-  pairs = pairs.filter(function(p) { return p.unit; });
-  if (!pairs.length) return '';
-  return '<div class="section-label">' + PUBLISHERS[other] + '版的對應單元</div>' +
-    pairs.map(function(p) {
-      return '<div class="layer-item cross-item" onclick="setPublisher(\'' + other + '\',\'' + p.unit.id + '\')">' +
-        '<span class="layer-grade">' + p.unit.grade + '年' + semLabel(p.unit.semester) + '</span>' +
-        '<span class="layer-title">' + p.unit.title +
-          (p.partial ? '<span class="cross-partial">部分內容相同</span>' : '') +
-          (p.unit.tools.length ? ' 🎮' : '') + '</span></div>';
-    }).join('') +
+  var html = Object.keys(PUBLISHERS).filter(function(k) { return k !== publisher && DATA[k].length; }).map(function(other) {
+    var pairs = crossPairs(unit, other).filter(function(p) { return p.unit; });
+    if (!pairs.length) return '';
+    return '<div class="section-label">' + PUBLISHERS[other] + '版的對應單元</div>' +
+      pairs.map(function(p) {
+        return '<div class="layer-item cross-item" onclick="setPublisher(\'' + other + '\',\'' + p.unit.id + '\')">' +
+          '<span class="layer-grade">' + p.unit.grade + '年' + semLabel(p.unit.semester) + '</span>' +
+          '<span class="layer-title">' + p.unit.title +
+            (p.partial ? '<span class="cross-partial">部分內容相同</span>' : '') +
+            (p.unit.tools.length ? ' 🎮' : '') + '</span></div>';
+      }).join('');
+  }).join('');
+  return html && html +
     '<a class="cross-compare" href="compare.html?tab=unit&unit=' + encodeURIComponent(unit.id) + '">並排比較各版 →</a>';
 }
 
@@ -815,21 +838,21 @@ function renderCard(unit, selectedId) {
     ' 個，直接後續 ' + directSucc.length + ' 個。' +
     '</div>';
 
-  var isHanlin = publisher === 'hanlin';
+  var isOther = publisher !== 'kangxuan';  // 其他版本只有先備、後續、課綱，不分頁
   var crossHTML = crossPublisherHTML(unit);
-  if (isHanlin) {
+  if (isOther) {
     summaryHTML = '<div class="card-summary">直接先備 ' + directPrereq.length +
       ' 個，直接後續 ' + directSucc.length + ' 個。</div>';
   }
 
   var bodyHTML = '';
-  if (isHanlin) {
+  if (isOther) {
     bodyHTML = crossHTML +
       '<div class="section-label">直接先備（' + directPrereq.length + '個）</div>' + prereqHTML +
       '<div class="section-label">直接後續（' + directSucc.length + '個）</div>' + succHTML +
       '<div class="section-label">課綱指標</div>' + indHTML +
       '<div class="section-label">資料來源</div>' +
-      '<div class="source-note">' + unit.source + '「教材地位」與手冊內的「學習地圖」。</div>' +
+      '<div class="source-note">' + unit.source + SOURCE_NOTE[publisher] + '</div>' +
       correctionsHTML(unit) +
       renderExamQuestions(unit);
   } else if (cardTab === 'concepts') {
@@ -855,11 +878,11 @@ function renderCard(unit, selectedId) {
   panel.innerHTML =
     '<div class="card-content">' +
       '<span class="card-badge" style="background:'+dc.bg+';color:'+dc.text+'">' +
-        (isHanlin ? '翰林・' : '') + gradeLabel(unit.grade,unit.semester)+'・'+unit.domain+'</span>' +
+        (isOther ? PUBLISHERS[publisher] + '・' : '') + gradeLabel(unit.grade,unit.semester)+'・'+unit.domain+'</span>' +
       '<div class="card-title">'+unit.title+'</div>' +
       summaryHTML +
       toolsHTML +
-      (isHanlin ? '' : crossHTML +
+      (isOther ? '' : crossHTML +
       '<div class="card-tabs">' +
         tabButton('concepts', '概念') +
         tabButton('relations', '關聯') +
@@ -876,11 +899,12 @@ function renderToolbar() {
   tb.innerHTML = '';
 
   // 版本切換
-  if (DATA.hanlin.length) {
+  var pubs = Object.keys(PUBLISHERS).filter(function(k) { return DATA[k].length; });
+  if (pubs.length > 1) {
     var pubLbl = document.createElement('span');
     pubLbl.className = 'tb-label'; pubLbl.textContent = '版本'; pubLbl.style.cursor = 'default';
     tb.appendChild(pubLbl);
-    Object.keys(PUBLISHERS).forEach(function(pub) {
+    pubs.forEach(function(pub) {
       var btn = document.createElement('button');
       btn.className = 'mode-btn' + (publisher === pub ? ' active' : '');
       btn.textContent = PUBLISHERS[pub]; btn.dataset.pub = pub;
@@ -996,7 +1020,7 @@ function renderToolbar() {
 
   renderFilterChip(tb);
 
-  // 互動教具都掛在康軒單元上，翰林版不顯示這顆
+  // 互動教具都掛在康軒單元上，其他版本不顯示這顆
   if (publisher === 'kangxuan') {
   var toolsBtn = document.createElement('button');
   toolsBtn.className = 'mode-btn' + (toolsOnly ? ' active' : '');
@@ -1163,18 +1187,20 @@ async function init() {
     DATA.kangxuan = await resp.json();
     units = DATA.kangxuan;
 
-    // 翰林資料讀不到時，康軒照常可用
-    try {
-      var hResp = await fetch('data/units_hanlin.json');
-      if (hResp.ok) DATA.hanlin = await hResp.json();
-    } catch (e) { DATA.hanlin = []; }
+    // 其他版本讀不到時，康軒照常可用
+    await Promise.all(OTHER_PUBS.map(async function(pub) {
+      try {
+        var r = await fetch('data/units_' + pub + '.json');
+        if (r.ok) DATA[pub] = await r.json();
+      } catch (e) { DATA[pub] = []; }
+    }));
 
     fetch('data/exam_questions.json')
       .then(function(r) { return r.json(); })
       .then(function(qs) { buildExamIndex(qs); });
 
     buildStrandColorMap();
-    buildHanlinStrandColors();
+    buildOtherStrandColors();
     nodePositions = buildNodePositions();
 
     var ds = buildVisDatasets();
@@ -1234,7 +1260,7 @@ async function init() {
 
     renderToolbar();
     var startQuery = new URLSearchParams(window.location.search);
-    if (startQuery.get('pub') === 'hanlin') setPublisher('hanlin');
+    if (OTHER_PUBS.indexOf(startQuery.get('pub')) >= 0) setPublisher(startQuery.get('pub'));
     var startUnit = startQuery.get('unit');
     if (startUnit && unitById(startUnit)) selectUnit(startUnit);
   } catch(err) {

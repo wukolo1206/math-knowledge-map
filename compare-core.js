@@ -1,6 +1,6 @@
 // 版本比一比：比對邏輯（網頁與 node 測試共用，不碰畫面）
 // 各版以康軒單元為共同對照點：非康軒單元的 kx 欄記錄對應的康軒單元。
-// 加入新版本（如南一）：在 VERSIONS 加一行，資料檔欄位與 units_hanlin.json 相同即可。
+// 加入新版本：在 VERSIONS 加一行，資料檔欄位與 units_hanlin.json 相同即可。
 (function(root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
   else root.CompareCore = factory();
@@ -8,6 +8,7 @@
   var VERSIONS = [
     { key: 'kangxuan', name: '康軒', file: 'data/units.json', year: '114' },
     { key: 'hanlin',   name: '翰林', file: 'data/units_hanlin.json', year: '115' },
+    { key: 'nani',     name: '南一', file: 'data/units_nani.json', year: '115' },
   ];
   var PIVOT = 'kangxuan';
 

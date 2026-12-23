@@ -109,7 +109,7 @@
         var seen = {}, out = [];
         c.units.forEach(function(x) { C.tools(x).forEach(function(t) { if (!seen[t.url]) { seen[t.url] = 1; out.push('<a class="tool" href="' + esc(t.url) + '" target="_blank" rel="noopener">' + esc(t.name) + '</a>'); } }); });
         return list(out); }, 'last') +
-      '</div></div><p class="note">只有一版列出的先備，不代表另一版漏掉，因為各版手冊寫先備的詳細程度不同。</p>';
+      '</div></div><p class="note">只有一版列出的先備，不代表其他版漏掉，因為各版手冊寫先備的詳細程度不同。</p>';
   }
 
   // ── 查課綱 ──
@@ -122,7 +122,7 @@
         return [x.code, x.code + '　' + x.text.split(/[：:。]/)[0].slice(0, 18)]; }), e.code) + '</optgroup>'; }).join('') + '</select></label>' + PRINT + '</div>' +
       '<div class="codebox"><strong>' + e.code + '</strong>　' + esc(e.text) + (e.shifted ? ' <span class="tag whole">排在不同學期</span>' : '') + '</div>' +
       '<div class="scroll"><table><thead><tr>' + C.keys.map(function(k) { return '<th>' + NAME[k] + '</th>'; }).join('') + '</tr></thead><tbody><tr>' +
-      C.keys.map(function(k) { return '<td>' + (e.units[k].length ? list(e.units[k].map(function(u) { return unitLink(u); })) : '<span class="muted">這一版的手冊沒有列出這一條</span>') + '</td>'; }).join('') +
+      C.keys.map(function(k) { return '<td>' + (e.units[k].length ? list(e.units[k].map(function(u) { return unitLink(u); })) : '<span class="muted">這一版的手冊沒有把這一條列在單元裡</span>') + '</td>'; }).join('') +
       '</tr></tbody></table></div>' +
       '<div class="noprint"><h2>排在不同學期的課綱（' + shifted.length + ' 條）</h2><div class="quick">' +
       shifted.map(function(x) { return '<a class="code" data-go href="' + href({ code: x.code }) + '" title="' + esc(x.text) + '">' + x.code + '</a>'; }).join('') + '</div></div>' +

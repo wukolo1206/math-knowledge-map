@@ -1,13 +1,16 @@
-"""由 ../數學學習地圖/翰林對照/翰林單元與連線_v0.1.json 產生 data/units_hanlin.json。
+"""python -X utf8 scripts/build_units_version.py hanlin|nani
+由 ../數學學習地圖/<版本>對照/<版本>單元與連線_v0.1.json 產生 data/units_<代號>.json。
 只放單元名稱、課綱、先備後續與康軒對應，不放教冊原文（公開網站）。不會改動 data/units.json。"""
-import json, re
+import json, re, sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
-SRC = BASE.parent / '數學學習地圖' / '翰林對照' / '翰林單元與連線_v0.1.json'
+PUB = sys.argv[1]
+NAME, PREFIX = {'hanlin': ('翰林', 'hl-'), 'nani': ('南一', 'nn-')}[PUB]
+SRC = BASE.parent / '數學學習地圖' / f'{NAME}對照' / f'{NAME}單元與連線_v0.1.json'
 src = json.loads(SRC.read_text(encoding='utf-8'))
 kx = json.loads((BASE / 'data' / 'units.json').read_text(encoding='utf-8'))
-kx_ids = {u['id'] for u in kx}
+kx_dom = {u['id']: u['domain'] for u in kx}
 
 # 領域：依翰林「學習地圖」的列；單元跨兩列時取第一個出現的列
 DOMAIN = {
@@ -24,6 +27,10 @@ for name, s in DOMAIN.items():
     for k in s.split():
         assert k not in dom, k
         dom[k] = name
+
+def domain_of(s, key):
+    # 南一手冊沒有全冊領域分類，沿用第一個對應康軒單元的領域
+    return dom[key] if PUB == 'hanlin' else kx_dom[s['kx'][0]['id']]
 
 # 課綱文字一律取自課綱 PDF 原文（units.json 有部分 n-II 文字與課綱不符，不沿用）
 import fitz
@@ -62,19 +69,19 @@ text['S-4-1'] = text['N-4-10'].replace('同S-4-1', '同N-4-10')
 assert not [c for c, t in text.items() if '備註' in t or '；；' in t or not t.endswith(('。', '）'))]
 
 def hid(k):
-    return 'hl-' + k.replace('上', 'a-').replace('下', 'b-').replace('U', 'u')
+    return PREFIX + k.replace('上', 'a-').replace('下', 'b-').replace('U', 'u')
 
 units, by = [], {}
 for s in src['units']:
     m = re.fullmatch(r'(\d)([上下])U(\d+)', s['id'])
     u = {
-        'id': hid(s['id']), 'publisher': 'hanlin', 'grade': int(m[1]), 'semester': 1 if m[2] == '上' else 2,
-        'unit_number': int(m[3]), 'title': re.sub(r'(\d) 以內', r'\1以內', s['title']), 'domain': dom[m[1] + m[2] + m[3]],
+        'id': hid(s['id']), 'publisher': PUB, 'grade': int(m[1]), 'semester': 1 if m[2] == '上' else 2,
+        'unit_number': int(m[3]), 'title': re.sub(r'(\d) 以內', r'\1以內', s['title']), 'domain': domain_of(s, m[1] + m[2] + m[3]),
         'objectives': [], 'indicators': [{'code': c, 'text': text.get(c, '')} for c in s['codes']],
         'activities': [], 'prerequisites': [], 'successors': [], 'tools': [], 'notes': '',
-        'kx': s['kx'], 'source': '翰林115學年 ' + s['source'], 'corrections': [],
+        'kx': s['kx'], 'source': NAME + '115學年 ' + s['source'], 'corrections': [],
     }
-    assert all(x['id'] in kx_ids for x in s['kx'])
+    assert all(x['id'] in kx_dom for x in s['kx'])
     units.append(u)
     by[s['id']] = u
 for e in src['edges']:
@@ -86,7 +93,7 @@ for e in src['edges']:
     for c in e.get('corrected', []):
         other = b if c['in'] == e['from'] else a
         by[c['in']]['corrections'].append({'side': c['side'], 'original': c['original'], 'to': other['id']})
-out = BASE / 'data' / 'units_hanlin.json'
+out = BASE / 'data' / f'units_{PUB}.json'
 out.write_text(json.dumps(units, ensure_ascii=False, indent=1), encoding='utf-8', newline='\n')
 print(len(units), '單元', sum(len(u['successors']) for u in units), '連線',
       '更正', sum(len(u['corrections']) for u in units),

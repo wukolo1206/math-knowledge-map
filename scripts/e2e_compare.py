@@ -14,7 +14,7 @@ with sync_playwright() as p:
     def shot(n): pg.screenshot(path=f'{S}/{n}.png',full_page=True)
     pg.goto(B+'compare.html'); pg.wait_for_selector('table'); shot('c1')
     bad=lambda:[w for w in ('undefined','NaN','null','[object') if w in pg.inner_text('#main')]
-    for f,t in itertools.product(('kangxuan','hanlin'),repeat=2):
+    for f,t in itertools.product(('kangxuan','hanlin','nani'),repeat=2):
         pg.select_option('[data-key=from]',f); pg.select_option('[data-key=to]',t)
         for w in range(1,12):
             pg.select_option('[data-key=when]',str(w)); assert not bad(),(f,t,w)
@@ -23,7 +23,7 @@ with sync_playwright() as p:
     for g in range(1,7): pg.select_option('[data-key=grade]',str(g)); assert not bad(); print(g,pg.inner_text('.sub'))
     pg.select_option('[data-key=grade]','4'); shot('c2'); n=pg.locator('tbody tr').count(); pg.check('[data-key=diff]'); print('只看不同',n,pg.locator('tbody tr').count())
     pg.locator('tbody a[data-go]').nth(2).click(); print(pg.url); shot('c3')
-    ids=pg.evaluate("Promise.all(['data/units.json','data/units_hanlin.json'].map(f=>fetch(f).then(r=>r.json()))).then(a=>a.flat().map(u=>u.id))")
+    ids=pg.evaluate("Promise.all(['data/units.json','data/units_hanlin.json','data/units_nani.json'].map(f=>fetch(f).then(r=>r.json()))).then(a=>a.flat().map(u=>u.id))")
     for i in ids[::1]:
         pg.evaluate("i=>{history.pushState(null,'','compare.html?tab=unit&unit='+encodeURIComponent(i));dispatchEvent(new PopStateEvent('popstate'))}",i); assert not bad(),i
         assert pg.input_value('[data-key=unit]')==i
@@ -36,6 +36,15 @@ with sync_playwright() as p:
     pg.go_back(); print('上一頁',pg.input_value('[data-key=code]')); pg.go_forward()
     pg.locator('tbody a.unit').nth(1).click(); pg.wait_for_selector('.cross-item'); pg.wait_for_timeout(600); print('到地圖',pg.inner_text('.card-title'),pg.url)
     pg.screenshot(path=S+'/c5.png'); pg.click('.cross-compare'); pg.wait_for_selector('.cols'); print(pg.url)
+    # 地圖：三版逐張卡點開
+    ds=pg.evaluate("Promise.all(['units','units_hanlin','units_nani'].map(f=>fetch('data/'+f+'.json').then(r=>r.json()))).then(a=>a.map(d=>d.map(u=>u.id)))")
+    for pub,idl in zip(('kangxuan','hanlin','nani'),ds):
+        pg.goto(B+'index.html?pub='+pub); pg.wait_for_selector('#compare-link'); pg.click(f'[data-pub={pub}]'); cr=[]
+        for i in idl:
+            t=pg.evaluate("i=>{selectUnit(i);const p=document.getElementById('card-panel');return [p.innerText,[...p.querySelectorAll('.cross-item')].map(e=>e.getAttribute('onclick').split(\"'\")[1])]}",i)
+            assert not [w for w in ('undefined','NaN','[object') if w in t[0]],i; cr.append(set(t[1])); assert len(cr[-1])==2 and pub not in cr[-1],(i,cr[-1])
+        print('地圖',pub,len(idl)); pg.wait_for_timeout(700)
+        pg.evaluate("i=>selectUnit(i)",idl[idl.index({'kangxuan':'3u-u6-面積','hanlin':'hl-3b-u9','nani':'nn-3b-u10'}[pub])]); pg.wait_for_timeout(900); pg.screenshot(path=f'{S}/m_{pub}.png')
     pg.goto(B+'index.html'); pg.wait_for_selector('#compare-link'); pg.click('#compare-link'); pg.wait_for_selector('table'); print(pg.url)
     m=b.new_page(viewport={'width':820,'height':1180}); m.goto(B+'compare.html'); m.wait_for_selector('table'); m.screenshot(path=S+'/c6.png'); print('平板橫向溢出',m.evaluate('document.documentElement.scrollWidth-innerWidth'))
     m.set_viewport_size({'width':390,'height':800}); print('手機溢出',m.evaluate('document.documentElement.scrollWidth-innerWidth'))

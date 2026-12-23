@@ -1,0 +1,5035 @@
+[
+ {
+  "id": "nn-1a-u1",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 1,
+  "title": "數到10",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-1",
+    "text": "理解一千以內數的位值結構，據以做為四則運算之基礎。"
+   },
+   {
+    "code": "N-1-1",
+    "text": "一百以內的數：含操作活動。用數表示多少與順序。結合數數、位值表徵、位值表。位值單位「個」和「十」。位值單位換算。認識0 的位值意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [],
+  "successors": [
+   "nn-1a-u3",
+   "nn-1a-u4",
+   "nn-1a-u5",
+   "nn-1a-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u1-10-以內的數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.9",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u2",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 2,
+  "title": "比長短",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-7",
+    "text": "理解長度及其常用單位，並做實測、估測與計算。"
+   },
+   {
+    "code": "N-1-5",
+    "text": "長度（同S-1-1）：以操作活動為主。初步認識、直接比較、間接比較（含個別單位）。"
+   },
+   {
+    "code": "S-1-1",
+    "text": "長度（同N-1-5）：以操作活動為主。初步認識、直接比較、間接比較（含個別單位）。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [],
+  "successors": [
+   "nn-1b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u2-比長短",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.23",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u3",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 3,
+  "title": "分與合",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   },
+   {
+    "code": "N-1-3",
+    "text": "基本加減法：以操作活動為主。以熟練為目標。指1到10 之數與1 到10 之數的加法，及反向的減法計算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u1"
+  ],
+  "successors": [
+   "nn-1a-u4",
+   "nn-1a-u6",
+   "nn-1a-u8",
+   "nn-1b-u2",
+   "nn-1b-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u4-分與合",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.37",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u4",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 4,
+  "title": "順序和多少",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-1",
+    "text": "理解一千以內數的位值結構，據以做為四則運算之基礎。"
+   },
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "N-1-1",
+    "text": "一百以內的數：含操作活動。用數表示多少與順序。結合數數、位值表徵、位值表。位值單位「個」和「十」。位值單位換算。認識0 的位值意義。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u1",
+   "nn-1a-u3"
+  ],
+  "successors": [
+   "nn-1a-u5",
+   "nn-1a-u6",
+   "nn-1a-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u3-排順序-比多少",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.51",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u5",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 5,
+  "title": "數到30",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-1",
+    "text": "理解一千以內數的位值結構，據以做為四則運算之基礎。"
+   },
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "N-1-1",
+    "text": "一百以內的數：含操作活動。用數表示多少與順序。結合數數、位值表徵、位值表。位值單位「個」和「十」。位值單位換算。認識0 的位值意義。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u1",
+   "nn-1a-u4"
+  ],
+  "successors": [
+   "nn-1b-u1",
+   "nn-1b-u2",
+   "nn-1b-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u6-30-以內的數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.66",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u6",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 6,
+  "title": "加一加",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "r-I-2",
+    "text": "認識加法和乘法的運算規律。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   },
+   {
+    "code": "N-1-3",
+    "text": "基本加減法：以操作活動為主。以熟練為目標。指1到10 之數與1 到10 之數的加法，及反向的減法計算。"
+   },
+   {
+    "code": "R-1-1",
+    "text": "算式與符號：含加減算式中的數、加號、減號、等號。以說、讀、聽、寫、做檢驗學生的理解。適用於後續階段。"
+   },
+   {
+    "code": "R-1-2",
+    "text": "兩數相加的順序不影響其和：加法交換律。可併入其他教學活動。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u1",
+   "nn-1a-u3",
+   "nn-1a-u4"
+  ],
+  "successors": [
+   "nn-1a-u8",
+   "nn-1b-u2",
+   "nn-1b-u4",
+   "nn-1b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u7-10-以內的加法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.87",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u7",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 7,
+  "title": "認識形狀",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-I-1",
+    "text": "從操作活動，初步認識物體與常見幾何形體的幾何特徵。"
+   },
+   {
+    "code": "S-1-2",
+    "text": "形體的操作：以操作活動為主。描繪、複製、拼貼、堆疊。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [],
+  "successors": [
+   "nn-1b-u5",
+   "nn-1b-u9",
+   "nn-2a-u10",
+   "nn-2b-u10",
+   "nn-3a-u9",
+   "nn-3b-u2",
+   "nn-4b-u10"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u5-方盒-圓罐-球",
+    "partial": false
+   },
+   {
+    "id": "1d-u3-圖形與分類",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.103",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u8",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 8,
+  "title": "減一減與加減應用",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   },
+   {
+    "code": "N-1-3",
+    "text": "基本加減法：以操作活動為主。以熟練為目標。指1到10 之數與1 到10 之數的加法，及反向的減法計算。"
+   },
+   {
+    "code": "R-1-1",
+    "text": "算式與符號：含加減算式中的數、加號、減號、等號。以說、讀、聽、寫、做檢驗學生的理解。適用於後續階段。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u3",
+   "nn-1a-u4",
+   "nn-1a-u6"
+  ],
+  "successors": [
+   "nn-1b-u4",
+   "nn-1b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u8-10-以內的減法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.115",
+  "corrections": []
+ },
+ {
+  "id": "nn-1a-u9",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 1,
+  "unit_number": 9,
+  "title": "讀鐘錶",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-9",
+    "text": "認識時刻與時間常用單位。"
+   },
+   {
+    "code": "N-1-6",
+    "text": "日常時間用語：以操作活動為主。簡單日期報讀「幾月幾日」；「明天」、「今天」、「昨天」；「上午」、「中午」、「下午」、「晚上」。簡單時刻報讀「整點」與「半點」。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [],
+  "successors": [
+   "nn-1b-u6",
+   "nn-2a-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1u-u9-幾點鐘",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1上教師手冊 p.131",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u1",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 1,
+  "title": "數到100",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-1",
+    "text": "理解一千以內數的位值結構，據以做為四則運算之基礎。"
+   },
+   {
+    "code": "N-1-1",
+    "text": "一百以內的數：含操作活動。用數表示多少與順序。結合數數、位值表徵、位值表。位值單位「個」和「十」。位值單位換算。認識0 的位值意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u5"
+  ],
+  "successors": [
+   "nn-1b-u6",
+   "nn-1b-u7",
+   "nn-2a-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u6-100-以內的數",
+    "partial": false
+   },
+   {
+    "id": "1d-u1-50-以內的數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.9",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u2",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 2,
+  "title": "18以內的加法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   },
+   {
+    "code": "N-1-3",
+    "text": "基本加減法：以操作活動為主。以熟練為目標。指1到10 之數與1 到10 之數的加法，及反向的減法計算。"
+   },
+   {
+    "code": "R-1-1",
+    "text": "算式與符號：含加減算式中的數、加號、減號、等號。以說、讀、聽、寫、做檢驗學生的理解。適用於後續階段。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u3",
+   "nn-1a-u5",
+   "nn-1a-u6"
+  ],
+  "successors": [
+   "nn-1b-u4",
+   "nn-1b-u8",
+   "nn-2a-u2",
+   "nn-2a-u7",
+   "nn-2a-u9"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u2-18-以內的加法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.33",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u3",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 3,
+  "title": "長度",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-7",
+    "text": "理解長度及其常用單位，並做實測、估測與計算。"
+   },
+   {
+    "code": "N-1-5",
+    "text": "長度（同S-1-1）：以操作活動為主。初步認識、直接比較、間接比較（含個別單位）。"
+   },
+   {
+    "code": "S-1-1",
+    "text": "長度（同N-1-5）：以操作活動為主。初步認識、直接比較、間接比較（含個別單位）。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u2"
+  ],
+  "successors": [
+   "nn-2a-u3",
+   "nn-2b-u10"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u5-有多長",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.51",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u4",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 4,
+  "title": "18以內的減法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   },
+   {
+    "code": "N-1-3",
+    "text": "基本加減法：以操作活動為主。以熟練為目標。指1到10 之數與1 到10 之數的加法，及反向的減法計算。"
+   },
+   {
+    "code": "R-1-1",
+    "text": "算式與符號：含加減算式中的數、加號、減號、等號。以說、讀、聽、寫、做檢驗學生的理解。適用於後續階段。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u3",
+   "nn-1a-u6",
+   "nn-1a-u8",
+   "nn-1b-u2"
+  ],
+  "successors": [
+   "nn-1b-u8",
+   "nn-2a-u2",
+   "nn-2a-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u4-18-以內的減法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.67",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u5",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 5,
+  "title": "圖形和形體",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-I-1",
+    "text": "從操作活動，初步認識物體與常見幾何形體的幾何特徵。"
+   },
+   {
+    "code": "S-1-2",
+    "text": "形體的操作：以操作活動為主。描繪、複製、拼貼、堆疊。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u7"
+  ],
+  "successors": [
+   "nn-2a-u10",
+   "nn-2b-u10",
+   "nn-4b-u10"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u3-圖形與分類",
+    "partial": true
+   },
+   {
+    "id": "1u-u5-方盒-圓罐-球",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.87",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u6",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 6,
+  "title": "幾月幾日",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-9",
+    "text": "認識時刻與時間常用單位。"
+   },
+   {
+    "code": "N-1-6",
+    "text": "日常時間用語：以操作活動為主。簡單日期報讀「幾月幾日」；「明天」、「今天」、「昨天」；「上午」、「中午」、「下午」、「晚上」。簡單時刻報讀「整點」與「半點」。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u9",
+   "nn-1b-u1"
+  ],
+  "successors": [
+   "nn-2b-u4",
+   "nn-3b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u9-幾月幾日星期幾",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.107",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u7",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 7,
+  "title": "錢幣",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "N-1-4",
+    "text": "解題：1 元、5 元、10 元、50 元、100 元。以操作活動為主。數錢、換錢、找錢。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u5",
+   "nn-1b-u1"
+  ],
+  "successors": [
+   "nn-1b-u8",
+   "nn-2a-u1",
+   "nn-2b-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u7-認識錢幣",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.123",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u8",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 8,
+  "title": "二位數的加減",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-1-2",
+    "text": "加法和減法：加法和減法的意義與應用。含「添加型」、「併加型」、「拿走型」、「比較型」等應用問題。加法和減法算式。"
+   },
+   {
+    "code": "N-1-3",
+    "text": "基本加減法：以操作活動為主。以熟練為目標。指1到10 之數與1 到10 之數的加法，及反向的減法計算。"
+   },
+   {
+    "code": "R-1-1",
+    "text": "算式與符號：含加減算式中的數、加號、減號、等號。以說、讀、聽、寫、做檢驗學生的理解。適用於後續階段。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u6",
+   "nn-1a-u8",
+   "nn-1b-u2",
+   "nn-1b-u4",
+   "nn-1b-u7"
+  ],
+  "successors": [
+   "nn-2a-u2",
+   "nn-2a-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u8-二位數的加減",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.142",
+  "corrections": []
+ },
+ {
+  "id": "nn-1b-u9",
+  "publisher": "nani",
+  "grade": 1,
+  "semester": 2,
+  "unit_number": 9,
+  "title": "做紀錄",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "d-I-1",
+    "text": "認識分類的模式，能主動蒐集資料、分類，並做簡單的呈現與說明。"
+   },
+   {
+    "code": "D-1-1",
+    "text": "簡單分類：以操作活動為主。能蒐集、分類、記錄、呈現日常生活物品，報讀、說明已處理好之分類。觀察分類的模式，知道同一組資料可有不同的分類方式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u7"
+  ],
+  "successors": [
+   "nn-3b-u10",
+   "nn-4b-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "1d-u3-圖形與分類",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 1下教師手冊 p.163",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u1",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 1,
+  "title": "數到300",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-1",
+    "text": "理解一千以內數的位值結構，據以做為四則運算之基礎。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-2-1",
+    "text": "一千以內的數：含位值積木操作活動。結合點數、位值表徵、位值表。位值單位「百」。位值單位換算。"
+   },
+   {
+    "code": "R-2-1",
+    "text": "大小關係與遞移律：「>」與「<」符號在算式中的意義，大小的遞移關係。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u1",
+   "nn-1b-u7"
+  ],
+  "successors": [
+   "nn-2a-u7",
+   "nn-2a-u9",
+   "nn-2b-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u1-200-以內的數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.10",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u2",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 2,
+  "title": "二位數的加減",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "N-2-2",
+    "text": "加減算式與直式計算：用位值理解多位數加減計算的原理與方法。初期可操作、橫式、直式等方法並陳，二年級最後歸結於直式計算，做為後續更大位數計算之基礎。直式計算的基礎為位值概念與基本加減法，教師須說明直式計算的合理性。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u2",
+   "nn-1b-u4",
+   "nn-1b-u8"
+  ],
+  "successors": [
+   "nn-2a-u4",
+   "nn-2a-u6",
+   "nn-2b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u2-二位數的直式加減",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.29",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u3",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 3,
+  "title": "幾公分",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-7",
+    "text": "理解長度及其常用單位，並做實測、估測與計算。"
+   },
+   {
+    "code": "N-2-11",
+    "text": "長度：「公分」、「公尺」。實測、量感、估測與計算。單位換算。"
+   },
+   {
+    "code": "S-2-3",
+    "text": "直尺操作：測量長度。報讀公分數。指定長度之線段作圖。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u3"
+  ],
+  "successors": [
+   "nn-2b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u3-量長度",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.49",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u4",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 4,
+  "title": "加減的關係與應用",
+  "domain": "關係",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "r-I-3",
+    "text": "認識加減互逆，並能應用與解題。"
+   },
+   {
+    "code": "N-2-3",
+    "text": "解題：加減應用問題。加數、被加數、減數、被減數未知之應用解題。連結加與減的關係（R-2-4）。"
+   },
+   {
+    "code": "R-2-1",
+    "text": "大小關係與遞移律：「>」與「<」符號在算式中的意義，大小的遞移關係。"
+   },
+   {
+    "code": "R-2-4",
+    "text": "加法與減法的關係：加減互逆。應用於驗算與解題。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u4",
+   "nn-1b-u8",
+   "nn-2a-u2"
+  ],
+  "successors": [
+   "nn-2b-u2",
+   "nn-2b-u7",
+   "nn-6a-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u4-加減關係與應用",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.66",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u5",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 5,
+  "title": "容量",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-8",
+    "text": "認識容量、重量、面積。"
+   },
+   {
+    "code": "N-2-12",
+    "text": "容量、重量、面積：以操作活動為主。此階段量的教學應包含初步認識、直接比較、間接比較（含個別單位）。不同的量應分不同的單元學習。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [],
+  "successors": [
+   "nn-3a-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u10-容量與重量",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.85",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u6",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 6,
+  "title": "兩步驟的加減",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-5",
+    "text": "在具體情境中，解決簡單兩步驟應用問題。"
+   },
+   {
+    "code": "r-I-2",
+    "text": "認識加法和乘法的運算規律。"
+   },
+   {
+    "code": "N-2-8",
+    "text": "解題：兩步驟應用問題（加、減、乘）。加減混合、加與乘、減與乘之應用解題。不含併式。不含連乘。"
+   },
+   {
+    "code": "R-2-2",
+    "text": "三數相加，順序改變不影響其和：加法交換律和結合律的綜合。可併入其他教學活動。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u2"
+  ],
+  "successors": [
+   "nn-2b-u7",
+   "nn-3b-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u6-兩步驟的加減",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.105",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u7",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 7,
+  "title": "2、5、4、8的乘法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-4",
+    "text": "理解乘法的意義，熟練十十乘法，並初步進行分裝與平分的除法活動。"
+   },
+   {
+    "code": "N-2-6",
+    "text": "乘法：乘法的意義與應用。在學習乘法過程，逐步發展「倍」的概念，做為統整乘法應用情境的語言。"
+   },
+   {
+    "code": "N-2-7",
+    "text": "十十乘法：乘除直式計算的基礎，以熟練為目標。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u2",
+   "nn-2a-u1"
+  ],
+  "successors": [
+   "nn-2a-u9",
+   "nn-2b-u5",
+   "nn-2b-u7",
+   "nn-2b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u7-2-5-4-8-的乘法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.122",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u8",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 8,
+  "title": "幾時幾分",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-9",
+    "text": "認識時刻與時間常用單位。"
+   },
+   {
+    "code": "N-2-13",
+    "text": "鐘面的時刻：以操作活動為主。以鐘面時針與分針之位置認識「幾時幾分」。含兩整時時刻之間的整時點數（時間加減的前置經驗）。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u9"
+  ],
+  "successors": [
+   "nn-3b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u8-幾時幾分",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.139",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u9",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 9,
+  "title": "3、6、7、9的乘法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-4",
+    "text": "理解乘法的意義，熟練十十乘法，並初步進行分裝與平分的除法活動。"
+   },
+   {
+    "code": "N-2-6",
+    "text": "乘法：乘法的意義與應用。在學習乘法過程，逐步發展「倍」的概念，做為統整乘法應用情境的語言。"
+   },
+   {
+    "code": "N-2-7",
+    "text": "十十乘法：乘除直式計算的基礎，以熟練為目標。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u2",
+   "nn-2a-u1",
+   "nn-2a-u7"
+  ],
+  "successors": [
+   "nn-2b-u5",
+   "nn-2b-u7",
+   "nn-2b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u9-3-6-9-7-的乘法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.154",
+  "corrections": []
+ },
+ {
+  "id": "nn-2a-u10",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 1,
+  "unit_number": 10,
+  "title": "平面圖形",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-7",
+    "text": "理解長度及其常用單位，並做實測、估測與計算。"
+   },
+   {
+    "code": "s-I-1",
+    "text": "從操作活動，初步認識物體與常見幾何形體的幾何特徵。"
+   },
+   {
+    "code": "d-I-1",
+    "text": "認識分類的模式，能主動蒐集資料、分類，並做簡單的呈現與說明。"
+   },
+   {
+    "code": "S-2-1",
+    "text": "物體之幾何特徵：以操作活動為主。進行辨認與描述之活動。藉由實際物體認識簡單幾何形體（包含平面圖形與立體形體），並連結幾何概念（如長、短、大、小等）。"
+   },
+   {
+    "code": "S-2-2",
+    "text": "簡單幾何形體：以操作活動為主。包含平面圖形與立體形體。辨認與描述平面圖形與立體形體的幾何特徵並做分類。"
+   },
+   {
+    "code": "S-2-4",
+    "text": "平面圖形的邊長：以操作活動與直尺實測為主。認識特殊幾何圖形的邊長關係。含周長的計算活動。"
+   },
+   {
+    "code": "D-2-1",
+    "text": "分類與呈現：以操作活動為主。能蒐集、分類、記錄、呈現資料、生活物件或幾何形體。討論分類之中還可以再分類的情況。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u7",
+   "nn-1b-u5"
+  ],
+  "successors": [
+   "nn-3a-u5",
+   "nn-3b-u5",
+   "nn-5a-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u3-平面圖形",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2上教師手冊 p.169",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u1",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 1,
+  "title": "數到1000",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-1",
+    "text": "理解一千以內數的位值結構，據以做為四則運算之基礎。"
+   },
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-2-1",
+    "text": "一千以內的數：含位值積木操作活動。結合點數、位值表徵、位值表。位值單位「百」。位值單位換算。"
+   },
+   {
+    "code": "N-2-5",
+    "text": "解題：100 元、500 元、1000元。以操作活動為主兼及計算。容許多元策略，協助建立數感。包含已學習之更小幣值。"
+   },
+   {
+    "code": "R-2-1",
+    "text": "大小關係與遞移律：「>」與「<」符號在算式中的意義，大小的遞移關係。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u7",
+   "nn-2a-u1"
+  ],
+  "successors": [
+   "nn-3a-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u1-1000-以內的數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.9",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u2",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 2,
+  "title": "加加減減",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-2",
+    "text": "理解加法和減法的意義，熟練基本加減法並能流暢計算。"
+   },
+   {
+    "code": "n-I-3",
+    "text": "應用加法和減法的計算或估算於日常應用解題。"
+   },
+   {
+    "code": "N-2-2",
+    "text": "加減算式與直式計算：用位值理解多位數加減計算的原理與方法。初期可操作、橫式、直式等方法並陳，二年級最後歸結於直式計算，做為後續更大位數計算之基礎。直式計算的基礎為位值概念與基本加減法，教師須說明直式計算的合理性。"
+   },
+   {
+    "code": "N-2-3",
+    "text": "解題：加減應用問題。加數、被加數、減數、被減數未知之應用解題。連結加與減的關係（R-2-4）。"
+   },
+   {
+    "code": "N-2-4",
+    "text": "解題：簡單加減估算。具體生活情境。以百位數估算為主。"
+   },
+   {
+    "code": "R-2-2",
+    "text": "三數相加，順序改變不影響其和：加法交換律和結合律的綜合。可併入其他教學活動。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u2",
+   "nn-2a-u4"
+  ],
+  "successors": [
+   "nn-3a-u2",
+   "nn-4b-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u2-三位數的加減",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.31",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u3",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 3,
+  "title": "幾公尺",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-7",
+    "text": "理解長度及其常用單位，並做實測、估測與計算。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-2-11",
+    "text": "長度：「公分」、「公尺」。實測、量感、估測與計算。單位換算。"
+   },
+   {
+    "code": "R-2-1",
+    "text": "大小關係與遞移律：「>」與「<」符號在算式中的意義，大小的遞移關係。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u3"
+  ],
+  "successors": [
+   "nn-3a-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u7-公尺和公分",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.51",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u4",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 4,
+  "title": "年月日",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-9",
+    "text": "認識時刻與時間常用單位。"
+   },
+   {
+    "code": "N-2-14",
+    "text": "時間：「年」、「月」、「星期」、「日」。理解所列時間單位之關係與約定。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u6"
+  ],
+  "successors": [
+   "nn-3b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u4-年-月-日",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.67",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u5",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 5,
+  "title": "0、1、10的乘法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-4",
+    "text": "理解乘法的意義，熟練十十乘法，並初步進行分裝與平分的除法活動。"
+   },
+   {
+    "code": "r-I-2",
+    "text": "認識加法和乘法的運算規律。"
+   },
+   {
+    "code": "N-2-6",
+    "text": "乘法：乘法的意義與應用。在學習乘法過程，逐步發展「倍」的概念，做為統整乘法應用情境的語言。"
+   },
+   {
+    "code": "N-2-7",
+    "text": "十十乘法：乘除直式計算的基礎，以熟練為目標。"
+   },
+   {
+    "code": "R-2-3",
+    "text": "兩數相乘的順序不影響其積：乘法交換律。可併入其他教學活動。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u7",
+   "nn-2a-u9"
+  ],
+  "successors": [
+   "nn-2b-u7",
+   "nn-2b-u8",
+   "nn-3a-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u5-乘法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.82",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u6",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 6,
+  "title": "重量",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-8",
+    "text": "認識容量、重量、面積。"
+   },
+   {
+    "code": "r-I-1",
+    "text": "學習數學語言中的運算符號、關係符號、算式約定。"
+   },
+   {
+    "code": "N-2-12",
+    "text": "容量、重量、面積：以操作活動為主。此階段量的教學應包含初步認識、直接比較、間接比較（含個別單位）。不同的量應分不同的單元學習。"
+   },
+   {
+    "code": "R-2-1",
+    "text": "大小關係與遞移律：「>」與「<」符號在算式中的意義，大小的遞移關係。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [],
+  "successors": [
+   "nn-3b-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u10-容量與重量",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.107",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u7",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 7,
+  "title": "兩步驟的計算",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-5",
+    "text": "在具體情境中，解決簡單兩步驟應用問題。"
+   },
+   {
+    "code": "N-2-8",
+    "text": "解題：兩步驟應用問題（加、減、乘）。加減混合、加與乘、減與乘之應用解題。不含併式。不含連乘。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u4",
+   "nn-2a-u6",
+   "nn-2a-u7",
+   "nn-2a-u9",
+   "nn-2b-u5"
+  ],
+  "successors": [
+   "nn-3a-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u6-兩步驟應用問題",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.123",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u8",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 8,
+  "title": "分東西",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-4",
+    "text": "理解乘法的意義，熟練十十乘法，並初步進行分裝與平分的除法活動。"
+   },
+   {
+    "code": "N-2-9",
+    "text": "解題：分裝與平分。以操作活動為主。除法前置經驗。理解分裝與平分之意義與方法。引導學生在解題過程，發現問題和乘法模式的關連。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u7",
+   "nn-2a-u9",
+   "nn-2b-u5"
+  ],
+  "successors": [
+   "nn-2b-u9",
+   "nn-3a-u6",
+   "nn-3a-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u9-分分看",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.138",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u9",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 9,
+  "title": "單位分數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-6",
+    "text": "認識單位分數。"
+   },
+   {
+    "code": "N-2-10",
+    "text": "單位分數的認識：從等分配的活動（如摺紙）認識單部分為全部的「幾分之一」。知道日常語言「的一半」、「的二分之一」、「的四分之一」的溝通意義。在已等分割之格圖中，能說明一格為全部的「幾分之一」。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u8"
+  ],
+  "successors": [
+   "nn-3a-u8",
+   "nn-3b-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2d-u10-分數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.155",
+  "corrections": []
+ },
+ {
+  "id": "nn-2b-u10",
+  "publisher": "nani",
+  "grade": 2,
+  "semester": 2,
+  "unit_number": 10,
+  "title": "面的大小與立體",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-I-8",
+    "text": "認識容量、重量、面積。"
+   },
+   {
+    "code": "s-I-1",
+    "text": "從操作活動，初步認識物體與常見幾何形體的幾何特徵。"
+   },
+   {
+    "code": "d-I-1",
+    "text": "認識分類的模式，能主動蒐集資料、分類，並做簡單的呈現與說明。"
+   },
+   {
+    "code": "N-2-12",
+    "text": "容量、重量、面積：以操作活動為主。此階段量的教學應包含初步認識、直接比較、間接比較（含個別單位）。不同的量應分不同的單元學習。"
+   },
+   {
+    "code": "S-2-1",
+    "text": "物體之幾何特徵：以操作活動為主。進行辨認與描述之活動。藉由實際物體認識簡單幾何形體（包含平面圖形與立體形體），並連結幾何概念（如長、短、大、小等）。"
+   },
+   {
+    "code": "S-2-2",
+    "text": "簡單幾何形體：以操作活動為主。包含平面圖形與立體形體。辨認與描述平面圖形與立體形體的幾何特徵並做分類。"
+   },
+   {
+    "code": "S-2-5",
+    "text": "面積：以具體操作為主。初步認識、直接比較、間接比較（含個別單位）。"
+   },
+   {
+    "code": "D-2-1",
+    "text": "分類與呈現：以操作活動為主。能蒐集、分類、記錄、呈現資料、生活物件或幾何形體。討論分類之中還可以再分類的情況。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u7",
+   "nn-1b-u3",
+   "nn-1b-u5"
+  ],
+  "successors": [
+   "nn-3b-u5",
+   "nn-4a-u5",
+   "nn-4b-u7",
+   "nn-5a-u10",
+   "nn-5b-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "2u-u5-面積的大小比較",
+    "partial": false
+   },
+   {
+    "id": "2d-u8-分類與立體形體",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 2下教師手冊 p.172",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u1",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 1,
+  "title": "數到10000",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-1",
+    "text": "理解一億以內數的位值結構，並據以作為各種運算與估算之基礎。"
+   },
+   {
+    "code": "n-II-8",
+    "text": "能在數線標示整數、分數、小數並做比較與加減，理解整數、分數、小數都是數。"
+   },
+   {
+    "code": "N-3-1",
+    "text": "一萬以內的數：含位值積木操作活動。結合點數、位值表徵、位值表。位值單位「千」。位值單位換算。"
+   },
+   {
+    "code": "N-3-11",
+    "text": "整數數線：認識數線，含報讀與標示。連結數序、長度、尺的經驗，理解在數線上做比較、加、減的意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u1"
+  ],
+  "successors": [
+   "nn-4a-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u1-10000以內的數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.9",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u2",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 2,
+  "title": "四位數的加減",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-2",
+    "text": "熟練較大位數之加、減、乘計算或估算，並能應用於日常解題。"
+   },
+   {
+    "code": "n-II-4",
+    "text": "解決四則估算之日常應用問題。"
+   },
+   {
+    "code": "N-3-2",
+    "text": "加減直式計算：含加、減法多次進、退位。"
+   },
+   {
+    "code": "N-3-8",
+    "text": "解題：四則估算。具體生活情境。較大位數之估算策略。能用估算檢驗計算結果的合理性。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u2"
+  ],
+  "successors": [
+   "nn-4a-u1",
+   "nn-4a-u8",
+   "nn-4b-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u2-四位數的加減",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.32",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u3",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 3,
+  "title": "乘法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-2",
+    "text": "熟練較大位數之加、減、乘計算或估算，並能應用於日常解題。"
+   },
+   {
+    "code": "n-II-4",
+    "text": "解決四則估算之日常應用問題。"
+   },
+   {
+    "code": "N-3-3",
+    "text": "乘以一位數：乘法直式計算。教師用位值的概念說明直式計算的合理性。被乘數為二、三位數。"
+   },
+   {
+    "code": "N-3-8",
+    "text": "解題：四則估算。具體生活情境。較大位數之估算策略。能用估算檢驗計算結果的合理性。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u5",
+   "nn-2b-u7"
+  ],
+  "successors": [
+   "nn-3b-u1",
+   "nn-3b-u4",
+   "nn-3b-u8",
+   "nn-4a-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u4-乘法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.55",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u4",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 4,
+  "title": "幾毫米",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "N-3-12",
+    "text": "長度：「毫米」。實測、量感、估測與計算。單位換算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u3"
+  ],
+  "successors": [
+   "nn-4a-u10"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u3-毫米",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.81",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u5",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 5,
+  "title": "角、正方形和長方形",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "N-3-13",
+    "text": "角與角度（同S-3-1）：以具體操作為主。初步認識角和角度。角度的直接比較與間接比較。認識直角。"
+   },
+   {
+    "code": "S-3-1",
+    "text": "角與角度（同N-3-13）：以具體操作為主。初步認識角和角度。角度的直接比較與間接比較。認識直角。"
+   },
+   {
+    "code": "S-3-2",
+    "text": "正方形和長方形：以邊與角的特徵來定義正方形和長方形。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u10"
+  ],
+  "successors": [
+   "nn-4a-u3",
+   "nn-4a-u5",
+   "nn-4b-u2",
+   "nn-4b-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u5-角",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.103",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u6",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 6,
+  "title": "除法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-3",
+    "text": "理解除法的意義，能做計算與估算，並能應用於日常解題。"
+   },
+   {
+    "code": "N-3-4",
+    "text": "除法：除法的意義與應用。基於N-2-9 之學習，透過幾個一數的解題方法，理解如何用乘法解決除法問題。熟練十十乘法範圍的除法，做為估商的基礎。"
+   },
+   {
+    "code": "N-3-5",
+    "text": "除以一位數：除法直式計算。教師用位值的概念說明直式計算的合理性。被除數為二、三位數。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u8"
+  ],
+  "successors": [
+   "nn-3b-u1",
+   "nn-3b-u4",
+   "nn-3b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u7-除法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.124",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u7",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 7,
+  "title": "公升和毫升",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "N-3-15",
+    "text": "容量：「公升」、「毫升」。實測、量感、估測與計算。單位換算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u5"
+  ],
+  "successors": [
+   "nn-5b-u9"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u8-公升和毫升",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.147",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u8",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 8,
+  "title": "分數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-6",
+    "text": "理解同分母分數的加、減、整數倍的意義、計算與應用。認識等值分數的意義，並應用於認識簡單異分母分數之比較與加減的意義。"
+   },
+   {
+    "code": "N-3-9",
+    "text": "簡單同分母分數：結合操作活動與整數經驗。簡單同分母分數比較、加、減的意義。牽涉之分數與運算結果皆不超過2。以單位分數之點數為基礎，連結整數之比較、加、減。知道「和等於1」的意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u8",
+   "nn-2b-u9"
+  ],
+  "successors": [
+   "nn-3b-u7",
+   "nn-4a-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u9-分數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.167",
+  "corrections": []
+ },
+ {
+  "id": "nn-3a-u9",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 1,
+  "unit_number": 9,
+  "title": "圓",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-II-3",
+    "text": "透過平面圖形的構成要素，認識常見三角形、常見四邊形與圓。"
+   },
+   {
+    "code": "S-3-3",
+    "text": "圓：「圓心」、「圓周」、「半徑」與「直徑」。能使用圓規畫指定半徑的圓。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u7"
+  ],
+  "successors": [
+   "nn-5b-u4",
+   "nn-6a-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u6-圓",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3上教師手冊 p.181",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u1",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 1,
+  "title": "除法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-3",
+    "text": "理解除法的意義，能做計算與估算，並能應用於日常解題。"
+   },
+   {
+    "code": "n-II-5",
+    "text": "在具體情境中，解決兩步驟應用問題。"
+   },
+   {
+    "code": "N-3-5",
+    "text": "除以一位數：除法直式計算。教師用位值的概念說明直式計算的合理性。被除數為二、三位數。"
+   },
+   {
+    "code": "N-3-7",
+    "text": "解題：兩步驟應用問題（加減與除、連乘）。連乘、加與除、減與除之應用解題。不含併式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u3",
+   "nn-3a-u6"
+  ],
+  "successors": [
+   "nn-3b-u4",
+   "nn-3b-u8",
+   "nn-4a-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u2-除法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.10",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u2",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 2,
+  "title": "找規律",
+  "domain": "關係",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "r-II-2",
+    "text": "認識一維及二維之數量模式，並能說明與簡單推理。"
+   },
+   {
+    "code": "R-3-2",
+    "text": "數量模式與推理（I）：以操作活動為主。一維變化模式之觀察與推理，例如數列、一維圖表等。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u7"
+  ],
+  "successors": [
+   "nn-4a-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u3-尋找規律",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.37",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u3",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 3,
+  "title": "時間",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-10",
+    "text": "理解時間的加減運算，並應用於日常的時間加減問題。"
+   },
+   {
+    "code": "N-3-17",
+    "text": "時間：「日」、「時」、「分」、「秒」。實測、量感、估測與計算。時間單位的換算。認識時間加減問題的類型。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u6",
+   "nn-2a-u8",
+   "nn-2b-u4"
+  ],
+  "successors": [
+   "nn-4b-u9"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u8-時間",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.53",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u4",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 4,
+  "title": "兩步驟的計算",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-5",
+    "text": "在具體情境中，解決兩步驟應用問題。"
+   },
+   {
+    "code": "N-3-7",
+    "text": "解題：兩步驟應用問題（加減與除、連乘）。連乘、加與除、減與除之應用解題。不含併式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u6",
+   "nn-3a-u3",
+   "nn-3a-u6",
+   "nn-3b-u1"
+  ],
+  "successors": [
+   "nn-4a-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u4-乘法",
+    "partial": true
+   },
+   {
+    "id": "3d-u2-除法",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.73",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u5",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 5,
+  "title": "面積",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "N-3-14",
+    "text": "面積：「平方公分」。實測、量感、估測與計算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u10",
+   "nn-2b-u10"
+  ],
+  "successors": [
+   "nn-4b-u7",
+   "nn-5a-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3u-u6-面積",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.91",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u6",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 6,
+  "title": "公斤和公克",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "N-3-16",
+    "text": "重量：「公斤」、「公克」。實測、量感、估測與計算。單位換算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u6"
+  ],
+  "successors": [
+   "nn-5b-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u4-公斤和公克",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.113",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u7",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 7,
+  "title": "分數的加減",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-6",
+    "text": "理解同分母分數的加、減、整數倍的意義、計算與應用。認識等值分數的意義，並應用於認識簡單異分母分數之比較與加減的意義。"
+   },
+   {
+    "code": "N-3-9",
+    "text": "簡單同分母分數：結合操作活動與整數經驗。簡單同分母分數比較、加、減的意義。牽涉之分數與運算結果皆不超過2。以單位分數之點數為基礎，連結整數之比較、加、減。知道「和等於1」的意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u9",
+   "nn-3a-u8"
+  ],
+  "successors": [
+   "nn-3b-u9",
+   "nn-4a-u6",
+   "nn-4b-u3",
+   "nn-4b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u1-分數的加減",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.135",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u8",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 8,
+  "title": "乘除的應用",
+  "domain": "關係",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-2",
+    "text": "熟練較大位數之加、減、乘計算或估算，並能應用於日常解題。"
+   },
+   {
+    "code": "n-II-3",
+    "text": "理解除法的意義，能做計算與估算，並能應用於日常解題。"
+   },
+   {
+    "code": "r-II-1",
+    "text": "理解乘除互逆，並能應用與解題。"
+   },
+   {
+    "code": "N-3-6",
+    "text": "解題：乘除應用問題。乘數、被乘數、除數、被除數未知之應用解題。連結乘與除的關係（R-3-1）。"
+   },
+   {
+    "code": "R-3-1",
+    "text": "乘法與除法的關係：乘除互逆。應用於驗算與解題。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u3",
+   "nn-3a-u6",
+   "nn-3b-u1"
+  ],
+  "successors": [
+   "nn-4a-u2",
+   "nn-4a-u4",
+   "nn-5a-u2",
+   "nn-6a-u8",
+   "nn-6b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u7-乘法與除法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.155",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u9",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 9,
+  "title": "小數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-7",
+    "text": "理解小數的意義與位值結構，並能做加、減、整數倍的直式計算與應用。"
+   },
+   {
+    "code": "N-3-10",
+    "text": "一位小數：認識小數與小數點。結合點數、位值表徵、位值表。位值單位「十分位」。位值單位換算。比較、加減（含直式計算）與解題。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u7"
+  ],
+  "successors": [
+   "nn-4a-u9",
+   "nn-4b-u6",
+   "nn-4b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u5-小數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.173",
+  "corrections": []
+ },
+ {
+  "id": "nn-3b-u10",
+  "publisher": "nani",
+  "grade": 3,
+  "semester": 2,
+  "unit_number": 10,
+  "title": "報讀表格",
+  "domain": "統計",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "d-II-1",
+    "text": "報讀與製作一維表格、二維表格與長條圖，報讀折線圖，並據以做簡單推論。"
+   },
+   {
+    "code": "D-3-1",
+    "text": "一維表格與二維表格：以操作活動為主。報讀、說明與製作生活中的表格。二維表格含列聯表。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u9"
+  ],
+  "successors": [
+   "nn-4b-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "3d-u9-統計表",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 3下教師手冊 p.193",
+  "corrections": [
+   {
+    "side": "後續",
+    "original": "4下第1單元",
+    "to": "nn-4b-u5"
+   }
+  ]
+ },
+ {
+  "id": "nn-4a-u1",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 1,
+  "title": "一億以內的數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-1",
+    "text": "理解一億以內數的位值結構，並據以作為各種運算與估算之基礎。"
+   },
+   {
+    "code": "N-4-1",
+    "text": "一億以內的數：位值單位「萬」、「十萬」、「百萬」、「千萬」。建立應用大數時之計算習慣，如「30 萬1200」與「21 萬300」的加減法。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u1",
+   "nn-3a-u2"
+  ],
+  "successors": [
+   "nn-5b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u1-一億以內的數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.9",
+  "corrections": [
+   {
+    "side": "後續",
+    "original": "5上第1單元",
+    "to": "nn-5b-u2"
+   }
+  ]
+ },
+ {
+  "id": "nn-4a-u2",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 2,
+  "title": "乘法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-2",
+    "text": "熟練較大位數之加、減、乘計算或估算，並能應用於日常解題。"
+   },
+   {
+    "code": "N-4-2",
+    "text": "較大位數之乘除計算：處理乘數與除數為多位數之乘除直式計算。教師用位值的概念說明直式計算的合理性。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u3",
+   "nn-3b-u8"
+  ],
+  "successors": [
+   "nn-4a-u8",
+   "nn-4b-u1",
+   "nn-5a-u2",
+   "nn-5a-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u2-整數的乘法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.30",
+  "corrections": []
+ },
+ {
+  "id": "nn-4a-u3",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 3,
+  "title": "角度",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "s-II-4",
+    "text": "在活動中，認識幾何概念的應用，如旋轉角、展開圖與空間形體。"
+   },
+   {
+    "code": "N-4-10",
+    "text": "角度：「度」（同S-4-1）。量角器的操作。實測、估測與計算。以角的合成認識180 度到360 度之間的角度。「平角」、「周角」。指定角度作圖。"
+   },
+   {
+    "code": "S-4-1",
+    "text": "角度：「度」（同N-4-10）。量角器的操作。實測、估測與計算。以角的合成認識180 度到360 度之間的角度。「平角」、「周角」。指定角度作圖。"
+   },
+   {
+    "code": "S-4-2",
+    "text": "解題：旋轉角。以具體操作為主，並結合計算。以鐘面為模型討論從始邊轉到終邊所轉的角度。旋轉有兩個方向：「順時針」、「逆時針」。「平角」、「周角」。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u5"
+  ],
+  "successors": [
+   "nn-4a-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u3-角度",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.51",
+  "corrections": []
+ },
+ {
+  "id": "nn-4a-u4",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 4,
+  "title": "除法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-2",
+    "text": "熟練較大位數之加、減、乘計算或估算，並能應用於日常解題。"
+   },
+   {
+    "code": "n-II-3",
+    "text": "理解除法的意義，能做計算與估算，並能應用於日常解題。"
+   },
+   {
+    "code": "N-4-2",
+    "text": "較大位數之乘除計算：處理乘數與除數為多位數之乘除直式計算。教師用位值的概念說明直式計算的合理性。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u1",
+   "nn-3b-u8"
+  ],
+  "successors": [
+   "nn-4a-u8",
+   "nn-4b-u1",
+   "nn-5a-u2",
+   "nn-5a-u7",
+   "nn-5b-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u4-整數的除法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.74",
+  "corrections": []
+ },
+ {
+  "id": "nn-4a-u5",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 5,
+  "title": "三角形",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-II-2",
+    "text": "認識平面圖形全等的意義。"
+   },
+   {
+    "code": "s-II-3",
+    "text": "透過平面圖形的構成要素，認識常見三角形、常見四邊形與圓。"
+   },
+   {
+    "code": "S-4-6",
+    "text": "平面圖形的全等：以具體操作為主。形狀大小一樣的兩圖形全等。能用平移、旋轉、翻轉做全等疊合。全等圖形之對應角相等、對應邊相等。"
+   },
+   {
+    "code": "S-4-7",
+    "text": "三角形：以邊與角的特徵認識特殊三角形並能作圖。如正三角形、等腰三角形、直角三角形、銳角三角形、鈍角三角形。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u10",
+   "nn-3a-u5",
+   "nn-4a-u3"
+  ],
+  "successors": [
+   "nn-4b-u2",
+   "nn-5a-u3",
+   "nn-5a-u5",
+   "nn-6b-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u6-三角形",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.97",
+  "corrections": [
+   {
+    "side": "先備",
+    "original": "2下第9單元",
+    "to": "nn-2b-u10"
+   }
+  ]
+ },
+ {
+  "id": "nn-4a-u6",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 6,
+  "title": "分數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-6",
+    "text": "理解同分母分數的加、減、整數倍的意義、計算與應用。認識等值分數的意義，並應用於認識簡單異分母分數之比較與加減的意義。"
+   },
+   {
+    "code": "n-II-8",
+    "text": "能在數線標示整數、分數、小數並做比較與加減，理解整數、分數、小數都是數。"
+   },
+   {
+    "code": "N-4-5",
+    "text": "同分母分數：一般同分母分數教學（包括「真分數」、「假分數」、「帶分數」名詞引入）。假分數和帶分數之變換。同分母分數的比較、加、減與整數倍。"
+   },
+   {
+    "code": "N-4-8",
+    "text": "數線與分數、小數：連結分小數長度量的經驗。以標記和簡單的比較與計算，建立整數、分數、小數一體的認識。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u8",
+   "nn-3b-u7"
+  ],
+  "successors": [
+   "nn-4b-u3",
+   "nn-4b-u8"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u9-分數",
+    "partial": true
+   },
+   {
+    "id": "4d-u7-等值分數",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.119",
+  "corrections": []
+ },
+ {
+  "id": "nn-4a-u7",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 7,
+  "title": "數量關係",
+  "domain": "關係",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "r-II-2",
+    "text": "認識一維及二維之數量模式，並能說明與簡單推理。"
+   },
+   {
+    "code": "R-4-4",
+    "text": "數量模式與推理（II）：以操作活動為主。二維變化模式之觀察與推理，如二維數字圖之推理。奇數與偶數，及其加、減、乘模式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u2"
+  ],
+  "successors": [
+   "nn-6a-u8",
+   "nn-6b-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u4-數量規律",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.135",
+  "corrections": [
+   {
+    "side": "先備",
+    "original": "3上第7單元",
+    "to": "nn-3b-u2"
+   }
+  ]
+ },
+ {
+  "id": "nn-4a-u8",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 8,
+  "title": "整數四則",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-5",
+    "text": "在具體情境中，解決兩步驟應用問題。"
+   },
+   {
+    "code": "r-II-3",
+    "text": "理解兩步驟問題的併式計算與四則混合計算之約定。"
+   },
+   {
+    "code": "r-II-4",
+    "text": "認識兩步驟計算中加減與部分乘除計算的規則並能應用。"
+   },
+   {
+    "code": "N-4-3",
+    "text": "解題：兩步驟應用問題（乘除，連除）。乘與除、連除之應用解題。"
+   },
+   {
+    "code": "R-4-1",
+    "text": "兩步驟問題併式：併式是代數學習的重要基礎。含四則混合計算的約定（由左往右算、先乘除後加減、括號先算）。學習逐次減項計算。"
+   },
+   {
+    "code": "R-4-2",
+    "text": "四則計算規律（I）：兩步驟計算規則。加減混合計算、乘除混合計算。在四則混合計算中運用數的運算性質。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u2",
+   "nn-3b-u4",
+   "nn-4a-u2",
+   "nn-4a-u4"
+  ],
+  "successors": [
+   "nn-5a-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u8-整數四則計算",
+    "partial": false
+   },
+   {
+    "id": "4d-u8-簡化計算",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.154",
+  "corrections": []
+ },
+ {
+  "id": "nn-4a-u9",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 9,
+  "title": "小數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-7",
+    "text": "理解小數的意義與位值結構，並能做加、減、整數倍的直式計算與應用。"
+   },
+   {
+    "code": "n-II-8",
+    "text": "能在數線標示整數、分數、小數並做比較與加減，理解整數、分數、小數都是數。"
+   },
+   {
+    "code": "N-4-7",
+    "text": "二位小數：位值單位「百分位」。位值單位換算。比較、計算與解題。用直式計算二位小數的加、減與整數倍。"
+   },
+   {
+    "code": "N-4-8",
+    "text": "數線與分數、小數：連結分小數長度量的經驗。以標記和簡單的比較與計算，建立整數、分數、小數一體的認識。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u9"
+  ],
+  "successors": [
+   "nn-4b-u6",
+   "nn-4b-u8",
+   "nn-5b-u2",
+   "nn-5b-u3",
+   "nn-5b-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u7-小數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.171",
+  "corrections": []
+ },
+ {
+  "id": "nn-4a-u10",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 1,
+  "unit_number": 10,
+  "title": "長度",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "N-4-9",
+    "text": "長度：「公里」。生活實例之應用。含其他長度單位的換算與計算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u4"
+  ],
+  "successors": [
+   "nn-5b-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u5-公里",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4上教師手冊 p.193",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u1",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 1,
+  "title": "多位數的乘與除",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-2",
+    "text": "熟練較大位數之加、減、乘計算或估算，並能應用於日常解題。"
+   },
+   {
+    "code": "n-II-3",
+    "text": "理解除法的意義，能做計算與估算，並能應用於日常解題。"
+   },
+   {
+    "code": "N-4-2",
+    "text": "較大位數之乘除計算：處理乘數與除數為多位數之乘除直式計算。教師用位值的概念說明直式計算的合理性。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u2",
+   "nn-4a-u4"
+  ],
+  "successors": [
+   "nn-5b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u1-多位數的乘與除",
+    "partial": false
+   },
+   {
+    "id": "4u-u4-整數的除法",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.10",
+  "corrections": [
+   {
+    "side": "後續",
+    "original": "5上第1單元",
+    "to": "nn-5b-u2"
+   }
+  ]
+ },
+ {
+  "id": "nn-4b-u2",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 2,
+  "title": "四邊形",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-II-2",
+    "text": "認識平面圖形全等的意義。"
+   },
+   {
+    "code": "s-II-3",
+    "text": "透過平面圖形的構成要素，認識常見三角形、常見四邊形與圓。"
+   },
+   {
+    "code": "S-4-5",
+    "text": "垂直與平行：以具體操作為主。直角是90 度。直角常用記號。垂直於一線的兩線相互平行。平行線間距離處處相等。作垂直線；作平行線。"
+   },
+   {
+    "code": "S-4-6",
+    "text": "平面圖形的全等：以具體操作為主。形狀大小一樣的兩圖形全等。能用平移、旋轉、翻轉做全等疊合。全等圖形之對應角相等、對應邊相等。"
+   },
+   {
+    "code": "S-4-8",
+    "text": "四邊形：以邊與角的特徵（含平行）認識特殊四邊形並能作圖。如正方形、長方形、平行四邊形、菱形、梯形。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u5",
+   "nn-4a-u5"
+  ],
+  "successors": [
+   "nn-5a-u3",
+   "nn-5a-u5",
+   "nn-5a-u10"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u2-四邊形",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.31",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u3",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 3,
+  "title": "分數的加減和整數倍",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-6",
+    "text": "理解同分母分數的加、減、整數倍的意義、計算與應用。認識等值分數的意義，並應用於認識簡單異分母分數之比較與加減的意義。"
+   },
+   {
+    "code": "N-4-5",
+    "text": "同分母分數：一般同分母分數教學（包括「真分數」、「假分數」、「帶分數」名詞引入）。假分數和帶分數之變換。同分母分數的比較、加、減與整數倍。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u7",
+   "nn-4a-u6"
+  ],
+  "successors": [
+   "nn-5a-u4",
+   "nn-5a-u6",
+   "nn-5b-u1",
+   "nn-6a-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u9-分數",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.51",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u4",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 4,
+  "title": "概數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-4",
+    "text": "解決四則估算之日常應用問題。"
+   },
+   {
+    "code": "N-4-4",
+    "text": "解題：對大數取概數。具體生活情境。四捨五入法、無條件進入、無條件捨去。含運用概數做估算。近似符號「≈」的使用。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u2",
+   "nn-3a-u2"
+  ],
+  "successors": [
+   "nn-6a-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u3-概數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.71",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u5",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 5,
+  "title": "統計圖表",
+  "domain": "統計",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "d-II-1",
+    "text": "報讀與製作一維表格、二維表格與長條圖，報讀折線圖，並據以做簡單推論。"
+   },
+   {
+    "code": "D-4-1",
+    "text": "報讀長條圖與折線圖以及製作長條圖：報讀與說明生活中的長條圖與折線圖。配合其他領域課程，學習製作長條圖。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1b-u9",
+   "nn-3b-u10"
+  ],
+  "successors": [
+   "nn-5a-u1",
+   "nn-6b-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4u-u10-統計圖",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.89",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u6",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 6,
+  "title": "小數乘以整數",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-7",
+    "text": "理解小數的意義與位值結構，並能做加、減、整數倍的直式計算與應用。"
+   },
+   {
+    "code": "N-4-7",
+    "text": "二位小數：位值單位「百分位」。位值單位換算。比較、計算與解題。用直式計算二位小數的加、減與整數倍。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u9",
+   "nn-4a-u9"
+  ],
+  "successors": [
+   "nn-5b-u3",
+   "nn-5b-u6",
+   "nn-6a-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u5-小數乘法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.114",
+  "corrections": [
+   {
+    "side": "後續",
+    "original": "5下第2單元",
+    "to": "nn-5b-u3"
+   }
+  ]
+ },
+ {
+  "id": "nn-4b-u7",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 7,
+  "title": "周長和面積",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "s-II-1",
+    "text": "理解正方形和長方形的面積與周長公式與應用。"
+   },
+   {
+    "code": "r-II-5",
+    "text": "理解以文字表示之數學公式。"
+   },
+   {
+    "code": "N-4-11",
+    "text": "面積：「平方公尺」。實測、量感、估測與計算。"
+   },
+   {
+    "code": "S-4-3",
+    "text": "正方形與長方形的面積與周長：理解邊長與周長或面積的關係，並能理解其公式與應用。簡單複合圖形。"
+   },
+   {
+    "code": "R-4-3",
+    "text": "以文字表示數學公式：理解以文字和運算符號聯合表示的數學公式，並能應用公式。可併入其他教學活動（如S-4-3）。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u10",
+   "nn-3a-u5",
+   "nn-3b-u5"
+  ],
+  "successors": [
+   "nn-5a-u8",
+   "nn-5a-u10",
+   "nn-5b-u5",
+   "nn-5b-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u6-周長與面積",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.132",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u8",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 8,
+  "title": "等值分數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-6",
+    "text": "理解同分母分數的加、減、整數倍的意義、計算與應用。認識等值分數的意義，並應用於認識簡單異分母分數之比較與加減的意義。"
+   },
+   {
+    "code": "n-II-8",
+    "text": "能在數線標示整數、分數、小數並做比較與加減，理解整數、分數、小數都是數。"
+   },
+   {
+    "code": "N-4-6",
+    "text": "等值分數：由操作活動中理解等值分數的意義。簡單異分母分數的比較、加、減的意義。簡單分數與小數的互換。"
+   },
+   {
+    "code": "N-4-8",
+    "text": "數線與分數、小數：連結分小數長度量的經驗。以標記和簡單的比較與計算，建立整數、分數、小數一體的認識。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u7",
+   "nn-3b-u9",
+   "nn-4a-u6",
+   "nn-4a-u9"
+  ],
+  "successors": [
+   "nn-5a-u4",
+   "nn-6a-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u7-等值分數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.153",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u9",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 9,
+  "title": "時間的加減",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-10",
+    "text": "理解時間的加減運算，並應用於日常的時間加減問題。"
+   },
+   {
+    "code": "N-4-13",
+    "text": "解題：日常生活的時間加減問題。跨時、跨午、跨日、24 小時制。含時間單位換算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u3"
+  ],
+  "successors": [
+   "nn-5a-u9",
+   "nn-6a-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u9-時間的計算",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.171",
+  "corrections": []
+ },
+ {
+  "id": "nn-4b-u10",
+  "publisher": "nani",
+  "grade": 4,
+  "semester": 2,
+  "unit_number": 10,
+  "title": "立方公分",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-II-9",
+    "text": "理解長度、角度、面積、容量、重量的常用單位與換算，培養量感與估測能力，並能做計算和應用解題。認識體積。"
+   },
+   {
+    "code": "N-4-12",
+    "text": "體積與「立方公分」：以具體操作為主。體積認識基於1 立方公分之正方體。"
+   },
+   {
+    "code": "S-4-4",
+    "text": "體積：以具體操作為主。在活動中認識體積的意義與比較。認識1 立方公分之正方體，能理解並計數正方體堆疊的體積。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-1a-u7",
+   "nn-1b-u5"
+  ],
+  "successors": [
+   "nn-5b-u5",
+   "nn-5b-u9"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "4d-u10-立方公分",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 4下教師手冊 p.191",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u1",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 1,
+  "title": "折線圖",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "d-III-1",
+    "text": "報讀圓形圖，製作折線圖與圓形圖，並據以做簡單推論。"
+   },
+   {
+    "code": "D-5-1",
+    "text": "製作折線圖：製作生活中的折線圖。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u5"
+  ],
+  "successors": [
+   "nn-6b-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u5-大數與折線圖",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.9",
+  "corrections": [
+   {
+    "side": "後續",
+    "original": "6下第2單元",
+    "to": "nn-6b-u6"
+   }
+  ]
+ },
+ {
+  "id": "nn-5a-u2",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 2,
+  "title": "因數和倍數",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-3",
+    "text": "認識因數、倍數、質數、最大公因數、最小公倍數的意義、計算與應用。"
+   },
+   {
+    "code": "N-5-3",
+    "text": "公因數和公倍數：因數、倍數、公因數、公倍數、最大公因數、最小公倍數的意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u8",
+   "nn-4a-u2",
+   "nn-4a-u4"
+  ],
+  "successors": [
+   "nn-6a-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u2-因數與公因數",
+    "partial": false
+   },
+   {
+    "id": "5u-u3-倍數與公倍數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.26",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u3",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 3,
+  "title": "多邊形",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-5",
+    "text": "以簡單推理，理解幾何形體的性質。"
+   },
+   {
+    "code": "S-5-1",
+    "text": "三角形與四邊形的性質：操作活動與簡單推理。含三角形三內角和為180 度。三角形任意兩邊和大於第三邊。平行四邊形的對邊相等、對角相等。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u5",
+   "nn-4b-u2"
+  ],
+  "successors": [
+   "nn-5a-u5",
+   "nn-5b-u10"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u5-多邊形與扇形",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.55",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u4",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 4,
+  "title": "擴分、約分和通分",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-4",
+    "text": "理解約分、擴分、通分的意義，並應用於異分母分數的加減。"
+   },
+   {
+    "code": "N-5-4",
+    "text": "異分母分數：用約分、擴分處理等值分數並做比較。用通分做異分母分數的加減。通分不鼓勵以分母直接相乘。通分數字限（1）分母均為一位數；（2）一分母為另一分母的倍數，且兩數小於100；（3）乘以2、3、4、5 就可以找到兩分母之公倍數（如12 與18）。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u3",
+   "nn-4b-u8"
+  ],
+  "successors": [
+   "nn-5a-u6",
+   "nn-5b-u1",
+   "nn-6a-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u4-擴分-約分與通分",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.77",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u5",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 5,
+  "title": "線對稱圖形",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-6",
+    "text": "認識線對稱的意義與其推論。"
+   },
+   {
+    "code": "S-5-4",
+    "text": "線對稱：線對稱的意義。「對稱軸」、「對稱點」、「對稱邊」、「對稱角」。由操作活動知道特殊平面圖形的線對稱性質。利用線對稱做簡單幾何推理。製作或繪製線對稱圖形。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u5",
+   "nn-4b-u2",
+   "nn-5a-u3"
+  ],
+  "successors": [
+   "nn-6b-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u7-線對稱圖形",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.97",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u6",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 6,
+  "title": "異分母分數的加減",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-4",
+    "text": "理解約分、擴分、通分的意義，並應用於異分母分數的加減。"
+   },
+   {
+    "code": "N-5-4",
+    "text": "異分母分數：用約分、擴分處理等值分數並做比較。用通分做異分母分數的加減。通分不鼓勵以分母直接相乘。通分數字限（1）分母均為一位數；（2）一分母為另一分母的倍數，且兩數小於100；（3）乘以2、3、4、5 就可以找到兩分母之公倍數（如12 與18）。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u3",
+   "nn-5a-u4"
+  ],
+  "successors": [
+   "nn-6b-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u6-異分母分數的加減",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.121",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u7",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 7,
+  "title": "整數四則計算",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-2",
+    "text": "在具體情境中，解決三步驟以上之常見應用問題。"
+   },
+   {
+    "code": "r-III-1",
+    "text": "理解各種計算規則（含分配律），並協助四則混合計算與應用解題。"
+   },
+   {
+    "code": "N-5-2",
+    "text": "解題：多步驟應用問題。除「平均」之外，原則上為三步驟解題應用。"
+   },
+   {
+    "code": "R-5-1",
+    "text": "三步驟問題併式：建立將計算步驟併式的習慣，以三步驟為主。介紹「平均」。與分配律連結。"
+   },
+   {
+    "code": "R-5-2",
+    "text": "四則計算規律（II）：乘除混合計算。「乘法對加法或減法的分配律」。將計算規律應用於簡化混合計算。熟練整數四則混合計算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u2",
+   "nn-4a-u4",
+   "nn-4a-u8"
+  ],
+  "successors": [
+   "nn-6a-u8",
+   "nn-6b-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u8-整數四則運算",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.141",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u8",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 8,
+  "title": "平行四邊形、三角形和梯形的面積",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-1",
+    "text": "理解三角形、平行四邊形與梯形的面積計算。"
+   },
+   {
+    "code": "r-III-3",
+    "text": "觀察情境或模式中的數量關係，並用文字或符號正確表述，協助推理與解題。"
+   },
+   {
+    "code": "S-5-2",
+    "text": "三角形與四邊形的面積：操作活動與推理。利用切割重組，建立面積公式，並能應用。"
+   },
+   {
+    "code": "R-5-3",
+    "text": "以符號表示數學公式：國中代數的前置經驗。初步體驗符號之使用，隱含「符號代表數」、「符號與運算符號的結合」的經驗。應併入其他教學活動。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u10",
+   "nn-3b-u5",
+   "nn-4b-u7"
+  ],
+  "successors": [
+   "nn-5b-u7",
+   "nn-6a-u4",
+   "nn-6a-u6",
+   "nn-6b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u9-面積",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.166",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u9",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 9,
+  "title": "時間的乘除",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-11",
+    "text": "認識量的常用單位及其換算，並處理相關的應用問題。"
+   },
+   {
+    "code": "N-5-16",
+    "text": "解題：時間的乘除問題。在分數和小數學習的範圍內，解決與時間相關的乘除問題。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u9"
+  ],
+  "successors": [
+   "nn-6a-u7"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u9-時間的乘除",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.193",
+  "corrections": []
+ },
+ {
+  "id": "nn-5a-u10",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 1,
+  "unit_number": 10,
+  "title": "正方體和長方體",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-3",
+    "text": "從操作活動，理解空間中面與面的關係與簡單立體形體的性質。"
+   },
+   {
+    "code": "s-III-4",
+    "text": "理解角柱（含正方體、長方體）與圓柱的體積與表面積的計算方式。"
+   },
+   {
+    "code": "S-5-5",
+    "text": "正方體和長方體：計算正方體和長方體的體積與表面積。正方體與長方體的體積公式。"
+   },
+   {
+    "code": "S-5-6",
+    "text": "空間中面與面的關係：以操作活動為主。生活中面與面平行或垂直的現象。正方體（長方體）中面與面的平行或垂直關係。用正方體（長方體）檢查面與面的平行與垂直。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u10",
+   "nn-4b-u2",
+   "nn-4b-u7"
+  ],
+  "successors": [
+   "nn-5b-u5",
+   "nn-5b-u10",
+   "nn-6b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u7-表面積",
+    "partial": false
+   },
+   {
+    "id": "5u-u10-柱體-錐體和球",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 5上教師手冊 p.213",
+  "corrections": [
+   {
+    "side": "後續",
+    "original": "6下第6單元",
+    "to": "nn-6b-u2"
+   }
+  ]
+ },
+ {
+  "id": "nn-5b-u1",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 1,
+  "title": "分數的計算",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-5",
+    "text": "理解整數相除的分數表示的意義。"
+   },
+   {
+    "code": "n-III-6",
+    "text": "理解分數乘法和除法的意義、計算與應用。"
+   },
+   {
+    "code": "N-5-5",
+    "text": "分數的乘法：整數乘以分數、分數乘以分數的意義。知道用約分簡化乘法計算。處理乘積一定比被乘數大的錯誤類型。透過分數計算的公式，知道乘法交換律在分數也成立。"
+   },
+   {
+    "code": "N-5-6",
+    "text": "整數相除之分數表示：從分裝（測量）和平分的觀點，分別說明整數相除為分數之意義與合理性。"
+   },
+   {
+    "code": "N-5-7",
+    "text": "分數除以整數：分數除以整數的意義。最後將問題轉化為乘以單位分數。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u3",
+   "nn-5a-u4"
+  ],
+  "successors": [
+   "nn-5b-u8",
+   "nn-6a-u2",
+   "nn-6b-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u2-分數的計算",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.10",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u2",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 2,
+  "title": "數的十進位結構",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-1",
+    "text": "理解數的十進位的位值結構，並能據以延伸認識更大與更小的數。"
+   },
+   {
+    "code": "N-5-1",
+    "text": "十進位的位值系統：「兆位」至「千分位」。整合整數與小數。理解基於位值系統可延伸表示更大的數和更小的數。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u1",
+   "nn-4a-u9",
+   "nn-4b-u1"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u1-多位小數與加減",
+    "partial": true
+   },
+   {
+    "id": "5d-u5-大數與折線圖",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.35",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u3",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 3,
+  "title": "小數的乘法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-7",
+    "text": "理解小數乘法和除法的意義，能做直式計算與應用。"
+   },
+   {
+    "code": "N-5-8",
+    "text": "小數的乘法：整數乘以小數、小數乘以小數的意義。乘數為小數的直式計算。教師用位值的概念說明直式計算的合理性。處理乘積一定比被乘數大的錯誤類型。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u9",
+   "nn-4b-u6"
+  ],
+  "successors": [
+   "nn-6a-u3",
+   "nn-6b-u1"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u4-小數的乘法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.55",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u4",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 4,
+  "title": "扇形",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-2",
+    "text": "認識圓周率的意義，理解圓面積、圓周長、扇形面積與弧長之計算方式。"
+   },
+   {
+    "code": "S-5-3",
+    "text": "扇形：扇形的定義。「圓心角」。扇形可視為圓的一部分。將扇形與分數結合（幾分之幾圓）。能畫出指定扇形。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u9"
+  ],
+  "successors": [
+   "nn-6a-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u5-多邊形與扇形",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.81",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u5",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 5,
+  "title": "體積",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-4",
+    "text": "理解角柱（含正方體、長方體）與圓柱的體積與表面積的計算方式。"
+   },
+   {
+    "code": "S-5-5",
+    "text": "正方體和長方體：計算正方體和長方體的體積與表面積。正方體與長方體的體積公式。"
+   },
+   {
+    "code": "N-5-13",
+    "text": "重量：「公噸」。生活實例之應用。含與「公斤」的換算與計算。使用概數。"
+   },
+   {
+    "code": "N-5-14",
+    "text": "體積：「立方公尺」。簡單實測、量感、估測與計算。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2b-u10",
+   "nn-4b-u7",
+   "nn-4b-u10",
+   "nn-5a-u10"
+  ],
+  "successors": [
+   "nn-5b-u9",
+   "nn-6b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u1-體積",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.97",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u6",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 6,
+  "title": "整數、小數除以整數",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-7",
+    "text": "理解小數乘法和除法的意義，能做直式計算與應用。"
+   },
+   {
+    "code": "n-III-8",
+    "text": "理解以四捨五入取概數，並進行合理估算。"
+   },
+   {
+    "code": "N-5-9",
+    "text": "整數、小數除以整數（商為小數）：整數除以整數（商為小數）、小數除以整數的意義。教師用位值的概念說明直式計算的合理性。能用概數協助處理除不盡的情況。熟悉分母為2、4、5、8 之真分數所對應的小數。"
+   },
+   {
+    "code": "N-5-11",
+    "text": "解題：對小數取概數。具體生活情境。四捨五入法。知道商除不盡的處理。理解近似的意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u4",
+   "nn-4a-u9",
+   "nn-4b-u6"
+  ],
+  "successors": [
+   "nn-5b-u8",
+   "nn-6a-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u6-整數-小數除以整數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.121",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u7",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 7,
+  "title": "生活中的大單位",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-11",
+    "text": "認識量的常用單位及其換算，並處理相關的應用問題。"
+   },
+   {
+    "code": "N-5-12",
+    "text": "面積：「公畝」、「公頃」、「平方公里」。生活實例之應用。含與「平方公尺」的換算與計算。使用概數。"
+   },
+   {
+    "code": "N-5-13",
+    "text": "重量：「公噸」。生活實例之應用。含與「公斤」的換算與計算。使用概數。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u6",
+   "nn-4a-u10",
+   "nn-4b-u7",
+   "nn-5a-u8"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u10-生活中的大單位",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.149",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u8",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 8,
+  "title": "比率和百分率",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-5",
+    "text": "理解整數相除的分數表示的意義。"
+   },
+   {
+    "code": "n-III-8",
+    "text": "理解以四捨五入取概數，並進行合理估算。"
+   },
+   {
+    "code": "n-III-9",
+    "text": "理解比例關係的意義，並能據以觀察、表述、計算與解題，如比率、比例尺、速度、基準量等。"
+   },
+   {
+    "code": "N-5-10",
+    "text": "解題：比率與應用。整數相除的應用。含「百分率」、「折」、「成」。"
+   },
+   {
+    "code": "N-5-11",
+    "text": "解題：對小數取概數。具體生活情境。四捨五入法。知道商除不盡的處理。理解近似的意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-5b-u1",
+   "nn-5b-u6"
+  ],
+  "successors": [
+   "nn-6b-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u8-比率與百分率",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.167",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u9",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 9,
+  "title": "容積和容量",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-12",
+    "text": "理解容量、容積和體積之間的關係，並做應用。"
+   },
+   {
+    "code": "N-5-15",
+    "text": "解題：容積。容量、容積和體積間的關係。知道液體體積的意義。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u7",
+   "nn-4b-u10",
+   "nn-5b-u5"
+  ],
+  "successors": [
+   "nn-6b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5d-u3-容積",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.187",
+  "corrections": []
+ },
+ {
+  "id": "nn-5b-u10",
+  "publisher": "nani",
+  "grade": 5,
+  "semester": 2,
+  "unit_number": 10,
+  "title": "柱體、錐體和球體",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-3",
+    "text": "從操作活動，理解空間中面與面的關係與簡單立體形體的性質。"
+   },
+   {
+    "code": "S-5-6",
+    "text": "空間中面與面的關係：以操作活動為主。生活中面與面平行或垂直的現象。正方體（長方體）中面與面的平行或垂直關係。用正方體（長方體）檢查面與面的平行與垂直。"
+   },
+   {
+    "code": "S-5-7",
+    "text": "球、柱體與錐體：以操作活動為主。認識球、（直）圓柱、（直）角柱、（直）角錐、（直）圓錐。認識柱體和錐體之構成要素與展開圖。檢查柱體兩底面平行；檢查柱體側面和底面垂直，錐體側面和底面不垂直。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-5a-u3",
+   "nn-5a-u10"
+  ],
+  "successors": [
+   "nn-6b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "5u-u10-柱體-錐體和球",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 5下教師手冊 p.208",
+  "corrections": []
+ },
+ {
+  "id": "nn-6a-u1",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 1,
+  "title": "質因數分解和短除法",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-3",
+    "text": "認識因數、倍數、質數、最大公因數、最小公倍數的意義、計算與應用。"
+   },
+   {
+    "code": "N-6-1",
+    "text": "20 以內的質數和質因數分解：小於20 的質數與合數。2、3、5 的質因數判別法。以短除法做質因數的分解。"
+   },
+   {
+    "code": "N-6-2",
+    "text": "最大公因數與最小公倍數：質因數分解法與短除法。兩數互質。運用到分數的約分與通分。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-5a-u2"
+  ],
+  "successors": [
+   "nn-6a-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u1-最大公因數與最小公倍數",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.9",
+  "corrections": []
+ },
+ {
+  "id": "nn-6a-u2",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 2,
+  "title": "分數的除法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-3",
+    "text": "認識因數、倍數、質數、最大公因數、最小公倍數的意義、計算與應用。"
+   },
+   {
+    "code": "n-III-6",
+    "text": "理解分數乘法和除法的意義、計算與應用。"
+   },
+   {
+    "code": "N-6-2",
+    "text": "最大公因數與最小公倍數：質因數分解法與短除法。兩數互質。運用到分數的約分與通分。"
+   },
+   {
+    "code": "N-6-3",
+    "text": "分數的除法：整數除以分數、分數除以分數的意義。最後理解除以一數等於乘以其倒數之公式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-5b-u1",
+   "nn-6a-u1"
+  ],
+  "successors": [
+   "nn-6a-u5",
+   "nn-6b-u1",
+   "nn-6b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u2-分數除法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.35",
+  "corrections": []
+ },
+ {
+  "id": "nn-6a-u3",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 3,
+  "title": "小數的除法",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-7",
+    "text": "理解小數乘法和除法的意義，能做直式計算與應用。"
+   },
+   {
+    "code": "N-6-4",
+    "text": "小數的除法：整數除以小數、小數除以小數的意義。直式計算。教師用位值的概念說明直式計算的合理性。處理商一定比被除數小的錯誤類型。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u4",
+   "nn-4b-u6",
+   "nn-5b-u3",
+   "nn-5b-u6"
+  ],
+  "successors": [
+   "nn-6b-u1",
+   "nn-6b-u3"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u4-小數除法",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.55",
+  "corrections": []
+ },
+ {
+  "id": "nn-6a-u4",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 4,
+  "title": "圓周長和圓面積",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-2",
+    "text": "認識圓周率的意義，理解圓面積、圓周長、扇形面積與弧長之計算方式。"
+   },
+   {
+    "code": "S-6-3",
+    "text": "圓周率、圓周長、圓面積、扇形面積：用分割說明圓面積公式。求扇形弧長與面積。知道以下三個比相等：（1）圓心角：360；（2）扇形弧長：圓周長；（3）扇形面積：圓面積，但應用問題只處理用（1）求弧長或面積。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3a-u9",
+   "nn-5a-u8"
+  ],
+  "successors": [
+   "nn-6a-u6"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u6-圓周長與扇形周長",
+    "partial": true
+   },
+   {
+    "id": "6u-u7-圓面積與扇形面積",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.79",
+  "corrections": []
+ },
+ {
+  "id": "nn-6a-u5",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 5,
+  "title": "比和比值",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-9",
+    "text": "理解比例關係的意義，並能據以觀察、表述、計算與解題，如比率、比例尺、速度、基準量等。"
+   },
+   {
+    "code": "N-6-6",
+    "text": "比與比值：異類量的比與同類量的比之比值的意義。理解相等的比中牽涉到的兩種倍數關係（比例思考的基礎）。解決比的應用問題。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u3",
+   "nn-4b-u8",
+   "nn-5a-u4",
+   "nn-6a-u2"
+  ],
+  "successors": [
+   "nn-6b-u3",
+   "nn-6b-u4"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u5-比與比值",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.107",
+  "corrections": []
+ },
+ {
+  "id": "nn-6a-u6",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 6,
+  "title": "扇形的周長和面積",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-2",
+    "text": "認識圓周率的意義，理解圓面積、圓周長、扇形面積與弧長之計算方式。"
+   },
+   {
+    "code": "S-6-3",
+    "text": "圓周率、圓周長、圓面積、扇形面積：用分割說明圓面積公式。求扇形弧長與面積。知道以下三個比相等：（1）圓心角：360；（2）扇形弧長：圓周長；（3）扇形面積：圓面積，但應用問題只處理用（1）求弧長或面積。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-5a-u8",
+   "nn-5b-u4",
+   "nn-6a-u4"
+  ],
+  "successors": [
+   "nn-6b-u2"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u6-圓周長與扇形周長",
+    "partial": true
+   },
+   {
+    "id": "6u-u7-圓面積與扇形面積",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.127",
+  "corrections": [
+   {
+    "side": "先備",
+    "original": "5下第3單元",
+    "to": "nn-5b-u4"
+   },
+   {
+    "side": "後續",
+    "original": "6下第6單元",
+    "to": "nn-6b-u2"
+   }
+  ]
+ },
+ {
+  "id": "nn-6a-u7",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 7,
+  "title": "速率",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-9",
+    "text": "理解比例關係的意義，並能據以觀察、表述、計算與解題，如比率、比例尺、速度、基準量等。"
+   },
+   {
+    "code": "N-6-7",
+    "text": "解題：速度。比和比值的應用。速度的意義。能做單位換算（大單位到小單位）。含不同時間區段的平均速度。含「距離＝速度×時間」公式。用比例思考協助解題。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u9",
+   "nn-5a-u9"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u8-認識速率",
+    "partial": false
+   },
+   {
+    "id": "6d-u2-速率的應用",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.143",
+  "corrections": []
+ },
+ {
+  "id": "nn-6a-u8",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 1,
+  "unit_number": 8,
+  "title": "數量關係",
+  "domain": "關係",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-10",
+    "text": "嘗試將較複雜的情境或模式中的數量關係以算式正確表述，並據以推理或解題。"
+   },
+   {
+    "code": "r-III-3",
+    "text": "觀察情境或模式中的數量關係，並用文字或符號正確表述，協助推理與解題。"
+   },
+   {
+    "code": "N-6-9",
+    "text": "解題：由問題中的數量關係，列出恰當的算式解題（同R-6-4）。可包含（1）較複雜的模式（如座位排列模式）；（2）較複雜的計數：乘法原理、加法原理或其混合；（3）較複雜之情境：如年齡問題、流水問題、和差問題、雞兔問題。連結R-6-2、R-6-3。"
+   },
+   {
+    "code": "R-6-2",
+    "text": "數量關係：代數與函數的前置經驗。從具體情境或數量模式之活動出發，做觀察、推理、說明。"
+   },
+   {
+    "code": "R-6-3",
+    "text": "數量關係的表示：代數與函數的前置經驗。將具體情境或模式中的數量關係，學習以文字或符號列出數量關係的關係式。"
+   },
+   {
+    "code": "R-6-4",
+    "text": "解題：由問題中的數量關係，列出恰當的算式解題（同N-6-9）。可包含（1）較複雜的模式（如座位排列模式）；（2）較複雜的計數：乘法原理、加法原理或其混合；（3）較複雜之情境：如年齡問題、流水問題、和差問題、雞兔問題。連結R-6-2、R-6-3。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-2a-u4",
+   "nn-3b-u8",
+   "nn-4a-u7",
+   "nn-5a-u7"
+  ],
+  "successors": [
+   "nn-6b-u5"
+  ],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u3-數量關係",
+    "partial": false
+   },
+   {
+    "id": "6d-u5-怎樣解題",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 6上教師手冊 p.164",
+  "corrections": []
+ },
+ {
+  "id": "nn-6b-u1",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 2,
+  "unit_number": 1,
+  "title": "四則混合運算",
+  "domain": "計算",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "r-III-1",
+    "text": "理解各種計算規則（含分配律），並協助四則混合計算與應用解題。"
+   },
+   {
+    "code": "r-III-2",
+    "text": "熟練數（含分數、小數）的四則混合計算。"
+   },
+   {
+    "code": "N-6-5",
+    "text": "解題：整數、分數、小數的四則應用問題。二到三步驟的應用解題。含使用概數協助解題。"
+   },
+   {
+    "code": "R-6-1",
+    "text": "數的計算規律：小學最後應認識（1）整數、小數、分數都是數，享有一樣的計算規律。（2）整數乘除計算及規律，因分數運算更容易理解。（3）逐漸體會乘法和除法的計算實為一體。併入其他教學活動。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-5a-u6",
+   "nn-5a-u7",
+   "nn-5b-u1",
+   "nn-5b-u3",
+   "nn-6a-u2",
+   "nn-6a-u3"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6d-u1-小數與分數的計算",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6下教師手冊 p.10",
+  "corrections": []
+ },
+ {
+  "id": "nn-6b-u2",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 2,
+  "unit_number": 2,
+  "title": "柱體的體積和表面積",
+  "domain": "量測",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "s-III-3",
+    "text": "從操作活動，理解空間中面與面的關係與簡單立體形體的性質。"
+   },
+   {
+    "code": "s-III-4",
+    "text": "理解角柱（含正方體、長方體）與圓柱的體積與表面積的計算方式。"
+   },
+   {
+    "code": "S-6-4",
+    "text": "柱體體積與表面積：含角柱和圓柱。利用簡單柱體，理解「柱體體積＝底面積×高」的公式。簡單複合形體體積。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-5a-u8",
+   "nn-5a-u10",
+   "nn-5b-u5",
+   "nn-5b-u9",
+   "nn-5b-u10",
+   "nn-6a-u6"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6d-u3-柱體體積與表面積",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6下教師手冊 p.31",
+  "corrections": []
+ },
+ {
+  "id": "nn-6b-u3",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 2,
+  "unit_number": 3,
+  "title": "基準量和比較量",
+  "domain": "數",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-9",
+    "text": "理解比例關係的意義，並能據以觀察、表述、計算與解題，如比率、比例尺、速度、基準量等。"
+   },
+   {
+    "code": "N-6-8",
+    "text": "解題：基準量與比較量。比和比值的應用。含交換基準時之關係。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-3b-u8",
+   "nn-6a-u2",
+   "nn-6a-u3",
+   "nn-6a-u5"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6d-u4-基準量與比較量",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6下教師手冊 p.51",
+  "corrections": []
+ },
+ {
+  "id": "nn-6b-u4",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 2,
+  "unit_number": 4,
+  "title": "放大圖、縮圖和比例尺",
+  "domain": "空間",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-9",
+    "text": "理解比例關係的意義，並能據以觀察、表述、計算與解題，如比率、比例尺、速度、基準量等。"
+   },
+   {
+    "code": "s-III-7",
+    "text": "認識平面圖形縮放的意義與應用。"
+   },
+   {
+    "code": "S-6-1",
+    "text": "放大與縮小：比例思考的應用。「幾倍放大圖」、「幾倍縮小圖」。知道縮放時，對應角相等，對應邊成比例。"
+   },
+   {
+    "code": "S-6-2",
+    "text": "解題：地圖比例尺。地圖比例尺之意義、記號與應用。地圖上兩邊長的比和實際兩邊長的比相等。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u5",
+   "nn-5a-u5",
+   "nn-6a-u5"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6u-u9-放大圖-縮圖與比例尺",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6下教師手冊 p.71",
+  "corrections": []
+ },
+ {
+  "id": "nn-6b-u5",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 2,
+  "unit_number": 5,
+  "title": "怎樣解題",
+  "domain": "關係",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "n-III-10",
+    "text": "嘗試將較複雜的情境或模式中的數量關係以算式正確表述，並據以推理或解題。"
+   },
+   {
+    "code": "r-III-3",
+    "text": "觀察情境或模式中的數量關係，並用文字或符號正確表述，協助推理與解題。"
+   },
+   {
+    "code": "N-6-9",
+    "text": "解題：由問題中的數量關係，列出恰當的算式解題（同R-6-4）。可包含（1）較複雜的模式（如座位排列模式）；（2）較複雜的計數：乘法原理、加法原理或其混合；（3）較複雜之情境：如年齡問題、流水問題、和差問題、雞兔問題。連結R-6-2、R-6-3。"
+   },
+   {
+    "code": "R-6-2",
+    "text": "數量關係：代數與函數的前置經驗。從具體情境或數量模式之活動出發，做觀察、推理、說明。"
+   },
+   {
+    "code": "R-6-4",
+    "text": "解題：由問題中的數量關係，列出恰當的算式解題（同N-6-9）。可包含（1）較複雜的模式（如座位排列模式）；（2）較複雜的計數：乘法原理、加法原理或其混合；（3）較複雜之情境：如年齡問題、流水問題、和差問題、雞兔問題。連結R-6-2、R-6-3。"
+   },
+   {
+    "code": "R-6-3",
+    "text": "數量關係的表示：代數與函數的前置經驗。將具體情境或模式中的數量關係，學習以文字或符號列出數量關係的關係式。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4a-u7",
+   "nn-6a-u8"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6d-u5-怎樣解題",
+    "partial": true
+   },
+   {
+    "id": "6d-u2-速率的應用",
+    "partial": true
+   }
+  ],
+  "source": "南一115學年 6下教師手冊 p.97",
+  "corrections": []
+ },
+ {
+  "id": "nn-6b-u6",
+  "publisher": "nani",
+  "grade": 6,
+  "semester": 2,
+  "unit_number": 6,
+  "title": "圓形圖",
+  "domain": "統計",
+  "objectives": [],
+  "indicators": [
+   {
+    "code": "d-III-1",
+    "text": "報讀圓形圖，製作折線圖與圓形圖，並據以做簡單推論。"
+   },
+   {
+    "code": "d-III-2",
+    "text": "能從資料或圖表的資料數據，解決關於「可能性」的簡單問題。"
+   },
+   {
+    "code": "D-6-1",
+    "text": "圓形圖：報讀、說明與製作生活中的圓形圖。包含以百分率分配之圓形圖（製作時應提供學生已分成百格的圓形圖。）"
+   },
+   {
+    "code": "D-6-2",
+    "text": "解題：可能性。從統計圖表資料，回答可能性問題。機率前置經驗。「很有可能」、「很不可能」、「Ａ比Ｂ可能」。"
+   }
+  ],
+  "activities": [],
+  "prerequisites": [
+   "nn-4b-u5",
+   "nn-5a-u1",
+   "nn-5b-u8"
+  ],
+  "successors": [],
+  "tools": [],
+  "notes": "",
+  "kx": [
+   {
+    "id": "6d-u6-圓形圖",
+    "partial": false
+   }
+  ],
+  "source": "南一115學年 6下教師手冊 p.117",
+  "corrections": []
+ }
+]
