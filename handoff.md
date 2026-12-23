@@ -9,7 +9,8 @@
 ## 下次接續
 1. （已完成）南一版上線。
 2. （已完成）搬到校內主機：https://teacherwu.xdai.tw/math-map/ ，部署用 `../知識地圖工具/center/deploy.sh`，改版時 GitHub 與校內兩邊都要更新。
-3. （已完成）`vis-network`、`Chart.js` 改成 `lib/` 本機檔，兩邊已重新部署。
+3. 康軒 `4u-u9-分數` 只有 1 個核心概念（分數的整數倍），缺真假帶分數、互換、比大小、同分母加減，補上後三版會一起出現。
+4. （已完成）`vis-network`、`Chart.js` 改成 `lib/` 本機檔，兩邊已重新部署。
 
 ## 注意事項
 翰林、南一內容改 `../數學學習地圖/<版本>對照/` 的 JSON 再重跑 `scripts/build_units_version.py`，不要手改 `data/units_hanlin.json`、`units_nani.json`。教冊原文不可放上公開網站。

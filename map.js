@@ -151,6 +151,17 @@ function buildOtherStrandColors() {
   });
 }
 
+// 內容（概念、迷思、教具）的來源單元：康軒是自己，其他版本是對應的康軒單元
+function contentSources(unit) {
+  if (unit.publisher === undefined) return [{ unit: unit, partial: false }];
+  return (unit.kx || []).map(function(x) {
+    return { unit: pubUnitById('kangxuan', x.id), partial: !!x.partial };
+  }).filter(function(s) { return s.unit; });
+}
+function hasTools(unit) {
+  return contentSources(unit).some(function(s) { return s.unit.tools.length; });
+}
+
 function pubUnitById(pub, id) {
   return DATA[pub].find(function(u) { return u.id === id; });
 }
@@ -203,7 +214,7 @@ function buildVisDatasets() {
     var sl = u.semester === 1 ? '上' : '下';
     return {
       id: u.id,
-      label: u.grade + '年' + sl + (u.tools.length ? ' 🎮' : '') + '\n' + u.title,
+      label: u.grade + '年' + sl + (hasTools(u) ? ' 🎮' : '') + '\n' + u.title,
       title: u.grade + '年' + sl + ' U' + u.unit_number + '・' + u.title,
       x: p.x, y: p.y,
       fixed: { x: true, y: true },
@@ -251,7 +262,7 @@ function getDefaultNodeStyle(u) {
     id: u.id,
     color: { background: dc.bg, border: border,
              highlight: { background: dc.bg, border: border } },
-    borderWidth: 3, opacity: (toolsOnly && !u.tools.length) ? 0.12 : 1
+    borderWidth: 3, opacity: (toolsOnly && !hasTools(u)) ? 0.12 : 1
   };
 }
 
@@ -726,7 +737,7 @@ function crossPublisherHTML(unit) {
           '<span class="layer-grade">' + p.unit.grade + '年' + semLabel(p.unit.semester) + '</span>' +
           '<span class="layer-title">' + p.unit.title +
             (p.partial ? '<span class="cross-partial">部分內容相同</span>' : '') +
-            (p.unit.tools.length ? ' 🎮' : '') + '</span></div>';
+            (hasTools(p.unit) ? ' 🎮' : '') + '</span></div>';
       }).join('');
   }).join('');
   return html && html +
@@ -783,11 +794,27 @@ function renderCard(unit, selectedId) {
         return '<div class="activity-item"><div class="activity-num">'+(i+1)+'</div><span>'+a+'</span></div>';
       }).join('') : '<div class="empty-hint">待填入</div>';
 
-  var toolsHTML = unit.tools.length
-    ? '<div class="section-label">互動教具</div><div class="tool-list">' +
-        unit.tools.map(function(t) {
-          return '<a href="'+t.url+'" target="_blank" rel="noopener" class="tool-link">'+t.name+' →</a>';
-        }).join('') + '</div>' : '';
+  var isOther = publisher !== 'kangxuan';
+  var sources = contentSources(unit);
+  // 逐一列出來源單元的內容；其他版本在每段前標明取自哪個康軒單元
+  function fromSources(render) {
+    return sources.map(function(s) {
+      var html = render(s.unit);
+      if (!html || !isOther) return html;
+      return '<div class="borrowed-from">取自康軒 ' + gradeLabel(s.unit.grade, s.unit.semester) + '第' + s.unit.unit_number +
+        '單元「' + s.unit.title + '」' + (s.partial ? '<span class="cross-partial">部分內容相同</span>' : '') + '</div>' + html;
+    }).join('');
+  }
+  function sourceNote(note, style) {
+    return note ? '<div class="source-note"' + (style || '') + '>' + (isOther ? '康軒教材：' : '') + note + '</div>' : '';
+  }
+
+  var toolItems = fromSources(function(u) {
+    return u.tools.length ? '<div class="tool-list">' + u.tools.map(function(t) {
+      return '<a href="'+t.url+'" target="_blank" rel="noopener" class="tool-link">'+t.name+' →</a>';
+    }).join('') + '</div>' : '';
+  });
+  var toolsHTML = toolItems ? '<div class="section-label">互動教具</div>' + toolItems : '';
 
   var notesHTML = unit.notes
     ? '<div class="section-label">備課提醒</div><div class="notes-box">'+unit.notes+'</div>' : '';
@@ -797,25 +824,25 @@ function renderCard(unit, selectedId) {
         unit.objectives.map(function(o) { return '<li>'+o+'</li>'; }).join('') + '</ul>'
     : '<div class="empty-hint">待填入</div>';
 
-  var conceptHTML = (unit.concepts && unit.concepts.length)
-    ? unit.concepts.map(function(c) {
-        return '<div class="concept-card">' +
-          '<div class="concept-name">' + c.name + '</div>' +
-          '<div class="concept-desc">' + c.description + '</div>' +
-          (c.source_note ? '<div class="source-note">' + c.source_note + '</div>' : '') +
-        '</div>';
-      }).join('')
-    : '';
+  var conceptHTML = fromSources(function(u) {
+    return (u.concepts || []).map(function(c) {
+      return '<div class="concept-card">' +
+        '<div class="concept-name">' + c.name + '</div>' +
+        '<div class="concept-desc">' + c.description + '</div>' +
+        sourceNote(c.source_note) +
+      '</div>';
+    }).join('');
+  });
 
-  var misconceptionHTML = (unit.misconceptions && unit.misconceptions.length)
-    ? unit.misconceptions.map(function(m) {
-        return '<div class="notes-box" style="margin-bottom:6px">' +
-          '<div style="font-weight:700;margin-bottom:2px">' + m.name + '</div>' +
-          '<div>' + m.description + '</div>' +
-          (m.source_note ? '<div class="source-note" style="color:#a16207">' + m.source_note + '</div>' : '') +
-        '</div>';
-      }).join('')
-    : '';
+  var misconceptionHTML = fromSources(function(u) {
+    return (u.misconceptions || []).map(function(m) {
+      return '<div class="notes-box" style="margin-bottom:6px">' +
+        '<div style="font-weight:700;margin-bottom:2px">' + m.name + '</div>' +
+        '<div>' + m.description + '</div>' +
+        sourceNote(m.source_note, ' style="color:#a16207"') +
+      '</div>';
+    }).join('');
+  });
 
   var relationHTML = (unit.concept_relations && unit.concept_relations.length)
     ? '<ul class="relation-list">' +
@@ -825,8 +852,9 @@ function renderCard(unit, selectedId) {
         }).join('') + '</ul>'
     : '';
 
+  var activeTab = isOther && cardTab === 'relations' ? 'concepts' : cardTab;
   function tabButton(tab, label) {
-    return '<button class="card-tab-btn' + (cardTab === tab ? ' active' : '') +
+    return '<button class="card-tab-btn' + (activeTab === tab ? ' active' : '') +
       '" onclick="setCardTab(\'' + tab + '\')">' + label + '</button>';
   }
 
@@ -838,30 +866,29 @@ function renderCard(unit, selectedId) {
     ' 個，直接後續 ' + directSucc.length + ' 個。' +
     '</div>';
 
-  var isOther = publisher !== 'kangxuan';  // 其他版本只有先備、後續、課綱，不分頁
   var crossHTML = crossPublisherHTML(unit);
   if (isOther) {
     summaryHTML = '<div class="card-summary">直接先備 ' + directPrereq.length +
       ' 個，直接後續 ' + directSucc.length + ' 個。</div>';
   }
 
+  // 其他版本只有「概念」「來源」兩個分頁（沒有自己的概念銜接資料）
+  var tab = activeTab;
   var bodyHTML = '';
-  if (isOther) {
-    bodyHTML = crossHTML +
-      '<div class="section-label">直接先備（' + directPrereq.length + '個）</div>' + prereqHTML +
-      '<div class="section-label">直接後續（' + directSucc.length + '個）</div>' + succHTML +
+  if (isOther && tab === 'sources') {
+    bodyHTML =
       '<div class="section-label">課綱指標</div>' + indHTML +
       '<div class="section-label">資料來源</div>' +
       '<div class="source-note">' + unit.source + SOURCE_NOTE[publisher] + '</div>' +
       correctionsHTML(unit) +
       renderExamQuestions(unit);
-  } else if (cardTab === 'concepts') {
+  } else if (tab === 'concepts') {
     bodyHTML =
       (conceptHTML ? '<div class="section-label">核心概念</div>' + conceptHTML : '<div class="empty-hint">待填入核心概念</div>') +
       (misconceptionHTML ? '<div class="section-label">容易卡住的點</div>' + misconceptionHTML : '') +
       '<div class="section-label">直接先備（' + directPrereq.length + '個）</div>' + prereqHTML +
       '<div class="section-label">直接後續（' + directSucc.length + '個）</div>' + succHTML;
-  } else if (cardTab === 'relations') {
+  } else if (tab === 'relations') {
     bodyHTML =
       (relationHTML ? '<div class="section-label">概念銜接（' + relationCount + '條）</div>' + relationHTML : '<div class="empty-hint">尚無概念銜接資料</div>') +
       '<div class="section-label">知識地圖先備</div>' + prereqHTML +
@@ -882,12 +909,12 @@ function renderCard(unit, selectedId) {
       '<div class="card-title">'+unit.title+'</div>' +
       summaryHTML +
       toolsHTML +
-      (isOther ? '' : crossHTML +
-      '<div class="card-tabs">' +
+      crossHTML +
+      '<div class="card-tabs"' + (isOther ? ' style="grid-template-columns:repeat(2,1fr)"' : '') + '>' +
         tabButton('concepts', '概念') +
-        tabButton('relations', '關聯') +
+        (isOther ? '' : tabButton('relations', '關聯')) +
         tabButton('sources', '來源') +
-      '</div>') +
+      '</div>' +
       bodyHTML +
     '</div>';
 }
@@ -1020,14 +1047,11 @@ function renderToolbar() {
 
   renderFilterChip(tb);
 
-  // 互動教具都掛在康軒單元上，其他版本不顯示這顆
-  if (publisher === 'kangxuan') {
   var toolsBtn = document.createElement('button');
   toolsBtn.className = 'mode-btn' + (toolsOnly ? ' active' : '');
   toolsBtn.textContent = '🎮 只看有教具的單元';
   toolsBtn.onclick = toggleToolsOnly;
   tb.appendChild(toolsBtn);
-  }
 
   var sepStats = document.createElement('div'); sepStats.className = 'tb-sep'; tb.appendChild(sepStats);
 

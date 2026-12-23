@@ -43,7 +43,16 @@ with sync_playwright() as p:
         for i in idl:
             t=pg.evaluate("i=>{selectUnit(i);const p=document.getElementById('card-panel');return [p.innerText,[...p.querySelectorAll('.cross-item')].map(e=>e.getAttribute('onclick').split(\"'\")[1])]}",i)
             assert not [w for w in ('undefined','NaN','[object') if w in t[0]],i; cr.append(set(t[1])); assert len(cr[-1])==2 and pub not in cr[-1],(i,cr[-1])
-        print('地圖',pub,len(idl)); pg.wait_for_timeout(700)
+        
+        # 其他版本的概念、迷思、教具取自對應的康軒單元，數量要相符且標明來源
+        if pub!='kangxuan':
+            bad2=pg.evaluate('''()=>{const p=document.getElementById('card-panel'),r=[];units.forEach(u=>{const ks=u.kx.map(x=>DATA.kangxuan.find(k=>k.id===x.id)),n=f=>ks.reduce((a,k)=>a+(k[f]||[]).length,0);
+              cardTab='concepts';selectUnit(u.id);const q=s=>p.querySelectorAll(s).length;
+              if(q('.concept-card')!==n('concepts')||q('.notes-box')!==n('misconceptions')||q('.tool-link')!==n('tools')||!p.innerText.includes('取自康軒 ')||!p.innerText.includes('直接先備'))r.push(u.id);
+              setCardTab('sources');if(!p.innerText.includes('課綱指標')||!p.innerText.includes('教師手冊')||q('.card-tab-btn')!==2)r.push(u.id+'來源');
+              cardTab='relations';selectUnit(u.id);if(!q('.card-tab-btn.active'))r.push(u.id+'分頁');cardTab='concepts'});return r}''')
+            assert not bad2,bad2
+        print('地圖',pub,len(idl),'有教具',pg.evaluate('units.filter(hasTools).length')); pg.wait_for_timeout(700)
         pg.evaluate("i=>selectUnit(i)",idl[idl.index({'kangxuan':'3u-u6-面積','hanlin':'hl-3b-u9','nani':'nn-3b-u10'}[pub])]); pg.wait_for_timeout(900); pg.screenshot(path=f'{S}/m_{pub}.png')
     pg.goto(B+'index.html'); pg.wait_for_selector('#compare-link'); pg.click('#compare-link'); pg.wait_for_selector('table'); print(pg.url)
     m=b.new_page(viewport={'width':820,'height':1180}); m.goto(B+'compare.html'); m.wait_for_selector('table'); m.screenshot(path=S+'/c6.png'); print('平板橫向溢出',m.evaluate('document.documentElement.scrollWidth-innerWidth'))
