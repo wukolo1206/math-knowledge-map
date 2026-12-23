@@ -12,7 +12,7 @@ const expectedCoreCounts = new Map([
   [6, 5],
   [7, 3],
   [8, 5],
-  [9, 1],
+  [9, 6],
   [10, 4]
 ]);
 
