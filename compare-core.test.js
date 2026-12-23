@@ -34,13 +34,13 @@ Object.values(c.byId).forEach(u => c.keys.forEach(k => c.counterparts(u, k).forE
 // 課綱
 const ci = c.codeIndex(), n3 = ci.find(e => e.code === 'N-3-14');
 assert.deepStrictEqual(c.keys.map(k => n3.units[k].map(lab)), [['3上U6面積'], ['3下U9面積'], ['3下U5面積']]);
-assert.strictEqual(ci.filter(e => e.shifted).length, 50);
+assert.strictEqual(ci.filter(e => e.shifted).length, 51);
 assert(ci.every(e => e.text));
 // 不經過康軒單元本身，翰林與南一也要能互相對到
 assert(c.counterparts(c.byId['hl-3b-u9'], 'nani').some(u => u.id === 'nn-3b-u5'));
 // 少一版資料時仍可運作
 const c2 = C.create({ kangxuan: data.kangxuan, hanlin: data.hanlin });
-assert.strictEqual(c2.keys.length, 2); assert.strictEqual(c2.codeIndex().filter(e => e.shifted).length, 24);
+assert.strictEqual(c2.keys.length, 2); assert.strictEqual(c2.codeIndex().filter(e => e.shifted).length, 25);
 if (process.argv[2]) {
   for (const a of c.keys) for (const b of c.keys) if (a !== b) for (let s = 1; s < 12; s += 2)
     console.log(a, '→', b, C.semName(s), T(c.transferGap(a, b, s)).join('、') || '無');

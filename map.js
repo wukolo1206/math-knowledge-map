@@ -10,6 +10,7 @@ function buildExamIndex(questions) {
   examIndex = {};
   questions.forEach(function(q) {
     (q.indicators || []).forEach(function(code) {
+      if (/^[a-z]/.test(code)) return; // 學習表現（小寫）好幾個單元共用，只用學習內容配題
       if (!examIndex[code]) examIndex[code] = [];
       examIndex[code].push(q);
     });
