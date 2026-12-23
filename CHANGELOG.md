@@ -5,7 +5,8 @@
 - 校內版上線：https://teacherwu.xdai.tw/math-map/ （純靜態；GitHub Pages 照舊保留）。部署：先連 VPN，在上一層執行 `bash 知識地圖工具/center/deploy.sh`，部署前會先跑測試，只傳網頁與公開資料。
 - 部署設定不放在本儲存庫，因為這裡是公開的。
 - 驗證：三版切換、比一比四分頁、統計頁無錯誤；文件與 `.bak` 回 404；入口其他工具仍正常。
-- 尚未做：`vis-network`、`Chart.js` 仍由外部網站載入，考古題圖片仍取自 GitHub Pages。
+- 畫圖元件改成本機檔：`lib/vis-network.min.js`（10.3.4）、`lib/chart.umd.min.js`（4.4.0），不再連 unpkg／jsdelivr；檔案與兩個來源比對相同，擋掉外部網站後地圖與圖表仍正常。
+- 考古題圖片仍取自 GitHub Pages 的考古題練習網站。
 
 ## @2026-12-23 — 加入南一版（已上線）
 

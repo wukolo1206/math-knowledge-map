@@ -4,7 +4,7 @@ category: 學科工具集
 status: 開發中
 version: "校內版 teacherwu.xdai.tw/math-map/ 上線 2026-12-23；南一版（已上線）2026-12-23；翰林版切換＋版本比一比（已上線）2026-12-23；互動教具全部接進地圖（23 單元）2026-12-23；前版四上 U6 登錄 tools 2026-11-07"
 url: https://wukolo1206.github.io/math-knowledge-map/
-next_action: vis-network、Chart.js 改成本機檔（待老師同意下載）；四上 U5～U10 照 docs/單元回寫知識地圖流程.md 補學習表現與易錯影響；裁決 U3「對齊量角器」迷思證據等級；處理 sync-g4a 會清掉四上迷思的風險
+next_action: 四上 U5～U10 照 docs/單元回寫知識地圖流程.md 補學習表現與易錯影響；裁決 U3「對齊量角器」迷思證據等級；處理 sync-g4a 會清掉四上迷思的風險
 updated: 2026-12-23
 ---
 
@@ -15,6 +15,7 @@ updated: 2026-12-23
 ## 技術框架
 
 - 靜態 HTML/JS
+- `lib/`：vis-network 10.3.4、Chart.js 4.4.0 本機檔（要升級時換檔並重跑測試）
 - `data/` 內 CSV/JSON 為主要資料來源
 - `scripts/` 內檢查與同步腳本
 - 兩處部署：GitHub Pages（push 即更新）、校內主機 https://teacherwu.xdai.tw/math-map/ （連 VPN 後執行 `bash ../知識地圖工具/center/deploy.sh`）；改版時兩邊都要更新
