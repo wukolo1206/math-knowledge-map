@@ -112,6 +112,7 @@ let layoutMode = 'fixed';  // 'fixed' | 'auto'
 let cardTab    = 'concepts'; // 'concepts' | 'relations' | 'sources'
 let selectedId = null;
 let filterCode = null;  // null = 正常模式；'N-3-1' 等 = 篩選模式
+var toolsOnly = false;
 let unitStrandColor = {};
 let nodesDS, edgesDS, network, nodePositions;
 
@@ -155,7 +156,7 @@ function buildVisDatasets() {
     var sl = u.semester === 1 ? '上' : '下';
     return {
       id: u.id,
-      label: u.grade + '年' + sl + '\n' + u.title,
+      label: u.grade + '年' + sl + (u.tools.length ? ' 🎮' : '') + '\n' + u.title,
       title: u.grade + '年' + sl + ' U' + u.unit_number + '・' + u.title,
       x: p.x, y: p.y,
       fixed: { x: true, y: true },
@@ -203,8 +204,16 @@ function getDefaultNodeStyle(u) {
     id: u.id,
     color: { background: dc.bg, border: border,
              highlight: { background: dc.bg, border: border } },
-    borderWidth: 3, opacity: 1
+    borderWidth: 3, opacity: (toolsOnly && !u.tools.length) ? 0.12 : 1
   };
+}
+
+// 只看有互動教具的單元：沒有教具的變淡
+function toggleToolsOnly() {
+  toolsOnly = !toolsOnly;
+  if (filterCode) clearFilter();
+  clearHighlight();
+  renderToolbar();
 }
 
 function clearHighlight() {
@@ -676,9 +685,9 @@ function renderCard(unit, selectedId) {
       }).join('') : '<div class="empty-hint">待填入</div>';
 
   var toolsHTML = unit.tools.length
-    ? '<div class="section-label">教學工具</div><div>' +
+    ? '<div class="section-label">互動教具</div><div class="tool-list">' +
         unit.tools.map(function(t) {
-          return '<a href="'+t.url+'" target="_blank" class="tool-link">'+t.name+' →</a>';
+          return '<a href="'+t.url+'" target="_blank" rel="noopener" class="tool-link">'+t.name+' →</a>';
         }).join('') + '</div>' : '';
 
   var notesHTML = unit.notes
@@ -747,7 +756,7 @@ function renderCard(unit, selectedId) {
       '<div class="section-label">課綱指標</div>' + indHTML +
       '<div class="section-label">學習目標</div>' + objHTML +
       '<div class="section-label">課本活動</div>' + actHTML +
-      toolsHTML + notesHTML +
+      notesHTML +
       renderExamQuestions(unit);
   }
 
@@ -757,6 +766,7 @@ function renderCard(unit, selectedId) {
         gradeLabel(unit.grade,unit.semester)+'・'+unit.domain+'</span>' +
       '<div class="card-title">'+unit.title+'</div>' +
       summaryHTML +
+      toolsHTML +
       '<div class="card-tabs">' +
         tabButton('concepts', '概念') +
         tabButton('relations', '關聯') +
@@ -871,6 +881,12 @@ function renderToolbar() {
   tb.appendChild(filterSelect);
 
   renderFilterChip(tb);
+
+  var toolsBtn = document.createElement('button');
+  toolsBtn.className = 'mode-btn' + (toolsOnly ? ' active' : '');
+  toolsBtn.textContent = '🎮 只看有教具的單元';
+  toolsBtn.onclick = toggleToolsOnly;
+  tb.appendChild(toolsBtn);
 
   var sepStats = document.createElement('div'); sepStats.className = 'tb-sep'; tb.appendChild(sepStats);
 

@@ -2,10 +2,10 @@
 project: knowledge-map
 category: 學科工具集
 status: 開發中
-version: "四上 U6 登錄 tools 三角形工作室 2026-11-07；前版 U4 補學習表現 n-II-2、n-II-3 2026-10-08"
+version: "互動教具全部接進地圖（24 單元）2026-12-23；前版四上 U6 登錄 tools 2026-11-07"
 url: https://wukolo1206.github.io/math-knowledge-map/
-next_action: U4 tools 待 division-board 部署後回填；四上 U5～U10 照 docs/單元回寫知識地圖流程.md 補學習表現與易錯影響；裁決 U3「對齊量角器」迷思證據等級；處理 sync-g4a 會清掉四上迷思的風險
-updated: 2026-11-07
+next_action: 2026-12-23 教具連結待 push 上線；確認 3d-u1 的快樂分分看連結是否放錯；四上 U5～U10 照 docs/單元回寫知識地圖流程.md 補學習表現與易錯影響；裁決 U3「對齊量角器」迷思證據等級；處理 sync-g4a 會清掉四上迷思的風險
+updated: 2026-12-23
 ---
 
 # CLAUDE.md — knowledge-map
@@ -27,6 +27,7 @@ updated: 2026-11-07
 - `SOURCES.md`：資料來源
 - `data/`：知識地圖資料
 - `scripts/`：同步與檢查腳本
+- `scripts/register_tools.py`：新教具上線後，把網址加進 `TOOLS` 再執行，即登錄到 `units.json`
 - `docs/單元回寫知識地圖流程.md`：單元備課／教具成果回寫 `units.json` 的八步流程（範本腳本 `scripts/writeback_template_g4a_u1u2.py`）
 
 ## 不能動的地方

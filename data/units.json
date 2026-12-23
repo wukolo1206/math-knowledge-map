@@ -2316,7 +2316,12 @@
       "2d-u5-乘法",
       "2d-u9-分分看"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "九九乘法診斷（需班級代碼）",
+        "url": "https://wukolo1206.github.io/times-table-diagnostic/"
+      }
+    ],
     "notes": "",
     "concepts": [
       {
@@ -2910,7 +2915,12 @@
       "4u-u2-整數的乘法",
       "5u-u2-因數與公因數"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "九九乘法診斷（需班級代碼）",
+        "url": "https://wukolo1206.github.io/times-table-diagnostic/"
+      }
+    ],
     "notes": "",
     "concepts": [
       {
@@ -3228,7 +3238,12 @@
       "3u-u4-乘法",
       "3u-u7-除法"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "快樂分分看",
+        "url": "https://wukolo1206.github.io/happy-division/"
+      }
+    ],
     "notes": "",
     "concepts": [
       {
@@ -3984,7 +3999,12 @@
       "4d-u3-概數",
       "4d-u4-數量規律"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "快樂分分看",
+        "url": "https://wukolo1206.github.io/happy-division/"
+      }
+    ],
     "notes": "",
     "concepts": [
       {
@@ -5003,6 +5023,14 @@
       {
         "name": "量圓練習",
         "url": "../circle-game/measure.html"
+      },
+      {
+        "name": "組合圖形推算",
+        "url": "https://wukolo1206.github.io/circle-game/combo.html"
+      },
+      {
+        "name": "圓規量路",
+        "url": "https://wukolo1206.github.io/circle-game/map.html"
       }
     ],
     "notes": "半徑等長是圓的定義；圓規開口＝半徑",
@@ -5150,6 +5178,14 @@
       {
         "name": "找出□的數",
         "url": "../unit7-game/unknown.html"
+      },
+      {
+        "name": "乘與除的關係",
+        "url": "https://wukolo1206.github.io/unit7-game/mul.html"
+      },
+      {
+        "name": "應用題分析",
+        "url": "https://wukolo1206.github.io/unit7-game/analyze.html"
       }
     ],
     "notes": "□×3＝12 與 12÷3＝□ 的連結是本單元核心",
@@ -5437,7 +5473,20 @@
     "successors": [
       "4u-u10-統計圖"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "讀一維表格",
+        "url": "https://wukolo1206.github.io/unit9-stats-game/table1d.html"
+      },
+      {
+        "name": "讀二維表格",
+        "url": "https://wukolo1206.github.io/unit9-stats-game/table2d.html"
+      },
+      {
+        "name": "製作統計表",
+        "url": "https://wukolo1206.github.io/unit9-stats-game/make-table.html"
+      }
+    ],
     "notes": "",
     "concepts": [
       {
@@ -5923,6 +5972,22 @@
       {
         "name": "量角器與角度",
         "url": "../angle-protractor/index.html"
+      },
+      {
+        "name": "活動一 量角器的認識與報讀",
+        "url": "https://wukolo1206.github.io/angle-protractor/act1.html"
+      },
+      {
+        "name": "活動二 測量角和畫角",
+        "url": "https://wukolo1206.github.io/angle-protractor/act2.html"
+      },
+      {
+        "name": "活動三 旋轉角",
+        "url": "https://wukolo1206.github.io/angle-protractor/act3.html"
+      },
+      {
+        "name": "活動四 角的合成與分解",
+        "url": "https://wukolo1206.github.io/angle-protractor/act4.html"
       }
     ],
     "notes": "第五冊第五單元「角」的後續。學生已學過角的意義、比較角的大小、直角銳角鈍角的辨別。本單元加入量角器、角度單位「度」、平角周角旋轉角與順逆時針方向。教冊提醒：量角器並非學生常見的工具，須先透過角的概念才能察覺其意義；可用直角（90°）當分界，教學生判斷角大於或小於 90°。",
@@ -6067,7 +6132,32 @@
       "6u-u1-最大公因數與最小公倍數",
       "6u-u4-小數除法"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "除法直式板",
+        "url": "https://teacherwu.xdai.tw/division/"
+      },
+      {
+        "name": "活動一 四位數÷一位數",
+        "url": "https://teacherwu.xdai.tw/division/act1.html"
+      },
+      {
+        "name": "活動二 二位數÷二位數",
+        "url": "https://teacherwu.xdai.tw/division/act2.html"
+      },
+      {
+        "name": "活動三 三位數÷二位數",
+        "url": "https://teacherwu.xdai.tw/division/act3.html"
+      },
+      {
+        "name": "活動四 四位數÷二位數",
+        "url": "https://teacherwu.xdai.tw/division/act4.html"
+      },
+      {
+        "name": "除法應用題互動",
+        "url": "https://teacherwu.xdai.tw/wordproblem-4a-div/"
+      }
+    ],
     "notes": "第六冊「二、三位數除以一位數」的後續。本單元擴展到四位數÷一位數，及二、三、四位數÷二位數，並處理被除數未知的問題。重點技巧是估商（把除數向下或向上估成整十）。教冊特別提醒：「餘數不為0」的除法算式記錄僅供溝通用途，切勿過度強調。另有兩段非編號活動：開門活動（p47）牧場發胡蘿蔔，129÷3＝43，判斷誰領到最後一袋；練習百分百（四）（p59–60），含 564 人每車最多 42 人、最少要幾輛（要進位成 14 輛）。學習表現：n-II-3 見教冊連結架構頁（印刷p50）；n-II-2 依課綱 N-4-2 的對應學習表現列入，教冊 U4 連結架構頁未列。",
     "concepts": [
       {
@@ -6245,7 +6335,28 @@
       "5d-u10-生活中的大單位",
       "6u-u9-放大圖-縮圖與比例尺"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "公里公尺換算板",
+        "url": "https://teacherwu.xdai.tw/kilometer/"
+      },
+      {
+        "name": "活動一 認識公里",
+        "url": "https://teacherwu.xdai.tw/kilometer/act1.html"
+      },
+      {
+        "name": "活動二 換算與大小比較",
+        "url": "https://teacherwu.xdai.tw/kilometer/act2.html"
+      },
+      {
+        "name": "活動三 公里與公尺的加減",
+        "url": "https://teacherwu.xdai.tw/kilometer/act3.html"
+      },
+      {
+        "name": "八大經典應用題",
+        "url": "https://teacherwu.xdai.tw/kilometer/wordproblems.html"
+      }
+    ],
     "notes": "長度學習的最後一站：一冊比長短、二冊有多長、三冊量長度（公分）、四冊公尺和公分、五冊毫米，本單元加入「公里」。重點：公里與公尺的關係與整數化聚、以公里為單位的加減、公里公尺二階複名數的化聚與加減。教冊強調要透過 1 公里長的實際經驗培養量感。",
     "concepts": [
       {
@@ -6370,6 +6481,26 @@
       {
         "name": "三角形工作室",
         "url": "https://teacherwu.xdai.tw/triangle/"
+      },
+      {
+        "name": "活動一 認識三角形",
+        "url": "https://teacherwu.xdai.tw/triangle/act1.html"
+      },
+      {
+        "name": "活動二 以邊分類",
+        "url": "https://teacherwu.xdai.tw/triangle/act2.html"
+      },
+      {
+        "name": "活動三 以角分類",
+        "url": "https://teacherwu.xdai.tw/triangle/act3.html"
+      },
+      {
+        "name": "活動四 繪製三角形",
+        "url": "https://teacherwu.xdai.tw/triangle/act4.html"
+      },
+      {
+        "name": "活動五 全等三角形",
+        "url": "https://teacherwu.xdai.tw/triangle/act5.html"
       }
     ],
     "notes": "第四冊「平面圖形」與本冊第三單元「角度」的後續。內容含三角形構成要素、以邊或角分類（正三角形、等腰、直角、銳角、鈍角、等腰直角）、用尺三角板量角器作圖、全等圖形與對應頂點邊角。教冊提醒：學生實測邊長或角度時會有操作誤差，可能導致無法順利統整等腰與正三角形的屬性，評量時須容許誤差。",
@@ -6511,7 +6642,40 @@
       "5d-u6-整數-小數除以整數",
       "6u-u8-認識速率"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "小數工作室",
+        "url": "https://teacherwu.xdai.tw/decimal/"
+      },
+      {
+        "name": "活動一 認識二位小數",
+        "url": "https://teacherwu.xdai.tw/decimal/act1.html"
+      },
+      {
+        "name": "活動二 長度與小數大小比較",
+        "url": "https://teacherwu.xdai.tw/decimal/act2.html"
+      },
+      {
+        "name": "活動三 小數加減",
+        "url": "https://teacherwu.xdai.tw/decimal/act3.html"
+      },
+      {
+        "name": "動手拼小數",
+        "url": "https://teacherwu.xdai.tw/decimal/block-lab.html"
+      },
+      {
+        "name": "闖關 7-1 小數工廠（需登入）",
+        "url": "https://teacherwu.xdai.tw/decimal-quest/"
+      },
+      {
+        "name": "闖關 7-2 運動會（需登入）",
+        "url": "https://teacherwu.xdai.tw/decimal-quest/?u=7-2"
+      },
+      {
+        "name": "闖關 7-3 市集（需登入）",
+        "url": "https://teacherwu.xdai.tw/decimal-quest/?u=7-3"
+      }
+    ],
     "notes": "第六冊第五單元「小數」（一位小數、十分位）的後續。本單元認識二位小數與「百分位」的位名位值、位值單位換算、二位小數大小比較與直式加減。教學透過「0.1 是 1/10 的另一種記法、0.01 是 1/100 的另一種記法」引入單位小數。",
     "concepts": [
       {
@@ -6625,7 +6789,52 @@
       "5u-u8-整數四則運算",
       "6u-u2-分數除法"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "四則應用題分析",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/"
+      },
+      {
+        "name": "活動一 探索桌：加減兩步驟",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/explore1.html"
+      },
+      {
+        "name": "活動一 練習",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/addsub.html"
+      },
+      {
+        "name": "活動二 探索桌：乘除兩步驟",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/explore2.html"
+      },
+      {
+        "name": "活動二 練習",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/muldiv.html"
+      },
+      {
+        "name": "活動三 探索桌：加減與乘",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/explore3.html"
+      },
+      {
+        "name": "活動三 練習",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/addmul.html"
+      },
+      {
+        "name": "活動四 探索桌：加減與除",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/explore4.html"
+      },
+      {
+        "name": "活動四 果園裝箱場（3D）",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/factory4.html"
+      },
+      {
+        "name": "活動四 練習",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/adddiv.html"
+      },
+      {
+        "name": "活動五 四則綜合",
+        "url": "https://teacherwu.xdai.tw/order-of-ops/mixed.html"
+      }
+    ],
     "notes": "第四冊「兩步驟應用問題」、第五冊「乘法」、第六冊「除法」的後續，目標是併式記錄並解決含加減乘除的兩步驟問題。教冊引用 110 年度全國基本學力檢測，指出四年級學生在「整數四則混合計算（兩步驟）」通過率不佳、錯誤率極高，是本冊需重點補強的單元。本單元不討論分配律。",
     "concepts": [
       {
@@ -6768,7 +6977,44 @@
       "5d-u2-分數的計算",
       "5d-u6-整數-小數除以整數"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "分數工作桌",
+        "url": "https://teacherwu.xdai.tw/fraction/"
+      },
+      {
+        "name": "活動一 真分數、假分數和帶分數",
+        "url": "https://teacherwu.xdai.tw/fraction/act1.html"
+      },
+      {
+        "name": "活動二 互換與比大小",
+        "url": "https://teacherwu.xdai.tw/fraction/act2.html"
+      },
+      {
+        "name": "活動三 同分母分數的加減",
+        "url": "https://teacherwu.xdai.tw/fraction/act3.html"
+      },
+      {
+        "name": "活動三 加減一步一步算",
+        "url": "https://teacherwu.xdai.tw/fraction/act3-steps.html"
+      },
+      {
+        "name": "活動四 分數的整數倍",
+        "url": "https://teacherwu.xdai.tw/fraction/act4.html"
+      },
+      {
+        "name": "分數點點看",
+        "url": "https://teacherwu.xdai.tw/fraction/lab.html"
+      },
+      {
+        "name": "分數加減圖解與算式對照",
+        "url": "https://teacherwu.xdai.tw/fraction/calc.html"
+      },
+      {
+        "name": "果汁烘焙坊（3D）",
+        "url": "https://teacherwu.xdai.tw/fraction/bakery3d.html"
+      }
+    ],
     "notes": "第四冊「單位分數」、第五冊「真分數與數詞序列」、第六冊「同分母分數加減」的後續。本單元引入真分數、假分數、帶分數三個名詞，處理假分數與帶分數互換、同分母分數的比較加減與整數倍。教冊做法是透過「分數卡分類與命名」的活動培養分辨能力。（註：本單元 concepts 目前僅 1 筆，4 個活動只對應 1 個概念，資料偏薄待補。）",
     "concepts": [
       {
@@ -6867,7 +7113,36 @@
       "5d-u5-大數與折線圖",
       "6d-u6-圓形圖"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "統計圖工作桌",
+        "url": "https://teacherwu.xdai.tw/chart/"
+      },
+      {
+        "name": "活動一 報讀生活中的統計圖",
+        "url": "https://teacherwu.xdai.tw/chart/act1.html"
+      },
+      {
+        "name": "活動二 報讀與繪製長條圖",
+        "url": "https://teacherwu.xdai.tw/chart/act2.html"
+      },
+      {
+        "name": "活動三 報讀折線圖",
+        "url": "https://teacherwu.xdai.tw/chart/act3.html"
+      },
+      {
+        "name": "活動四 報讀複雜的統計圖",
+        "url": "https://teacherwu.xdai.tw/chart/act4.html"
+      },
+      {
+        "name": "統計圖操作台",
+        "url": "https://teacherwu.xdai.tw/chart/lab.html"
+      },
+      {
+        "name": "分類練習",
+        "url": "https://teacherwu.xdai.tw/chart/practice.html"
+      }
+    ],
     "notes": "第六冊「統計表」的後續。本單元從表格進到圖：長條圖的橫軸縱軸資料單位圖名，折線圖的報讀與省略符號，以及各種變形的長條圖與折線圖。學生要能自行整理資料繪製長條圖。教冊強調以生活情境為題幹。",
     "concepts": [
       {
@@ -8856,7 +9131,12 @@
       "5d-u3-容積",
       "5d-u7-表面積"
     ],
-    "tools": [],
+    "tools": [
+      {
+        "name": "立體形體觀察桌",
+        "url": "https://teacherwu.xdai.tw/solid/"
+      }
+    ],
     "notes": "",
     "concepts": [
       {
