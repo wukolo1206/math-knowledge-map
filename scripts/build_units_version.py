@@ -1,6 +1,7 @@
 """python -X utf8 scripts/build_units_version.py hanlin|nani
 由 ../數學學習地圖/<版本>對照/<版本>單元與連線_v0.1.json 產生 data/units_<代號>.json。
-只放單元名稱、課綱、先備後續與康軒對應，不放教冊原文（公開網站）。不會改動 data/units.json。"""
+學習目標（改寫過，非教冊原文）與課本活動名稱取自 ../知識地圖工具/單元目標與活動/單元內容_<代號>.json。
+公開網站不放教冊原文。不會改動 data/units.json。"""
 import json, re, sys
 from pathlib import Path
 
@@ -10,6 +11,8 @@ NAME, PREFIX = {'hanlin': ('翰林', 'hl-'), 'nani': ('南一', 'nn-')}[PUB]
 SRC = BASE.parent / '數學學習地圖' / f'{NAME}對照' / f'{NAME}單元與連線_v0.1.json'
 src = json.loads(SRC.read_text(encoding='utf-8'))
 kx = json.loads((BASE / 'data' / 'units.json').read_text(encoding='utf-8'))
+CONTENT = json.loads((BASE.parent / '知識地圖工具' / '單元目標與活動' / f'單元內容_{PUB}.json').read_text(encoding='utf-8'))
+assert set(CONTENT) == {s['id'] for s in src['units']}
 kx_dom = {u['id']: u['domain'] for u in kx}
 
 # 領域：依翰林「學習地圖」的列；單元跨兩列時取第一個出現的列
@@ -77,8 +80,8 @@ for s in src['units']:
     u = {
         'id': hid(s['id']), 'publisher': PUB, 'grade': int(m[1]), 'semester': 1 if m[2] == '上' else 2,
         'unit_number': int(m[3]), 'title': re.sub(r'(\d) 以內', r'\1以內', s['title']), 'domain': domain_of(s, m[1] + m[2] + m[3]),
-        'objectives': [], 'indicators': [{'code': c, 'text': text.get(c, '')} for c in s['codes']],
-        'activities': [], 'prerequisites': [], 'successors': [], 'tools': [], 'notes': '',
+        'objectives': CONTENT[s['id']]['objectives'], 'indicators': [{'code': c, 'text': text.get(c, '')} for c in s['codes']],
+        'activities': CONTENT[s['id']]['activities'], 'prerequisites': [], 'successors': [], 'tools': [], 'notes': '',
         'kx': s['kx'], 'source': NAME + '115學年 ' + s['source'], 'corrections': [],
     }
     assert all(x['id'] in kx_dom for x in s['kx'])
@@ -93,8 +96,32 @@ for e in src['edges']:
     for c in e.get('corrected', []):
         other = b if c['in'] == e['from'] else a
         by[c['in']]['corrections'].append({'side': c['side'], 'original': c['original'], 'to': other['id']})
+
+# 概念銜接借用康軒；兩個概念在這個版本的先後和康軒相反時，記在 hide_relations，單元卡不顯示那一條
+owner = {}
+for k in kx:
+    for c in k.get('concepts') or []:
+        owner.setdefault(c['name'], set()).add(k['id'])
+when = {}
+for u in units:
+    for x in u['kx']:
+        when.setdefault(x['id'], []).append((u['grade'], u['semester'], u['unit_number']))
+kx_by = {k['id']: k for k in kx}
+for u in units:
+    hide = []
+    for x in u['kx']:
+        for r in kx_by[x['id']].get('concept_relations') or []:
+            f = [t for k in owner.get(r['from'], ()) for t in when.get(k, ())]
+            t = [t for k in owner.get(r['to'], ()) for t in when.get(k, ())]
+            pair = [r['from'], r['to']]
+            if r['type'] in ('銜接', '後續', '先備') and f and t and min(f) > max(t) and pair not in hide:
+                hide.append(pair)
+    if hide:
+        u['hide_relations'] = hide
 out = BASE / 'data' / f'units_{PUB}.json'
 out.write_text(json.dumps(units, ensure_ascii=False, indent=1), encoding='utf-8', newline='\n')
 print(len(units), '單元', sum(len(u['successors']) for u in units), '連線',
+      '銜接順序相反不顯示', [(u['id'], r) for u in units for r in u.get('hide_relations', [])],
+      '沒有活動名稱', [u['id'] for u in units if not u['activities']],
       '更正', sum(len(u['corrections']) for u in units),
       '缺課綱文字', sorted({i['code'] for u in units for i in u['indicators'] if not i['text']}))

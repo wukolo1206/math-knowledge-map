@@ -2,7 +2,7 @@
 project: knowledge-map
 category: 學科工具集
 status: 開發中
-version: "校內版 teacherwu.xdai.tw/math-map/ 上線 2026-12-23；南一版（已上線）2026-12-23；翰林版切換＋版本比一比（已上線）2026-12-23；互動教具全部接進地圖（23 單元）2026-12-23；前版四上 U6 登錄 tools 2026-11-07"
+version: "翰林、南一單元卡補齊目標、活動、概念銜接 2026-12-23；校內版 teacherwu.xdai.tw/math-map/ 上線 2026-12-23；南一版（已上線）2026-12-23；翰林版切換＋版本比一比（已上線）2026-12-23；互動教具全部接進地圖（23 單元）2026-12-23；前版四上 U6 登錄 tools 2026-11-07"
 url: https://wukolo1206.github.io/math-knowledge-map/
 next_action: 四上 U5～U10 照 docs/單元回寫知識地圖流程.md 補學習表現與易錯影響；裁決 U3「對齊量角器」迷思證據等級；處理 sync-g4a 會清掉四上迷思的風險
 updated: 2026-12-23
@@ -29,7 +29,7 @@ updated: 2026-12-23
 - `data/`：知識地圖資料
 - `scripts/`：同步與檢查腳本
 - `compare.html`／`compare.js`／`compare-core.js`：版本比一比；加新版本時在 `compare-core.js` 的 `VERSIONS` 加一行（地圖另需改 `map.js` 的 `PUBLISHERS`、`OTHER_PUBS`、`SOURCE_NOTE`）；測試 `node compare-core.test.js`、`scripts/e2e_compare.py`
-- `data/units_hanlin.json`、`data/units_nani.json`：翰林版、南一版單元，由 `scripts/build_units_version.py hanlin|nani` 從 `../數學學習地圖/<版本>對照/<版本>單元與連線_v0.1.json` 產生；要改內容改來源 JSON 再重跑，不要手改產出檔
+- `data/units_hanlin.json`、`data/units_nani.json`：翰林版、南一版單元，由 `scripts/build_units_version.py hanlin|nani` 從 `../數學學習地圖/<版本>對照/<版本>單元與連線_v0.1.json` 產生，目標與活動取自 `../知識地圖工具/單元目標與活動/`（見該處 README）；要改內容改來源再重跑，不要手改產出檔
 - `docs/三版本比對分析_v0.1.md`：康軒／翰林／南一比對的好處與網站功能規劃
 - `scripts/register_tools.py`：新教具上線後，把網址加進 `TOOLS` 再執行，即登錄到 `units.json`
 - `docs/單元回寫知識地圖流程.md`：單元備課／教具成果回寫 `units.json` 的八步流程（範本腳本 `scripts/writeback_template_g4a_u1u2.py`）

@@ -792,7 +792,7 @@ function renderCard(unit, selectedId) {
   var actHTML = unit.activities.length
     ? unit.activities.map(function(a,i) {
         return '<div class="activity-item"><div class="activity-num">'+(i+1)+'</div><span>'+a+'</span></div>';
-      }).join('') : '<div class="empty-hint">待填入</div>';
+      }).join('') : '<div class="empty-hint">' + (publisher === 'kangxuan' ? '待填入' : '這個單元的活動名稱待補') + '</div>';
 
   var isOther = publisher !== 'kangxuan';
   var sources = contentSources(unit);
@@ -844,22 +844,28 @@ function renderCard(unit, selectedId) {
     }).join('');
   });
 
-  var relationHTML = (unit.concept_relations && unit.concept_relations.length)
-    ? '<ul class="relation-list">' +
-        unit.concept_relations.map(function(r) {
+  // 這個版本先後順序和康軒相反的銜接（hide_relations）不顯示
+  var hideRelations = (unit.hide_relations || []).map(function(p) { return p.join('→'); });
+  var relationCount = 0;
+  var relationHTML = fromSources(function(u) {
+    var rels = (u.concept_relations || []).filter(function(r) {
+      return hideRelations.indexOf(r.from + '→' + r.to) === -1;
+    });
+    relationCount += rels.length;
+    return rels.length ? '<ul class="relation-list">' +
+        rels.map(function(r) {
           return '<li><strong>' + r.type + '</strong>：' + r.from + ' → ' + r.to +
             (r.note ? '<br><span class="relation-note">' + r.note + '</span>' : '') + '</li>';
         }).join('') + '</ul>'
     : '';
+  });
 
-  var activeTab = isOther && cardTab === 'relations' ? 'concepts' : cardTab;
   function tabButton(tab, label) {
-    return '<button class="card-tab-btn' + (activeTab === tab ? ' active' : '') +
+    return '<button class="card-tab-btn' + (cardTab === tab ? ' active' : '') +
       '" onclick="setCardTab(\'' + tab + '\')">' + label + '</button>';
   }
 
   var conceptCount = (unit.concepts || []).length;
-  var relationCount = (unit.concept_relations || []).length;
   var sourceCount = (unit.indicators || []).length + (unit.activities || []).length;
   var summaryHTML = '<div class="card-summary">' +
     '核心概念 ' + conceptCount + ' 個，直接先備 ' + directPrereq.length +
@@ -872,12 +878,14 @@ function renderCard(unit, selectedId) {
       ' 個，直接後續 ' + directSucc.length + ' 個。</div>';
   }
 
-  // 其他版本只有「概念」「來源」兩個分頁（沒有自己的概念銜接資料）
-  var tab = activeTab;
+  var tab = cardTab;
   var bodyHTML = '';
   if (isOther && tab === 'sources') {
     bodyHTML =
       '<div class="section-label">課綱指標</div>' + indHTML +
+      '<div class="section-label">學習目標</div>' + objHTML +
+      '<div class="source-note">依教師手冊的目標改寫成較短的句子，完整內容請看手冊。</div>' +
+      '<div class="section-label">課本活動</div>' + actHTML +
       '<div class="section-label">資料來源</div>' +
       '<div class="source-note">' + unit.source + SOURCE_NOTE[publisher] + '</div>' +
       correctionsHTML(unit) +
@@ -890,7 +898,8 @@ function renderCard(unit, selectedId) {
       '<div class="section-label">直接後續（' + directSucc.length + '個）</div>' + succHTML;
   } else if (tab === 'relations') {
     bodyHTML =
-      (relationHTML ? '<div class="section-label">概念銜接（' + relationCount + '條）</div>' + relationHTML : '<div class="empty-hint">尚無概念銜接資料</div>') +
+      (relationHTML ? '<div class="section-label">概念銜接（' + relationCount + '條）</div>' +
+        (isOther ? '<div class="source-note">說明中提到的年級，是康軒教材的年級。</div>' : '') + relationHTML : '<div class="empty-hint">尚無概念銜接資料</div>') +
       '<div class="section-label">知識地圖先備</div>' + prereqHTML +
       '<div class="section-label">知識地圖後續</div>' + succHTML;
   } else {
@@ -910,9 +919,9 @@ function renderCard(unit, selectedId) {
       summaryHTML +
       toolsHTML +
       crossHTML +
-      '<div class="card-tabs"' + (isOther ? ' style="grid-template-columns:repeat(2,1fr)"' : '') + '>' +
+      '<div class="card-tabs">' +
         tabButton('concepts', '概念') +
-        (isOther ? '' : tabButton('relations', '關聯')) +
+        tabButton('relations', '關聯') +
         tabButton('sources', '來源') +
       '</div>' +
       bodyHTML +
