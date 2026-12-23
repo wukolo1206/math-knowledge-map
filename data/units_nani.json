@@ -4444,11 +4444,31 @@
   "kx": [
    {
     "id": "4d-u7-等值分數",
-    "partial": false
+    "partial": false,
+    "skip": {
+     "concepts": [
+      "簡單異分母分數加減",
+      "分數數線"
+     ],
+     "misconceptions": [],
+     "tools": [
+      "../fraction-add-subtract/index.html"
+     ]
+    }
    }
   ],
   "source": "南一115學年 4下教師手冊 p.153",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "等值分數",
+    "簡單異分母分數加減"
+   ],
+   [
+    "等值分數",
+    "分數數線"
+   ]
+  ]
  },
  {
   "id": "nn-4b-u9",

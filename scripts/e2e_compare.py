@@ -54,7 +54,7 @@ with sync_playwright() as p:
             assert not bad2,bad2
         if pub!='kangxuan':  # 拆開的分數單元只列自己教的
             for i,yes,no in {'hanlin':[('hl-4a-u4','假分數與帶分數|假分數與帶分數互換|假分數帶分數大小比較|分數數線','加法|減法|整數倍|等值'),('hl-4b-u4','假分數帶分數加法|假分數帶分數減法|分數的整數倍','互換|比較|數線')],
-                             'nani':[('nn-4a-u6','假分數與帶分數|假分數與帶分數互換|分數數線','加法|減法|整數倍|比較|等值'),('nn-4b-u3','假分數帶分數大小比較|假分數帶分數加法|假分數帶分數減法|分數的整數倍','互換|數線')]}[pub]:
+                             'nani':[('nn-4a-u6','假分數與帶分數|假分數與帶分數互換|分數數線','加法|減法|整數倍|比較|等值'),('nn-4b-u3','假分數帶分數大小比較|假分數帶分數加法|假分數帶分數減法|分數的整數倍','互換|數線'),('nn-4b-u8','等值分數|簡單異分母分數大小比較|分數和小數互換','加減|數線')]}[pub]:
                 got=pg.evaluate("i=>{cardTab='concepts';selectUnit(i);return [...document.querySelectorAll('#card-panel .concept-name')].map(e=>e.firstChild.textContent)}",i)
                 assert got==yes.split('|') and not [g for g in got if any(w in g for w in no.split('|'))],(i,got)
         print('地圖',pub,len(idl),'有教具',pg.evaluate('units.filter(hasTools).length')); pg.wait_for_timeout(700)
