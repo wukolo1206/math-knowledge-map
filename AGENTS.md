@@ -30,10 +30,15 @@
 **1. `git commit`（最常被漏掉的一件）**
 
 ```bash
-git status --short          # 有東西就代表要 commit
-git add -A
-git commit                  # 訊息寫清楚做了什麼
+git status --short -- .     # 有東西就代表要 commit；從中挑出這次自己改的檔案
+git add -- <檔案1> <檔案2>
+git commit -m "做了什麼" -- <檔案1> <檔案2>
+git show --stat HEAD        # 核對：只有這個專案、這次改的檔案
 ```
+
+**先做完第 2、3 項再回來 commit**，frontmatter 和 `handoff.md` 才會一起存進去。
+**不可用 `git add -A` 或 `git add .`**：`D:\備課ai` 多數專案共用一個 repo 和暫存區，會把別專案的檔案和個資一起存進去。
+不是這次改的檔案留著不動，回報時講一句。
 
 **commit 一律做，不需要問使用者。push 才要先問。** 這兩件事不同。
 （這個資料夾若不是 git repo，本項跳過。）
