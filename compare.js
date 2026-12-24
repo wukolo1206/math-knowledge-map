@@ -2,8 +2,8 @@
 (function() {
   var Core = CompareCore, C, codes;
   var NAME = {}; Core.VERSIONS.forEach(function(v) { NAME[v.key] = v.name; });
-  var TABS = [['transfer', '轉學銜接'], ['progress', '進度對照表'], ['unit', '單元比一比'], ['code', '查課綱']];
-  var DEFAULTS = { tab: 'transfer', from: 'kangxuan', to: 'hanlin', when: '5', grade: '3', diff: '', unit: '4u-u9-分數', code: 'N-3-14' };
+  var TABS = [['overview', '差異總覽'], ['transfer', '轉學銜接'], ['progress', '進度對照表'], ['unit', '單元比一比'], ['code', '查課綱']];
+  var DEFAULTS = { tab: 'overview', only: '', from: 'kangxuan', to: 'hanlin', when: '5', grade: '3', diff: '', unit: '4u-u9-分數', code: 'N-3-14' };
   var st = {};
   var main = document.getElementById('main');
 
@@ -27,6 +27,38 @@
   function select(key, label, pairs) { return '<label>' + label + '<select data-key="' + key + '">' + options(pairs, st[key]) + '</select></label>'; }
   var versionPairs = function() { return C.keys.map(function(k) { return [k, NAME[k]]; }); };
   var PRINT = '<button class="btn push" data-print>列印這一頁</button>';
+
+  // ── 差異總覽 ──
+  function overviewPage() {
+    var o = C.overview(st.only), who = st.only ? st.only + ' 年級' : '';
+    function table(head, rows) {
+      return '<div class="scroll"><table class="ov"><thead><tr>' + head.map(function(h) { return '<th>' + h + '</th>'; }).join('') + '<th class="noprint"></th></tr></thead><tbody>' + rows.join('') + '</tbody></table></div>';
+    }
+    function go2(u) { return '<td class="noprint"><a class="tool" data-go href="' + href({ tab: 'unit', unit: u.id }) + '">比一比</a></td>'; }
+    var names = C.keys.map(function(k) { return NAME[k]; });
+    var none = '<div class="none">' + who + '沒有這一種差異。</div>';
+    return '<p class="lead">各版教的主題幾乎相同，每學年結束時都對得上。不同的主要是下面三種。</p><div class="controls">' +
+      select('only', '年級', [['', '全部年級']].concat([1, 2, 3, 4, 5, 6].map(function(g) { return [g, g + ' 年級']; }))) + PRINT + '</div>' +
+      (who ? '<p class="printonly">' + who + '</p>' : '') +
+      '<h2>一、教的學期不同（' + o.topics.length + ' 個）</h2>' + (o.topics.length ? '<p class="sub">借別版的考卷或學習單以前，先看這張表，避免考到還沒教的內容。</p>' +
+        table(['年級', '內容'].concat(names), o.topics.map(function(t) {
+          return '<tr><td class="g">' + t.grade + ' 年級</td><td><strong>' + esc(t.name) + '</strong></td>' + C.keys.map(function(k) {
+            return '<td' + (t.odd === k ? ' class="odd"' : '') + '>' + unitLink(t.units[k], t.odd === k ? '<span class="tag whole">這版不同</span>' : '') + '</td>'; }).join('') + go2(t.units[C.keys[0]]) + '</tr>';
+        })) : none) +
+      '<h2>二、單元切法不同，或只有一部分排在不同學期（' + o.splits.length + ' 個）</h2>' + (o.splits.length ? '<p class="sub">同一列是同一個主題。有的版本一個單元教完，有的分成幾段。</p>' +
+        table(['年級'].concat(names, '差在哪裡'), o.splits.map(function(x) {
+          var r = x.row;
+          return '<tr><td class="g">' + x.grade + ' 年級</td>' + C.keys.map(function(k) { return '<td>' + list(r.units[k].map(function(u) { return unitLink(u); })) + '</td>'; }).join('') +
+            '<td>' + (r.split ? '<span class="tag split">分成幾個單元不同</span> ' : '') + (r.shifted ? '<span class="tag part">一部分排在不同學期</span>' : '') + '</td>' +
+            go2(C.keys.map(function(k) { return r.units[k][0]; }).filter(Boolean)[0]) + '</tr>';
+        })) : none) +
+      '<h2>三、前面接的單元不同（舉 ' + o.notes.length + ' 個例子）</h2>' + (o.notes.length ? '<p class="sub">表格裡是各版手冊列出的先備單元。其他單元請到「單元比一比」查。</p>' +
+        table(['單元', '差在哪裡'].concat(names), o.notes.map(function(n) {
+          return '<tr><td>' + semTag(n.unit) + ' <strong>' + esc(n.unit.title) + '</strong></td><td class="say">' + esc(n.text) + '</td>' +
+            n.cols.map(function(c) { return '<td>' + list(c.prerequisites.map(function(u) { return unitLink(u); })) + '</td>'; }).join('') + go2(n.unit) + '</tr>';
+        })) : '<div class="none">' + who + '沒有舉例，請到「單元比一比」查。</div>') +
+      '<p class="note">康軒是 114 學年教冊，翰林、南一是 115 學年教師手冊。各版單元的對應是依單元名稱、課綱和手冊整理的，不是出版社提供，正式引用前請翻課本確認。手冊沒有列出的先備，不代表不需要先會。</p>';
+  }
 
   // ── 轉學銜接 ──
   function transferPage() {
@@ -129,8 +161,8 @@
       '<p class="note">依各版教師手冊列出的課綱代碼整理。手冊沒有列，不代表課本沒教。</p>';
   }
 
-  var PAGES = { transfer: transferPage, progress: progressPage, unit: unitPage, code: codePage };
-  var KEYS = { transfer: ['from', 'to', 'when'], progress: ['grade', 'diff'], unit: ['unit'], code: ['code'] };
+  var PAGES = { overview: overviewPage, transfer: transferPage, progress: progressPage, unit: unitPage, code: codePage };
+  var KEYS = { overview: ['only'], transfer: ['from', 'to', 'when'], progress: ['grade', 'diff'], unit: ['unit'], code: ['code'] };
 
   function href(change) {
     var s = Object.assign({}, st, change), q = new URLSearchParams({ tab: s.tab });
@@ -143,6 +175,7 @@
     if (!PAGES[st.tab]) st.tab = DEFAULTS.tab;
     ['from', 'to'].forEach(function(k) { if (C.keys.indexOf(st[k]) < 0) st[k] = DEFAULTS[k]; });
     if (!(+st.when >= 1 && +st.when <= 11)) st.when = DEFAULTS.when;
+    if (!/^[1-6]?$/.test(st.only)) st.only = '';
     if (!/^[1-6]$/.test(st.grade)) st.grade = DEFAULTS.grade;
   }
   function render() {

@@ -14,6 +14,10 @@ with sync_playwright() as p:
     def shot(n): pg.screenshot(path=f'{S}/{n}.png',full_page=True)
     pg.goto(B+'compare.html'); pg.wait_for_selector('table'); shot('c1')
     bad=lambda:[w for w in ('undefined','NaN','null','[object') if w in pg.inner_text('#main')]
+    print('總覽',[pg.locator('main table').nth(i).locator('tbody tr').count() for i in range(3)],'標出不同',pg.locator('td.odd').count()); assert not bad()
+    for g in ('1','2','3','4','5','6'): pg.select_option('[data-key=only]',g); assert not bad(); print('總覽',g,pg.locator('td.odd').count())
+    pg.select_option('[data-key=only]','4'); assert 'only=4' in pg.url; shot('c0'); pg.locator('tbody a[data-go]').first.click(); pg.wait_for_selector('.cols'); pg.go_back(); assert pg.input_value('[data-key=only]')=='4'
+    pg.click('[data-tab=transfer]')
     for f,t in itertools.product(('kangxuan','hanlin','nani'),repeat=2):
         pg.select_option('[data-key=from]',f); pg.select_option('[data-key=to]',t)
         for w in range(1,12):

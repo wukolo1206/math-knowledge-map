@@ -21,6 +21,30 @@ assert.strictEqual(all.length, 332); assert.strictEqual(new Set(all).size, 332);
 const shiftOf = t => { const u = Object.values(c.byId).find(x => x.title === t); return c.progressRows(u.grade).find(r => c.keys.some(k => r.units[k].includes(u))).shifted; };
 assert.strictEqual(shiftOf('面積的大小比較'), 'whole'); assert.strictEqual(shiftOf('折線圖'), 'whole');
 assert.strictEqual(shiftOf('認識速率'), 'whole'); assert.strictEqual(shiftOf('整數四則計算'), 'part'); assert.strictEqual(shiftOf('角度'), ''); assert.strictEqual(shiftOf('圓'), 'whole');
+// 差異總覽
+const ov = c.overview(''), pre = (n, k) => n.cols.find(x => x.key === k).prerequisites.map(u => u.title);
+ov.topics.forEach(t => {
+  assert(t.odd, t.name + ' 應剛好有一版不同學期');
+  const r = c.progressRows(t.grade).find(x => x.units.kangxuan.includes(t.units.kangxuan));
+  assert.strictEqual(r.shifted, 'whole', t.name); c.keys.forEach(k => assert(r.units[k].includes(t.units[k]), t.name + k));
+});
+for (let g = 1; g <= 6; g++) {
+  const rs = c.progressRows(g), o = c.overview(g);
+  rs.filter(r => r.shifted === 'whole').forEach(r => assert(o.topics.some(t => r.units.kangxuan.includes(t.units.kangxuan)), '總表漏了 ' + r.units.kangxuan.map(lab)));
+  assert.strictEqual(o.splits.length, rs.filter(r => r.shifted !== 'whole' && (r.shifted || r.split)).length);
+}
+assert.strictEqual(ov.topics.length, 18); assert.strictEqual(ov.splits.length, 12);
+{ // 白話說明要和資料相符
+  const [dec, eq, red, sur, cir, spd] = ov.notes, has = (n, k, t) => pre(n, k).some(x => x.includes(t));
+  assert(has(dec, 'kangxuan', '毫米') && has(dec, 'kangxuan', '分數') && !has(dec, 'hanlin', '毫米') && !has(dec, 'nani', '毫米') && has(dec, 'hanlin', '分數與加減') && has(dec, 'nani', '分數的加減'));
+  assert(has(eq, 'kangxuan', '小數') && has(eq, 'nani', '小數') && pre(eq, 'hanlin').every(x => x.includes('分數')));
+  assert(has(red, 'hanlin', '公因數') && [...pre(red, 'kangxuan'), ...pre(red, 'nani')].every(x => x.includes('分數')));
+  const at = (k, t) => { const u = data[k].find(x => x.title === t); return C.sem(u) * 100 + u.unit_number; };
+  assert(at('nani', '正方體和長方體') < at('nani', '體積') && at('kangxuan', '表面積') > at('kangxuan', '體積') && at('hanlin', '表面積') > at('hanlin', '長方體與正方體的體積'));
+  assert(c.byId['nn-5a-u10'].indicators.some(i => i.code === 'S-5-5') && sur.cols[2].units[0].id === 'nn-5a-u10');
+  assert(has(cir, 'hanlin', '比與比值') && !has(cir, 'kangxuan', '比與') && !has(cir, 'nani', '比和'));
+  assert(has(spd, 'kangxuan', '比與比值') && has(spd, 'hanlin', '比與比值') && pre(spd, 'nani').every(x => x.includes('時間')));
+}
 // 單元比一比
 Object.values(c.byId).forEach(u => {
   const cols = c.compareUnit(u);
@@ -40,7 +64,7 @@ assert(ci.every(e => e.text));
 assert(c.counterparts(c.byId['hl-3b-u9'], 'nani').some(u => u.id === 'nn-3b-u5'));
 // 少一版資料時仍可運作
 const c2 = C.create({ kangxuan: data.kangxuan, hanlin: data.hanlin });
-assert.strictEqual(c2.keys.length, 2); assert.strictEqual(c2.codeIndex().filter(e => e.shifted).length, 22);
+assert.strictEqual(c2.keys.length, 2); assert.strictEqual(c2.overview('').topics.length, 18); assert.strictEqual(c2.codeIndex().filter(e => e.shifted).length, 22);
 if (process.argv[2]) {
   for (const a of c.keys) for (const b of c.keys) if (a !== b) for (let s = 1; s < 12; s += 2)
     console.log(a, '→', b, C.semName(s), T(c.transferGap(a, b, s)).join('、') || '無');

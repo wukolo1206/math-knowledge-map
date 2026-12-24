@@ -57,6 +57,9 @@ td ul { list-style: none; display: grid; gap: 4px; }
 tr.whole td:first-child { box-shadow: inset 4px 0 #ef4444; }
 tr.part td:first-child { box-shadow: inset 4px 0 #eab308; }
 .tool { color: #1d4ed8; }
+td.g { white-space: nowrap; color: #475569; }
+td.odd { background: #fef2f2; }
+td.say { min-width: 220px; }
 td.noprint { white-space: nowrap; }
 .none { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; }
 .note { font-size: 14px; color: #64748b; margin-top: 22px; }
@@ -82,7 +85,7 @@ td.noprint { white-space: nowrap; }
   main.wrap { padding: 6px 0 0; }
   .printonly { display: block; }
   tr, .cell { break-inside: avoid; }
-  .sem, .tag, .code.on { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .sem, .tag, .code.on, td.odd { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
 </style>
 </head>

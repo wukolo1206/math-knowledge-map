@@ -11,6 +11,36 @@
     { key: 'nani',     name: '南一', file: 'data/units_nani.json', year: '115' },
   ];
   var PIVOT = 'kangxuan';
+  // 差異總覽：排在不同學期的內容 [名稱, 康軒, 翰林, 南一]。學期由資料讀出；測試會檢查每列真的不同學期、且沒有漏掉的
+  var TOPICS = [
+    ['面積的大小比較', '2u-u5-面積的大小比較', 'hl-2a-u10', 'nn-2b-u10'],
+    ['平面圖形', '2d-u3-平面圖形', 'hl-2b-u4', 'nn-2a-u10'],
+    ['面積', '3u-u6-面積', 'hl-3b-u9', 'nn-3b-u5'],
+    ['公升和毫升', '3u-u8-公升和毫升', 'hl-3b-u2', 'nn-3a-u7'],
+    ['公斤和公克', '3d-u4-公斤和公克', 'hl-3a-u7', 'nn-3b-u6'],
+    ['尋找規律', '3d-u3-尋找規律', 'hl-3a-u9', 'nn-3b-u2'],
+    ['統計表', '3d-u9-統計表', 'hl-3a-u9', 'nn-3b-u10'],
+    ['圓', '3d-u6-圓', 'hl-3b-u7', 'nn-3a-u9'],
+    ['統計圖', '4u-u10-統計圖', 'hl-4a-u10', 'nn-4b-u5'],
+    ['數量規律', '4d-u4-數量規律', 'hl-4b-u10', 'nn-4a-u7'],
+    ['多位小數', '5u-u1-多位小數與加減', 'hl-5b-u1', 'nn-5b-u2'],
+    ['折線圖', '5d-u5-大數與折線圖', 'hl-5a-u1', 'nn-5a-u1'],
+    ['線對稱圖形', '5u-u7-線對稱圖形', 'hl-5b-u10', 'nn-5a-u5'],
+    ['時間的乘除', '5d-u9-時間的乘除', 'hl-5b-u6', 'nn-5a-u9'],
+    ['圓面積', '6u-u7-圓面積與扇形面積', 'hl-6b-u2', 'nn-6a-u4'],
+    ['速率', '6u-u8-認識速率', 'hl-6b-u3', 'nn-6a-u7'],
+    ['放大圖、縮圖與比例尺', '6u-u9-放大圖-縮圖與比例尺', 'hl-6a-u7', 'nn-6b-u4'],
+    ['基準量與比較量', '6d-u4-基準量與比較量', 'hl-6a-u5', 'nn-6b-u3']
+  ];
+  // 差異總覽：先備不同的單元 [康軒單元, 白話說明]。說明改了要同步改測試裡的對照
+  var NOTES = [
+    ['3d-u5-小數', '康軒從毫米和分數接過來；翰林、南一都從分數的加減接過來。'],
+    ['4d-u7-等值分數', '康軒、南一把小數單元列為先備；翰林只列分數單元。'],
+    ['5u-u4-擴分-約分與通分', '翰林把公倍數與公因數列為先備；康軒、南一列的都是分數單元。'],
+    ['5d-u7-表面積', '南一在 5上認識正方體和長方體時就教表面積，比體積早；康軒、翰林在 5下，排在體積之後。'],
+    ['6u-u6-圓周長與扇形周長', '翰林先教比與比值，再教圓周長；康軒、南一沒有把比與比值列為先備。'],
+    ['6u-u8-認識速率', '康軒、翰林都先教比與比值；南一列的都是時間的單元。']
+  ];
 
   function sem(u) { return (u.grade - 1) * 2 + u.semester; }
   function semName(s) { return Math.ceil(s / 2) + (s % 2 ? '上' : '下'); }
@@ -103,6 +133,24 @@
       return rows.sort(function(a, b) { return order(first(a), first(b)); });
     }
 
+    // 差異總覽；grade 空白＝全部年級。odd＝和另外兩版不同學期的那一版
+    function overview(grade) {
+      var ok = function(g) { return !grade || g === +grade; };
+      var topics = TOPICS.map(function(t) {
+        var units = {}, sems = {};
+        VERSIONS.forEach(function(v, i) { if (byId[t[i + 1]]) { units[v.key] = byId[t[i + 1]]; sems[v.key] = sem(byId[t[i + 1]]); } });
+        var odd = keys.filter(function(k) { return keys.filter(function(j) { return sems[j] === sems[k]; }).length === 1; });
+        return { name: t[0], grade: units[PIVOT].grade, units: units, odd: keys.length > 2 && odd.length === 1 ? odd[0] : '' };
+      }).filter(function(t) { return ok(t.grade); });
+      var splits = [];
+      [1, 2, 3, 4, 5, 6].filter(ok).forEach(function(g) {
+        progressRows(g).forEach(function(r) { if (r.shifted !== 'whole' && (r.shifted || r.split)) splits.push({ grade: g, row: r }); });
+      });
+      var notes = NOTES.map(function(n) { return { unit: byId[n[0]], text: n[1], cols: compareUnit(byId[n[0]]) }; })
+        .filter(function(n) { return ok(n.unit.grade); });
+      return { topics: topics, splits: splits, notes: notes };
+    }
+
     // 單元並排；每個先備／後續／課綱附上「幾版都有列」
     function compareUnit(u) {
       var cols = keys.map(function(k) {
@@ -170,7 +218,7 @@
     }
 
     return { keys: keys, byId: byId, verOf: verOf, data: data, counterparts: counterparts, isPartial: isPartial, transferGap: transferGap,
-             progressRows: progressRows, compareUnit: compareUnit, tools: tools, codeIndex: codeIndex };
+             progressRows: progressRows, overview: overview, compareUnit: compareUnit, tools: tools, codeIndex: codeIndex };
   }
 
   function codeOrder(a, b) {
