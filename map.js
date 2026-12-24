@@ -160,7 +160,8 @@ function onlyTaught(k, skip) {
   function taught(n) { return names.indexOf(n) !== -1 && skip.concepts.indexOf(n) === -1; }
   var copy = Object.assign({}, k);
   copy.concepts = (k.concepts || []).filter(function(c) { return taught(c.name); }).map(function(c) {
-    return (skip.unsure || []).indexOf(c.name) !== -1 ? Object.assign({}, c, { unsure: true }) : c;
+    var remark = (skip.remarks || {})[c.name], unsure = (skip.unsure || []).indexOf(c.name) !== -1;
+    return unsure || remark ? Object.assign({}, c, { unsure: unsure, remark: remark }) : c;
   });
   copy.misconceptions = (k.misconceptions || []).filter(function(m) { return skip.misconceptions.indexOf(m.id) === -1; });
   copy.tools = k.tools.filter(function(t) { return skip.tools.indexOf(t.url) === -1; });
@@ -850,6 +851,7 @@ function renderCard(unit, selectedId) {
       return '<div class="concept-card">' +
         '<div class="concept-name">' + c.name + (c.unsure ? '<span class="cross-partial">手冊目標沒寫到，待確認</span>' : '') + '</div>' +
         '<div class="concept-desc">' + c.description + '</div>' +
+        (c.remark ? '<div class="concept-desc concept-remark"><strong>這個版本：</strong>' + c.remark + '</div>' : '') +
         sourceNote(c.source_note) +
       '</div>';
     }).join('');

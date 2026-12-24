@@ -56,6 +56,9 @@ with sync_playwright() as p:
               setCardTab('sources');if(!p.innerText.includes('課綱指標')||!p.innerText.includes('教師手冊')||q('.card-tab-btn')!==3||q('.objectives-list li')!==u.objectives.length||!u.objectives.length||q('.activity-item')!==u.activities.length||(!u.activities.length&&!p.innerText.includes('活動名稱待補')))r.push(u.id+'來源');
               setCardTab('relations');const hd=(u.hide_relations||[]).map(x=>x.join('→')),want=ks.reduce((a,k)=>a+(k.concept_relations||[]).filter(r=>!hd.includes(r.from+'→'+r.to)).length,0);if(q('.relation-list li')!==want||!p.innerText.includes(want?'概念銜接（'+want+'條）':'尚無概念銜接資料')||!p.innerText.includes('知識地圖後續'))r.push(u.id+'關聯');cardTab='concepts'});return r}''')
             assert not bad2,bad2
+        if pub=='hanlin':  # 對過課本的概念不再標待確認；6下速率還沒對到課本
+            tx={i:pg.evaluate("i=>{cardTab='concepts';selectUnit(i);return document.getElementById('card-panel').innerText}",i) for i in ('hl-4a-u2','hl-5a-u2','hl-6b-u3')}
+            assert '待確認' not in tx['hl-4a-u2']+tx['hl-5a-u2'] and '這個版本：翰林課本教三位數乘以三位數' in tx['hl-4a-u2'] and tx['hl-6b-u3'].count('待確認')==1,tx
         if pub!='kangxuan':  # 拆開的分數單元只列自己教的
             for i,yes,no in {'hanlin':[('hl-4a-u4','假分數與帶分數|假分數與帶分數互換|假分數帶分數大小比較|分數數線','加法|減法|整數倍|等值'),('hl-4b-u4','假分數帶分數加法|假分數帶分數減法|分數的整數倍','互換|比較|數線')],
                              'nani':[('nn-4a-u6','假分數與帶分數|假分數與帶分數互換|分數數線','加法|減法|整數倍|比較|等值'),('nn-4b-u3','假分數帶分數大小比較|假分數帶分數加法|假分數帶分數減法|分數的整數倍','互換|數線'),('nn-4b-u8','等值分數|簡單異分母分數大小比較|分數和小數互換','加減|數線')]}[pub]:
