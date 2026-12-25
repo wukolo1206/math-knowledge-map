@@ -38,7 +38,7 @@ assert.strictEqual(ov.topics.length, 18); assert.strictEqual(ov.splits.length, 1
   const [dec, eq, red, sur, cir, spd] = ov.notes, has = (n, k, t) => pre(n, k).some(x => x.includes(t));
   assert(has(dec, 'kangxuan', '毫米') && has(dec, 'kangxuan', '分數') && !has(dec, 'hanlin', '毫米') && !has(dec, 'nani', '毫米') && has(dec, 'hanlin', '分數與加減') && has(dec, 'nani', '分數的加減'));
   assert(has(eq, 'kangxuan', '小數') && has(eq, 'nani', '小數') && pre(eq, 'hanlin').every(x => x.includes('分數')));
-  assert(has(red, 'hanlin', '公因數') && [...pre(red, 'kangxuan'), ...pre(red, 'nani')].every(x => x.includes('分數')));
+  assert(has(red, 'hanlin', '公因數') && has(red, 'kangxuan', '公因數') && has(red, 'kangxuan', '公倍數') && pre(red, 'nani').every(x => x.includes('分數')));
   const at = (k, t) => { const u = data[k].find(x => x.title === t); return C.sem(u) * 100 + u.unit_number; };
   assert(at('nani', '正方體和長方體') < at('nani', '體積') && at('kangxuan', '表面積') > at('kangxuan', '體積') && at('hanlin', '表面積') > at('hanlin', '長方體與正方體的體積'));
   assert(c.byId['nn-5a-u10'].indicators.some(i => i.code === 'S-5-5') && sur.cols[2].units[0].id === 'nn-5a-u10');
