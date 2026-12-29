@@ -114,7 +114,7 @@ let units = [];              // 目前顯示的版本
 const PUBLISHERS = { kangxuan: '康軒', hanlin: '翰林', nani: '南一' };
 const OTHER_PUBS = ['hanlin', 'nani'];
 const SOURCE_NOTE = { hanlin: '「教材地位」與手冊內的「學習地圖」。', nani: '「教材分析」。' };
-const DATA = { kangxuan: [], hanlin: [], nani: [], xuefu: [] };  // xuefu 是學扶指標，畫面在 map-xuefu.js
+const DATA = { kangxuan: [], hanlin: [], nani: [], xuefu: [], xuefuGaps: [] };  // xuefu 是學扶指標，畫面在 map-xuefu.js
 let publisher = 'kangxuan';  // PUBLISHERS 的代號
 let viewMode   = 'all';    // 'all' | 'click'
 let cardMode   = 'side';   // 'side' | 'float'
@@ -195,6 +195,7 @@ function pubUnitById(pub, id) {
 function setPublisher(pub, selectId) {
   if (!DATA[pub] || !DATA[pub].length) return;
   if (pub !== publisher) {
+    if (pub === 'xuefu' && selectedId) xfGrade = unitById(selectedId).grade; // 正在看幾年級的單元，就開幾年級的指標
     publisher = pub;
     units = DATA[pub];
     filterCode = null;
@@ -325,7 +326,7 @@ function resetEdges() {
 
 function emptyCardHTML() {
   return '<div class="card-empty"><div><div style="font-size:48px;margin-bottom:12px">🗺️</div>' +
-    '<div>' + (isXuefu() ? '點選一個指標<br>看它在三個版本的哪個單元<br>和 108 課綱差在哪裡' : '點選單元<br>查看知識脈絡') + '</div></div></div>';
+    '<div>' + (isXuefu() ? '點選一個指標<br>看它在三個版本的哪個單元<br>和 108 課綱差在哪裡' : '點選單元<br>查看知識脈絡') + '</div>' + (isXuefu() ? xfGradeGapsHTML() : '') + '</div></div>';
 }
 
 function filterByCode(code) {
@@ -375,7 +376,10 @@ function filterByCode(code) {
   selectedId = null;
   renderFilterPanel(code, matchIds);
   renderToolbar();
-  if (isXuefu()) xfFitChain(Array.from(visibleIds), function(i) { return nodePositions[i]; });
+  if (isXuefu()) {
+    nodesDS.update(Array.from(visibleIds).map(function(i) { return { id: i, x: nodePositions[i].x, y: nodePositions[i].y }; }));
+    xfFitChain(Array.from(visibleIds), function(i) { return nodePositions[i]; });
+  }
   else network.fit({ nodes: Array.from(visibleIds), animation: { duration: 500, easingFunction: 'easeInOutQuad' } });
 }
 
@@ -692,6 +696,7 @@ function selectUnit(id) {
   var unit = unitById(id);
   if (!unit) return;
   selectedId = id;
+  if (isXuefu()) xfSetGrade(unit.grade);
 
   var ancestors   = allAncestors(id);
   var descendants = allDescendants(id);
@@ -1285,7 +1290,7 @@ async function init() {
 
     try {
       var rx = await fetch('data/xuefu.json');
-      if (rx.ok) DATA.xuefu = await rx.json();
+      if (rx.ok) { var xf = await rx.json(); DATA.xuefu = xf.items; DATA.xuefuGaps = xf.gaps; }
     } catch (e) { DATA.xuefu = []; }
 
     fetch('data/exam_questions.json')

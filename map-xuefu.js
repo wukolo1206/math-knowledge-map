@@ -1,53 +1,65 @@
 // map-xuefu.js — 知識地圖的「學扶」：指標的先後順序、在三個版本的哪個單元、和 108 課綱不一樣的地方
 // 資料 data/xuefu.json 由 scripts/build_xuefu.py 產生，不要手改
 var XF_GUIDE = 'https://teacherwu.xdai.tw/math-guide/?u=';
-var XF_TAGS = { '小': '學扶範圍比較小', '無': '108 有，學扶沒列', '多': '學扶多一點', '分': '分開放', '別考': '不要多考' };
+var XF_TAGS = { '小': '學扶範圍比較小', '無': '108 有，學扶沒列', '多': '學扶多一點', '分': '分開放', '別考': '不要多考', '不做': '學扶不做這一項' };
 var xfGrade = 4;
 
 function isXuefu() { return publisher === 'xuefu'; }
 // 學扶地圖一次只排一個年級；點指標時才把其他年級的先學、接著學帶出來
 function baseHidden(u) { return isXuefu() && u.grade !== xfGrade; }
 function xfItem(id) { return DATA.xuefu.find(function(x) { return x.id === id; }); }
-function xfDoneGrades() {
-  return [1, 2, 3, 4, 5, 6].filter(function(g) { return DATA.xuefu.some(function(x) { return x.grade === g && x.done; }); });
+// 從單元跳到別的年級的指標時，地圖跟著換年級
+function xfSetGrade(g) {
+  if (g === xfGrade) return;
+  xfGrade = g; nodePositions = buildNodePositions(); filterCode = null; renderToolbar();
 }
+// 108 課綱有、教育部明說學扶不處理的：沒有指標可以點，列在年級的空白卡和課本單元上
+function xfGradeGapsHTML() {
+  var gaps = DATA.xuefuGaps.filter(function(d) { return d.grade === xfGrade; });
+  return gaps.length ? '<div class="xf-gaps"><div class="section-label">' + xfGrade + '年級：108 課綱有、學扶不做的</div>' + gaps.map(xfGapHTML).join('') + '</div>' : '';
+}
+function xfGapHTML(d) { return '<div class="xf-on">108 課綱 ' + d.id + '</div>' + xfDiffHTML(d); }
 
 // 地圖可用的範圍（扣掉上方工具列）
 function xfArea() {
   var box = document.getElementById('vis-container'), top = document.getElementById('toolbar').offsetHeight + 24;
   return { w: box.clientWidth - 30, h: box.clientHeight - top - 14, top: top };
 }
-// 同一條課綱的指標排成一列，照課綱順序往下排、排滿換下一欄；欄數選字最大的那一種
+// 同一條課綱的指標排成一列（太長就折到下一列），照課綱順序往下排、排滿換下一欄；欄數和一列幾個選字最大的那一種
 var XF_W = 190, XF_H = 98;
-// 名稱超過 8 個字就分兩行，斷在標點或「和、的」後面，不要剩一個字
+// 名稱超過 8 個字就分兩行，斷在標點或「和、的」後面（離中間太遠就直接對半），不要剩一個字
 function xfLabel(t) {
   if (t.length <= 8) return t;
   var best = 0;
   for (var i = 2; i < t.length - 1; i++) {
-    if ('，、和的 '.indexOf(t[i - 1]) >= 0 && (!best || Math.abs(i - t.length / 2) < Math.abs(best - t.length / 2))) best = i;
+    if ('，、和的'.indexOf(t[i - 1]) >= 0 && Math.abs(i - t.length / 2) <= 3 && (!best || Math.abs(i - t.length / 2) < Math.abs(best - t.length / 2))) best = i;
   }
   best = best || Math.ceil(t.length / 2);
   return t.slice(0, best).trim() + '\n' + t.slice(best).trim();
 }
 function xfPositions() {
-  var rows = [], area = xfArea(), best = null;
+  var groups = [], area = xfArea(), best = null;
   units.forEach(function(u) {
     if (u.grade !== xfGrade) return;
-    var key = u.id.split('-').slice(0, 3).join('-'), last = rows[rows.length - 1];
-    if (last && last.key === key) last.items.push(u); else rows.push({ key: key, items: [u] });
+    var key = u.id.split('-').slice(0, 3).join('-'), last = groups[groups.length - 1];
+    if (last && last.key === key) last.items.push(u); else groups.push({ key: key, items: [u] });
   });
-  for (var cols = 1; cols <= 5; cols++) {
-    var per = Math.ceil(rows.length / cols), pos = {}, x = 0;
-    for (var c = 0; c < cols; c++) {
-      var part = rows.slice(c * per, (c + 1) * per), wide = 0;
-      part.forEach(function(r, i) {
-        wide = Math.max(wide, r.items.length);
-        r.items.forEach(function(u, j) { pos[u.id] = { x: x + j * XF_W, y: i * XF_H }; });
-      });
-      x += wide * XF_W + 44;
+  for (var most = 5; most >= 2; most--) {
+    var rows = [];
+    groups.forEach(function(g) { for (var k = 0; k < g.items.length; k += most) rows.push(g.items.slice(k, k + most)); });
+    for (var cols = 1; cols <= 5; cols++) {
+      var per = Math.ceil(rows.length / cols), pos = {}, x = 0;
+      for (var c = 0; c < cols; c++) {
+        var part = rows.slice(c * per, (c + 1) * per), wide = 0;
+        part.forEach(function(r, i) {
+          wide = Math.max(wide, r.length);
+          r.forEach(function(u, j) { pos[u.id] = { x: x + j * XF_W, y: i * XF_H }; });
+        });
+        x += wide * XF_W + 44;
+      }
+      var scale = Math.min(area.w / x, area.h / (per * XF_H));
+      if (!best || scale > best.scale) best = { scale: scale, pos: pos, cx: (x - 44 - XF_W) / 2, cy: (per - 1) * XF_H / 2 };
     }
-    var scale = Math.min(area.w / x, area.h / (per * XF_H));
-    if (!best || scale > best.scale) best = { scale: scale, pos: pos, cx: (x - 44 - XF_W) / 2, cy: (per - 1) * XF_H / 2 };
   }
   xfView = best;
   units.forEach(function(u) { if (!best.pos[u.id]) best.pos[u.id] = { x: 0, y: 0 }; });
@@ -79,6 +91,7 @@ function xfDiffHTML(d) {
 var XF_SOURCE = '<div class="source-note">依教育部《110 年國民小學數學科基本學習內容（修）》。</div>';
 
 function xfUnitItem(pub, ref) {
+  if (!ref.id) return '<div class="empty-hint xf-none">' + ref.note + '</div>';
   var u = pubUnitById(pub, ref.id);
   if (!u) return '';
   return '<div class="layer-item xf-unit" onclick="setPublisher(\'' + pub + '\',\'' + u.id + '\')">' +
@@ -103,16 +116,14 @@ function xfCardHTML(x) {
     '<div class="card-summary"><b>' + x.id + '</b>' + (x.official ? '　' + x.official : '') + '</div>' +
     (x.guide ? '<div class="tool-list"><a class="tool-link" target="_blank" rel="noopener" href="' + XF_GUIDE + x.guide + '">學生動手做的網頁 →</a></div>' : '') +
     (same ? '<div class="source-note">和 <a href="#" onclick="setPublisher(\'xuefu\',\'' + same.id + '\');return false">' + same.id + '</a> 是同一件事，教育部兩個主題各列一次。</div>' : '') +
-    (x.done
-      ? '<div class="section-label">在課本的哪個單元</div>' +
-        Object.keys(PUBLISHERS).filter(function(p) { return DATA[p].length; }).map(function(p) {
-          return '<div class="xf-pub">' + PUBLISHERS[p] + '</div>' + x.units[p].map(function(r) { return xfUnitItem(p, r); }).join('');
-        }).join('') +
-        '<div class="section-label">和 108 課綱不一樣的地方</div>' +
-        (x.diffs.map(xfDiffHTML).join('') || '<div class="empty-hint">沒有看到範圍不同的地方</div>') +
-        '<div class="section-label">學扶要學會的事</div><ul class="objectives-list">' + x.objectives.map(function(o) { return '<li>' + o + '</li>'; }).join('') + '</ul>' +
-        '<div class="section-label">108 課綱原文</div><div class="indicator-item"><a class="xf-108" href="compare.html?tab=code&code=' + ind.code + '">' + ind.code + '</a>' + ind.text + '</div>' + XF_SOURCE
-      : '<div class="empty-hint" style="margin:12px 0">' + unitWhen(x) + '的單元和課綱對照還在整理</div>') +
+    '<div class="section-label">在課本的哪個單元</div>' +
+    Object.keys(PUBLISHERS).filter(function(p) { return DATA[p].length; }).map(function(p) {
+      return '<div class="xf-pub">' + PUBLISHERS[p] + '</div>' + x.units[p].map(function(r) { return xfUnitItem(p, r); }).join('');
+    }).join('') +
+    '<div class="section-label">和 108 課綱不一樣的地方</div>' +
+    (x.diffs.map(xfDiffHTML).join('') || '<div class="empty-hint">沒有看到範圍不同的地方</div>') +
+    '<div class="section-label">學扶要學會的事</div><ul class="objectives-list">' + x.objectives.map(function(o) { return '<li>' + o + '</li>'; }).join('') + '</ul>' +
+    '<div class="section-label">108 課綱原文</div><div class="indicator-item"><a class="xf-108" href="compare.html?tab=code&code=' + ind.code + '">' + ind.code + '</a>' + ind.text + '</div>' + XF_SOURCE +
     '<div class="section-label">先學會（' + x.prerequisites.length + '個）</div>' + links(x.prerequisites, 'prereq-item') +
     '<div class="section-label">接著學（' + x.successors.length + '個）</div>' + links(x.successors, 'succ-item') +
   '</div>';
@@ -120,7 +131,10 @@ function xfCardHTML(x) {
 
 // ── 課本單元卡片的「學扶」 ─────────────────────────────────────
 function xfForUnit(unit) {
-  return DATA.xuefu.filter(function(x) { return x.done && x.units[publisher].some(function(r) { return r.id === unit.id; }); });
+  return DATA.xuefu.filter(function(x) { return x.units[publisher].some(function(r) { return r.id === unit.id; }); });
+}
+function xfUnitGaps(unit) {
+  return DATA.xuefuGaps.filter(function(d) { return d.units[publisher].some(function(r) { return r.id === unit.id; }); });
 }
 function xfUnitDiffs(items) {
   var seen = {}, out = [];
@@ -133,42 +147,39 @@ function xfUnitDiffs(items) {
   return out;
 }
 function xfUnitChip(unit) {
-  var items = xfForUnit(unit), n = xfUnitDiffs(items).length;
-  if (!items.length) return '';
-  return '<button class="xf-chip" onclick="xfOpenTab()">學扶指標 ' + items.length + ' 個' + (n ? '，和 108 課綱有 ' + n + ' 處不一樣' : '') + ' →</button>';
+  var items = xfForUnit(unit), n = xfUnitDiffs(items).length + xfUnitGaps(unit).length;
+  if (!items.length && !n) return '';
+  return '<button class="xf-chip" onclick="xfOpenTab()">' + (items.length ? '學扶指標 ' + items.length + ' 個' : '學扶沒有這個單元的指標') + (n ? '，和 108 課綱有 ' + n + ' 處不一樣' : '') + ' →</button>';
 }
 function xfOpenTab() {
   setCardTab('xuefu');
   document.querySelector('.card-tabs').previousElementSibling.scrollIntoView({ block: 'start' });
 }
 function xfUnitTab(unit) {
-  var items = xfForUnit(unit), diffs = xfUnitDiffs(items);
+  var items = xfForUnit(unit), diffs = xfUnitDiffs(items), gaps = xfUnitGaps(unit);
   if (!DATA.xuefu.length) return '<div class="empty-hint">學扶資料讀不到，請重新整理</div>';
-  var part = xfDoneGrades().indexOf(unit.grade) < 0 ? '<div class="empty-hint" style="margin-bottom:8px">' + unit.grade + '年級的學扶指標還在整理' + (items.length ? '，先列出已經對好的' : '') + '</div>' : '';
-  if (!items.length) return part || '<div class="empty-hint">這個單元沒有對應的學扶指標</div>';
-  return part + '<div class="section-label">對應的學扶指標（' + items.length + '個）</div>' +
+  if (!items.length && !gaps.length) return '<div class="empty-hint">這個單元沒有對應的學扶指標</div>';
+  return '<div class="section-label">對應的學扶指標（' + items.length + '個）</div>' +
     items.map(function(x) {
       var note = x.units[publisher].find(function(r) { return r.id === unit.id; }).note;
       return '<div class="layer-item xf-ind" onclick="setPublisher(\'xuefu\',\'' + x.id + '\')"><span class="layer-title">' + x.title +
         '<span class="xf-code">' + x.id + '</span>' + (note ? '<span class="xf-note">' + note + '</span>' : '') + '</span></div>';
     }).join('') +
+    (items.length ? '' : '<div class="empty-hint">這個單元教的，學扶沒有列成指標</div>') +
     '<div class="section-label">學扶和 108 課綱不一樣的地方</div>' +
-    (diffs.map(function(g) {
+    (gaps.map(xfGapHTML).concat(diffs.map(function(g) {
       return '<div class="xf-on">' + g.on.map(function(x) { return x.title; }).join('、') + '</div>' + xfDiffHTML(g.d);
-    }).join('') || '<div class="empty-hint">沒有看到範圍不同的地方</div>') + XF_SOURCE;
+    })).join('') || '<div class="empty-hint">沒有看到範圍不同的地方</div>') + XF_SOURCE;
 }
 
 function xfGradeButtons(tb) {
   var lbl = document.createElement('span');
   lbl.className = 'tb-label'; lbl.textContent = '年級'; lbl.style.cursor = 'default'; tb.appendChild(lbl);
-  var ready = xfDoneGrades();
   [1, 2, 3, 4, 5, 6].forEach(function(g) {
     var btn = document.createElement('button');
     btn.className = 'mode-btn' + (xfGrade === g ? ' active' : '');
     btn.textContent = g; btn.dataset.xfgrade = g;
-    btn.disabled = ready.indexOf(g) < 0;
-    if (btn.disabled) btn.title = '還在整理';
-    btn.onclick = function() { xfGrade = g; nodePositions = buildNodePositions(); filterCode = null; renderToolbar(); clearHighlight(); };
+    btn.onclick = function() { xfSetGrade(g); clearHighlight(); };
     tb.appendChild(btn);
   });
   var sep = document.createElement('div'); sep.className = 'tb-sep'; tb.appendChild(sep);
