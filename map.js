@@ -74,6 +74,9 @@ const DOMAIN_COLORS = {
   '空間':{ bg: '#ede9fe', text: '#5b21b6' },
   '關係':{ bg: '#fce7f3', text: '#9d174d' },
   '統計':{ bg: '#e0f2fe', text: '#0c4a6e' },
+  '數與量':       { bg: '#dbeafe', text: '#1d4ed8' },  // 以下三個是學扶指標的主題
+  '空間與形狀':   { bg: '#ede9fe', text: '#5b21b6' },
+  '資料與不確定性':{ bg: '#e0f2fe', text: '#0c4a6e' },
 };
 
 const GRADE_LABELS = [
@@ -111,7 +114,7 @@ let units = [];              // 目前顯示的版本
 const PUBLISHERS = { kangxuan: '康軒', hanlin: '翰林', nani: '南一' };
 const OTHER_PUBS = ['hanlin', 'nani'];
 const SOURCE_NOTE = { hanlin: '「教材地位」與手冊內的「學習地圖」。', nani: '「教材分析」。' };
-const DATA = { kangxuan: [], hanlin: [], nani: [] };
+const DATA = { kangxuan: [], hanlin: [], nani: [], xuefu: [] };  // xuefu 是學扶指標，畫面在 map-xuefu.js
 let publisher = 'kangxuan';  // PUBLISHERS 的代號
 let viewMode   = 'all';    // 'all' | 'click'
 let cardMode   = 'side';   // 'side' | 'float'
@@ -216,6 +219,7 @@ function setPublisher(pub, selectId) {
 }
 
 function buildNodePositions() {
+  if (isXuefu()) return xfPositions();
   var SEM_IDX = {
     '1-1':0,'1-2':1,'2-1':2,'2-2':3,'3-1':4,'3-2':5,
     '4-1':6,'4-2':7,'5-1':8,'5-2':9,'6-1':10,'6-2':11
@@ -233,21 +237,22 @@ function buildVisDatasets() {
     var sc = unitStrandColor[u.id];
     var border = sc || dc.text;
     var p = nodePositions[u.id];
-    var sl = u.semester === 1 ? '上' : '下';
+    var xf = isXuefu();
     return {
       id: u.id,
-      label: u.grade + '年' + sl + (hasTools(u) ? ' 🎮' : '') + '\n' + u.title,
-      title: u.grade + '年' + sl + ' U' + u.unit_number + '・' + u.title,
+      label: xf ? u.id + '\n' + xfLabel(u.title) : unitWhen(u) + (hasTools(u) ? ' 🎮' : '') + '\n' + u.title,
+      title: xf ? unitWhen(u) + '・' + u.id + '・' + u.title : unitWhen(u) + ' U' + u.unit_number + '・' + u.title,
+      hidden: baseHidden(u),
       x: p.x, y: p.y,
       fixed: { x: true, y: true },
-      font: { size: 12, color: dc.text, face: 'system-ui', multi: false },
+      font: { size: xf ? 19 : 12, color: dc.text, face: 'system-ui', multi: false },
       color: {
         background: dc.bg, border: border,
         highlight: { background: dc.bg, border: border }
       },
       borderWidth: 3, borderWidthSelected: 4,
       shape: 'box', margin: 6,
-      widthConstraint: { maximum: 110 }
+      widthConstraint: { maximum: xf ? 175 : 110 }
     };
   });
 
@@ -260,7 +265,7 @@ function buildVisDatasets() {
       drawn.add(key);
       var toUnit = unitById(sid);
       edgeItems.push({
-        id: key, from: u.id, to: sid,
+        id: key, from: u.id, to: sid, hidden: baseHidden(u) || !toUnit || baseHidden(toUnit),
         dashes: (toUnit && toUnit.grade !== u.grade) ? [5, 3] : false,
         color: { color: '#cbd5e1' },
         width: 1,
@@ -300,18 +305,27 @@ function clearHighlight() {
   selectedId = null;
   nodesDS.update(units.map(function(u) {
     var p = nodePositions[u.id];
-    return Object.assign(getDefaultNodeStyle(u), { hidden: false, x: p.x, y: p.y, fixed: { x: true, y: true } });
+    return Object.assign(getDefaultNodeStyle(u), { hidden: baseHidden(u), x: p.x, y: p.y, fixed: { x: true, y: true } });
   }));
-  edgesDS.update(edgesDS.getIds().map(function(eid) {
-    return { id: eid, hidden: false, color: { color: '#cbd5e1' }, width: 1 };
-  }));
-  document.getElementById('card-panel').innerHTML =
-    '<div class="card-empty"><div><div style="font-size:48px;margin-bottom:12px">🗺️</div>' +
-    '<div>點選單元<br>查看知識脈絡</div></div></div>';
+  resetEdges();
+  document.getElementById('card-panel').innerHTML = emptyCardHTML();
   if (cardMode === 'float') {
     document.getElementById('float-card').classList.remove('visible');
   }
-  network.fit({ animation: { duration: 500, easingFunction: 'easeInOutQuad' } });
+  if (isXuefu()) xfFit();
+  else network.fit({ animation: { duration: 500, easingFunction: 'easeInOutQuad' } });
+}
+
+function resetEdges() {
+  edgesDS.update(edgesDS.get().map(function(e) {
+    var a = unitById(e.from), b = unitById(e.to);
+    return { id: e.id, hidden: !a || !b || baseHidden(a) || baseHidden(b), color: { color: '#cbd5e1' }, width: 1 };
+  }));
+}
+
+function emptyCardHTML() {
+  return '<div class="card-empty"><div><div style="font-size:48px;margin-bottom:12px">🗺️</div>' +
+    '<div>' + (isXuefu() ? '點選一個指標<br>看它在三個版本的哪個單元<br>和 108 課綱差在哪裡' : '點選單元<br>查看知識脈絡') + '</div></div></div>';
 }
 
 function filterByCode(code) {
@@ -326,6 +340,7 @@ function filterByCode(code) {
     }
   });
   var visibleIds = buildIndicatorContextIds(matchIds);
+  if (isXuefu()) visibleIds.forEach(function(id) { if (!unitById(id) || baseHidden(unitById(id))) visibleIds.delete(id); }); // 別的年級沒有排位置
 
   nodesDS.update(units.map(function(u) {
     if (matchIds.has(u.id)) {
@@ -360,7 +375,8 @@ function filterByCode(code) {
   selectedId = null;
   renderFilterPanel(code, matchIds);
   renderToolbar();
-  network.fit({ nodes: Array.from(visibleIds), animation: { duration: 500, easingFunction: 'easeInOutQuad' } });
+  if (isXuefu()) xfFitChain(Array.from(visibleIds), function(i) { return nodePositions[i]; });
+  else network.fit({ nodes: Array.from(visibleIds), animation: { duration: 500, easingFunction: 'easeInOutQuad' } });
 }
 
 function clearFilter() {
@@ -368,14 +384,10 @@ function clearFilter() {
   var sel = document.getElementById('filter-code-select');
   if (sel) sel.value = '';
   nodesDS.update(units.map(function(u) {
-    return Object.assign(getDefaultNodeStyle(u), { hidden: false });
+    return Object.assign(getDefaultNodeStyle(u), { hidden: baseHidden(u) });
   }));
-  edgesDS.update(edgesDS.getIds().map(function(eid) {
-    return { id: eid, hidden: false, color: { color: '#cbd5e1' }, width: 1 };
-  }));
-  document.getElementById('card-panel').innerHTML =
-    '<div class="card-empty"><div><div style="font-size:48px;margin-bottom:12px">🗺️</div>' +
-    '<div>點選單元<br>查看知識脈絡</div></div></div>';
+  resetEdges();
+  document.getElementById('card-panel').innerHTML = emptyCardHTML();
   renderToolbar();
 }
 
@@ -392,7 +404,7 @@ function buildIndicatorContextIds(matchIds) {
 }
 
 function visibleNodeIdsForCurrentView() {
-  if (!selectedId) return units.map(function(u) { return u.id; });
+  if (!selectedId) return units.filter(function(u) { return !baseHidden(u); }).map(function(u) { return u.id; });
   var ids = new Set([selectedId]);
   allAncestors(selectedId).forEach(function(id) { ids.add(id); });
   allDescendants(selectedId).forEach(function(id) { ids.add(id); });
@@ -401,6 +413,7 @@ function visibleNodeIdsForCurrentView() {
 
 function fitCurrentView() {
   if (!network) return;
+  if (isXuefu()) return selectedId ? selectUnit(selectedId) : xfFit();
   network.fit({
     nodes: visibleNodeIdsForCurrentView(),
     animation: { duration: 450, easingFunction: 'easeInOutQuad' }
@@ -474,20 +487,19 @@ function renderFilterPanel(code, matchIds) {
   }
 
   var gradeSummary = Array.from(new Set(matchUnits.map(function(u) {
-    return u.grade + '年' + (u.semester === 1 ? '上' : '下');
+    return unitWhen(u);
   }))).join('、') || '無';
   var domainSummary = Array.from(new Set(matchUnits.map(function(u) { return u.domain; }))).join('、') || '無';
   html += '<div class="filter-summary-grid">' +
-    '<div class="filter-summary-item"><div class="filter-summary-label">相關單元</div><div class="filter-summary-value">' + matchUnits.length + ' 個</div></div>' +
+    '<div class="filter-summary-item"><div class="filter-summary-label">' + (isXuefu() ? '相關指標' : '相關單元') + '</div><div class="filter-summary-value">' + matchUnits.length + ' 個</div></div>' +
     '<div class="filter-summary-item"><div class="filter-summary-label">涵蓋年級</div><div class="filter-summary-value">' + gradeSummary + '</div></div>' +
     '<div class="filter-summary-item"><div class="filter-summary-label">領域</div><div class="filter-summary-value">' + domainSummary + '</div></div>' +
     '</div>';
 
-  html += '<div class="filter-count">符合此指標的單元</div>';
+  html += '<div class="filter-count">' + (isXuefu() ? '這一條課綱的學扶指標' : '符合此指標的單元') + '</div>';
 
   matchUnits.forEach(function(u) {
     var dc = DOMAIN_COLORS[u.domain] || { bg: '#e2e8f0', text: '#475569' };
-    var sl = u.semester === 1 ? '上' : '下';
     var isCurrent = (u.grade === CURRENT_GRADE && u.semester === CURRENT_SEMESTER);
     var indicatorObjectives = (u.objectives || []);
     var objHTML = indicatorObjectives.map(function(o) {
@@ -497,14 +509,14 @@ function renderFilterPanel(code, matchIds) {
     html += '<div class="filter-unit" id="filter-unit-' + u.id + '">' +
       '<div class="filter-unit-header" onclick="toggleFilterUnit(\'' + u.id + '\')">' +
         '<span class="card-badge" style="background:' + dc.bg + ';color:' + dc.text + ';margin:0;flex-shrink:0">' +
-          u.grade + '年' + sl + '・' + u.domain + '</span>' +
+          unitWhen(u) + '・' + u.domain + '</span>' +
         '<span style="font-size:13px;font-weight:700;color:#1e293b">' + u.title + '</span>' +
         (isCurrent ? '<span class="current-grade-badge">現正授課</span>' : '') +
         '<span class="filter-unit-toggle">▼</span>' +
       '</div>' +
       '<div class="filter-unit-body">' +
         '<ul class="filter-objective-list">' + objHTML + '</ul>' +
-        '<button class="filter-locate-btn" onclick="focusFilterUnit(\'' + u.id + '\')">定位地圖</button>' +
+        '<button class="filter-locate-btn" onclick="focusFilterUnit(\'' + u.id + '\')">' + (isXuefu() ? '看這個指標' : '定位地圖') + '</button>' +
       '</div>' +
     '</div>';
   });
@@ -515,6 +527,7 @@ function renderFilterPanel(code, matchIds) {
 function focusFilterUnit(id) {
   var unit = unitById(id);
   if (!unit) return;
+  if (isXuefu()) { filterCode = null; renderToolbar(); selectUnit(id); return; }
   network.selectNodes([id]);
   network.focus(id, {
     scale: 1.15,
@@ -523,6 +536,7 @@ function focusFilterUnit(id) {
 }
 
 // ── 輔助函式 ───────────────────────────────────────────────────
+function unitWhen(u) { return u.semester ? u.grade + '年' + semLabel(u.semester) : u.grade + '年級'; }  // 學扶指標不分上下學期
 function semLabel(s) { return s === 1 ? '上' : '下'; }
 function gradeLabel(g, s) { return g + semLabel(s); }
 function unitById(id) { return units.find(function(u) { return u.id === id; }); }
@@ -718,7 +732,8 @@ function selectUnit(id) {
     return { id: edge.id, hidden: false, color: { color: color }, width: width };
   }));
 
-  network.fit({ nodes: Array.from(visible), animation: { duration: 500, easingFunction: 'easeInOutQuad' } });
+  if (isXuefu()) xfFitChain(Array.from(visible), function(i) { return subPos[i] || nodePositions[i]; });
+  else network.fit({ nodes: Array.from(visible), animation: { duration: 500, easingFunction: 'easeInOutQuad' } });
   renderCard(unit, id);
 }
 
@@ -782,6 +797,7 @@ function renderCard(unit, selectedId) {
   if (cardMode === 'float') {
     document.getElementById('float-card').classList.add('visible');
   }
+  if (isXuefu()) { panel.innerHTML = xfCardHTML(unit); panel.scrollTop = 0; return; }
   var dc = DOMAIN_COLORS[unit.domain] || { bg:'#e2e8f0', text:'#475569' };
 
   var lists = buildLayeredLists(selectedId);
@@ -903,7 +919,9 @@ function renderCard(unit, selectedId) {
 
   var tab = cardTab;
   var bodyHTML = '';
-  if (isOther && tab === 'sources') {
+  if (tab === 'xuefu') {
+    bodyHTML = xfUnitTab(unit);
+  } else if (isOther && tab === 'sources') {
     bodyHTML =
       '<div class="section-label">課綱指標</div>' + indHTML +
       '<div class="section-label">學習目標</div>' + objHTML +
@@ -942,10 +960,12 @@ function renderCard(unit, selectedId) {
       summaryHTML +
       toolsHTML +
       crossHTML +
+      xfUnitChip(unit) +
       '<div class="card-tabs">' +
         tabButton('concepts', '概念') +
         tabButton('relations', '關聯') +
         tabButton('sources', '來源') +
+        tabButton('xuefu', '學扶') +
       '</div>' +
       bodyHTML +
     '</div>';
@@ -970,6 +990,13 @@ function renderToolbar() {
       btn.onclick = function() { setPublisher(pub); };
       tb.appendChild(btn);
     });
+    if (DATA.xuefu.length) {
+      var xfBtn = document.createElement('button');
+      xfBtn.className = 'mode-btn xf-btn' + (isXuefu() ? ' active' : '');
+      xfBtn.textContent = '學扶指標'; xfBtn.dataset.pub = 'xuefu';
+      xfBtn.onclick = function() { setPublisher('xuefu'); };
+      tb.appendChild(xfBtn);
+    }
     var cmpLink = document.createElement('a');
     cmpLink.href = 'compare.html';
     cmpLink.id = 'compare-link';
@@ -979,6 +1006,8 @@ function renderToolbar() {
     var sepPub = document.createElement('div'); sepPub.className = 'tb-sep'; tb.appendChild(sepPub);
   }
 
+  if (isXuefu()) xfGradeButtons(tb);
+  else {
   // 主線群組
   var strandLbl = document.createElement('span');
   strandLbl.className = 'tb-label'; strandLbl.textContent = '主線';
@@ -1007,6 +1036,7 @@ function renderToolbar() {
   });
 
   var sep2 = document.createElement('div'); sep2.className = 'tb-sep'; tb.appendChild(sep2);
+  }
 
   // 卡片群組
   var cardLbl = document.createElement('span');
@@ -1024,7 +1054,7 @@ function renderToolbar() {
 
   // 搜尋框
   var search = document.createElement('input');
-  search.id = 'search-box'; search.placeholder = '搜尋單元…';
+  search.id = 'search-box'; search.placeholder = isXuefu() ? '搜尋指標…' : '搜尋單元…';
   search.oninput = function() { applySearch(this.value.trim()); };
   tb.appendChild(search);
 
@@ -1060,6 +1090,7 @@ function renderToolbar() {
   var allCodes = [];
   var codeTextByCode = getIndicatorTextMap();
   units.forEach(function(u) {
+    if (baseHidden(u)) return;
     (u.indicators || []).forEach(function(ind) {
       if (allCodes.indexOf(ind.code) === -1) allCodes.push(ind.code);
     });
@@ -1083,7 +1114,7 @@ function renderToolbar() {
   toolsBtn.className = 'mode-btn' + (toolsOnly ? ' active' : '');
   toolsBtn.textContent = '🎮 只看有教具的單元';
   toolsBtn.onclick = toggleToolsOnly;
-  tb.appendChild(toolsBtn);
+  if (!isXuefu()) tb.appendChild(toolsBtn);
 
   var sepStats = document.createElement('div'); sepStats.className = 'tb-sep'; tb.appendChild(sepStats);
 
@@ -1155,7 +1186,7 @@ function applySearch(q) {
   var ql = q.toLowerCase();
   nodesDS.update(units.map(function(u) {
     var dc = DOMAIN_COLORS[u.domain] || { bg: '#e2e8f0', text: '#475569' };
-    if (u.title.toLowerCase().indexOf(ql) !== -1) {
+    if ((u.title + (isXuefu() ? ' ' + u.id + ' ' + u.official : '')).toLowerCase().indexOf(ql) !== -1) {
       return { id: u.id, color: { background: dc.bg, border: '#1e293b',
                highlight: { background: dc.bg, border: '#1e293b' } }, borderWidth: 3, opacity: 1 };
     }
@@ -1194,6 +1225,7 @@ function setLayout(mode) {
 
 function setCardMode(mode) {
   cardMode = mode;
+  if (isXuefu()) setTimeout(function() { nodePositions = buildNodePositions(); fitCurrentView(); }, 80); // 地圖寬度變了，重新對齊
   var cardPanel = document.getElementById('card-panel');
   var floatCard = document.getElementById('float-card');
   document.querySelectorAll('[data-card]').forEach(function(b) {
@@ -1250,6 +1282,11 @@ async function init() {
         if (r.ok) DATA[pub] = await r.json();
       } catch (e) { DATA[pub] = []; }
     }));
+
+    try {
+      var rx = await fetch('data/xuefu.json');
+      if (rx.ok) DATA.xuefu = await rx.json();
+    } catch (e) { DATA.xuefu = []; }
 
     fetch('data/exam_questions.json')
       .then(function(r) { return r.json(); })
@@ -1316,7 +1353,7 @@ async function init() {
 
     renderToolbar();
     var startQuery = new URLSearchParams(window.location.search);
-    if (OTHER_PUBS.indexOf(startQuery.get('pub')) >= 0) setPublisher(startQuery.get('pub'));
+    if (OTHER_PUBS.concat('xuefu').indexOf(startQuery.get('pub')) >= 0) setPublisher(startQuery.get('pub'));
     var startUnit = startQuery.get('unit');
     if (startUnit && unitById(startUnit)) selectUnit(startUnit);
   } catch(err) {

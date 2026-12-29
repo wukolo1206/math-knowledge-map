@@ -1,0 +1,7197 @@
+[
+ {
+  "id": "NC-1-1-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "數到 100",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-2-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-1-1",
+  "done": false
+ },
+ {
+  "id": "NC-1-1-2",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "幾個十，幾個一",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-2-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-1-2",
+  "done": false
+ },
+ {
+  "id": "NC-1-1-3",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "誰比較多，誰比較大",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-1-3",
+  "done": false
+ },
+ {
+  "id": "NC-1-1-4",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 4,
+  "domain": "數與量",
+  "title": "排在第幾個",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-1-4",
+  "done": false
+ },
+ {
+  "id": "NC-1-1-5",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 5,
+  "domain": "數與量",
+  "title": "2 個、5 個、10 個一數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-2-6-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-1-5",
+  "done": false
+ },
+ {
+  "id": "NC-1-2-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "加和減是什麼意思",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-1-2-2",
+   "NC-1-3-1",
+   "RC-2-1-1",
+   "RC-2-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-2-1",
+  "done": false
+ },
+ {
+  "id": "NC-1-2-2",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "加和減是什麼意思",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-1"
+  ],
+  "successors": [
+   "NC-1-3-1",
+   "NC-2-2-1",
+   "NC-2-8-1",
+   "NC-2-3-1",
+   "NC-2-9-1",
+   "NC-2-9-2",
+   "RC-2-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-2-1",
+  "done": false
+ },
+ {
+  "id": "NC-1-3-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "加加減減，越算越快",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-1",
+   "NC-1-2-2"
+  ],
+  "successors": [
+   "NC-2-2-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-3-1",
+  "done": false
+ },
+ {
+  "id": "NC-1-4-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "數錢、換錢、付錢",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-2-5-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-4-1",
+  "done": false
+ },
+ {
+  "id": "NC-1-5-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "誰比較長，誰比較高",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-1-5-2",
+   "SC-5-1-2",
+   "SC-1-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-1-1-1",
+  "done": false
+ },
+ {
+  "id": "NC-1-5-2",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "不能放在一起，怎麼比",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-5-1"
+  ],
+  "successors": [
+   "NC-2-11-1",
+   "NC-2-11-2",
+   "RC-2-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-1-1-2",
+  "done": false
+ },
+ {
+  "id": "NC-1-6-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "看時鐘，說時間",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-2-13-1",
+   "NC-2-13-2",
+   "NC-2-14-1",
+   "NC-4-13-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-6-1",
+  "done": false
+ },
+ {
+  "id": "NC-1-6-2",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "看月曆，找日子",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-2-14-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-6-2",
+  "done": false
+ },
+ {
+  "id": "NC-1-6-3",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "看時鐘，說時間",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-1-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-2-13-1",
+   "NC-2-13-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-1-6-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-1-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "數到 1000",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-1-1"
+  ],
+  "successors": [
+   "NC-3-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-1-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-1-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "百位和比大小",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-1-2"
+  ],
+  "successors": [
+   "NC-3-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-1-2",
+  "done": false
+ },
+ {
+  "id": "NC-2-2-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "兩位數加減直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-3-1",
+   "NC-1-2-2"
+  ],
+  "successors": [
+   "NC-2-2-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-2-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-2-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "三位數加減直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-2-1"
+  ],
+  "successors": [
+   "NC-2-4-1",
+   "NC-3-2-1",
+   "NC-2-3-1",
+   "RC-2-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-2-2",
+  "done": false
+ },
+ {
+  "id": "NC-2-3-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "加和減的關係",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-2",
+   "NC-2-2-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-3-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-4-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "大約是多少",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-2-2"
+  ],
+  "successors": [
+   "NC-3-8-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-4-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-5-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識 100、500、1000 元",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-4-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-5-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-6-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "乘法是什麼",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-1-5"
+  ],
+  "successors": [
+   "NC-2-6-2",
+   "NC-2-7-1",
+   "NC-3-3-1",
+   "NC-3-3-2",
+   "NC-5-3-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-6-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-6-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "用乘法解決問題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-6-1"
+  ],
+  "successors": [
+   "NC-2-7-1",
+   "NC-2-8-2",
+   "NC-2-8-3",
+   "NC-2-9-1",
+   "NC-2-9-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-6-2",
+  "done": false
+ },
+ {
+  "id": "NC-2-7-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "2 和 5 的乘法表",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-6-1",
+   "NC-2-6-2"
+  ],
+  "successors": [
+   "NC-5-3-2",
+   "NC-3-3-1",
+   "NC-3-3-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-7-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-8-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "先算什麼，再算什麼",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-8",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-2"
+  ],
+  "successors": [
+   "NC-2-8-2",
+   "NC-2-8-3",
+   "NC-3-7-1",
+   "NC-3-7-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-8-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-8-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "先乘再加，先乘再減",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-8",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-6-2",
+   "NC-2-8-1"
+  ],
+  "successors": [
+   "NC-3-7-1",
+   "NC-3-7-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-8-2",
+  "done": false
+ },
+ {
+  "id": "NC-2-8-3",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "先加減，再乘",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-8",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-6-2",
+   "NC-2-8-1"
+  ],
+  "successors": [
+   "NC-3-7-1",
+   "NC-3-7-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-8-3",
+  "done": false
+ },
+ {
+  "id": "NC-2-9-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "裝一裝，分一分",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-9",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-2",
+   "NC-2-6-2"
+  ],
+  "successors": [
+   "NC-3-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-9-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-9-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "裝一裝，分一分",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-9",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-2",
+   "NC-2-6-2"
+  ],
+  "successors": [
+   "NC-3-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-9-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-10-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "平分以後，1 份有多大",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-10",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-3-9-1",
+   "NC-3-9-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-10-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-11-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "用不一樣的東西量長度",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-11",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-5-2",
+   "SC-1-1-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-11-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-11-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "公分和公尺",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-11",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-5-2",
+   "SC-1-1-2"
+  ],
+  "successors": [
+   "NC-3-12-1",
+   "SC-2-3-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-11-2",
+  "done": false
+ },
+ {
+  "id": "NC-2-12-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "哪一個裝的水比較多",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-12",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-3-15-1",
+   "NC-5-15-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-12-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-12-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "哪一個比較重",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-12",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-3-16-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-12-2",
+  "done": false
+ },
+ {
+  "id": "NC-2-12-3",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "哪一個面比較大",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-12",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-3-14-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-12-3",
+  "done": false
+ },
+ {
+  "id": "NC-2-13-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "幾點幾分",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-13",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-6-1",
+   "NC-1-6-3"
+  ],
+  "successors": [
+   "NC-3-17-1",
+   "NC-4-13-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-13-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-13-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "幾點幾分",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-13",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-6-1",
+   "NC-1-6-3"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-13-1",
+  "done": false
+ },
+ {
+  "id": "NC-2-14-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "年、月、星期、日",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-2-14",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-6-1",
+   "NC-1-6-2"
+  ],
+  "successors": [
+   "NC-3-17-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-14-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-1-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "數到 10000",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-1-1"
+  ],
+  "successors": [
+   "NC-4-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-1-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-1-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "千位和比大小",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-1-2"
+  ],
+  "successors": [
+   "NC-4-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-1-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-2-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "四位數加減直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-2-2"
+  ],
+  "successors": [
+   "NC-3-8-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-2-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-3-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "乘以一位數的直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-6-1",
+   "NC-2-7-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-3-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-3-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "乘以一位數的直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-6-1",
+   "NC-2-7-1"
+  ],
+  "successors": [
+   "NC-3-8-2",
+   "NC-4-2-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-3-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-4-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "除法是什麼",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-9-1",
+   "NC-2-9-2"
+  ],
+  "successors": [
+   "NC-3-4-2",
+   "NC-3-5-1",
+   "NC-3-5-2",
+   "NC-5-3-1",
+   "NC-5-6-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-4-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-4-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "除法是什麼",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-4-1"
+  ],
+  "successors": [
+   "NC-3-5-1",
+   "NC-3-5-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-4-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-5-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "二位數的除法直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-4-1",
+   "NC-3-4-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-5-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-5-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "三位數的除法直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-4-1",
+   "NC-3-4-2"
+  ],
+  "successors": [
+   "NC-3-8-2",
+   "NC-4-2-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-5-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-6-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "理解乘除互逆，並運用於驗算與解題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-2-4-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "",
+  "done": false
+ },
+ {
+  "id": "NC-3-7-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "先除再加，先除再減",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-8-1",
+   "NC-2-8-2",
+   "NC-2-8-3"
+  ],
+  "successors": [
+   "NC-3-7-3"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-7-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-7-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "先加再除，先減再除",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-8-1",
+   "NC-2-8-2",
+   "NC-2-8-3"
+  ],
+  "successors": [
+   "NC-3-7-3"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-7-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-7-3",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "連乘兩次",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-7-1",
+   "NC-3-7-2"
+  ],
+  "successors": [
+   "NC-4-3-1",
+   "NC-4-3-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-7-3",
+  "done": false
+ },
+ {
+  "id": "NC-3-8-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "四位數的加減，大約是多少",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-8",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-4-1",
+   "NC-3-2-1"
+  ],
+  "successors": [
+   "NC-3-8-2",
+   "NC-4-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-8-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-8-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "乘法，大約是多少",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-8",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-3-2",
+   "NC-3-5-2",
+   "NC-3-8-1"
+  ],
+  "successors": [
+   "NC-4-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-8-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-9-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識分數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-9",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-10-1"
+  ],
+  "successors": [
+   "NC-3-10-1",
+   "NC-3-9-2",
+   "NC-4-5-1",
+   "NC-5-6-1",
+   "NC-5-6-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-9-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-9-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "分數比大小和加減",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-9",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-10-1",
+   "NC-3-9-1"
+  ],
+  "successors": [
+   "NC-4-6-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-9-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-10-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識小數和加減",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-10",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-9-1"
+  ],
+  "successors": [
+   "NC-4-7-1",
+   "NC-4-7-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-10-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-11-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識數線",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-11",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-3-1"
+  ],
+  "successors": [
+   "NC-4-8-1",
+   "NC-4-8-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-11-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-12-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識毫米",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-12",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-11-2"
+  ],
+  "successors": [
+   "NC-4-9-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-12-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-12-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "兩個單位的長度",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-12",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-3-15-2",
+   "NC-3-16-2",
+   "NC-4-9-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-12-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-13-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識角，並進行角的直接及間接比較",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-13",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-1-1"
+  ],
+  "successors": [
+   "NC-4-10-1",
+   "SC-4-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "",
+  "done": false
+ },
+ {
+  "id": "NC-3-14-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "平方公分",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-14",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-12-3"
+  ],
+  "successors": [
+   "NC-4-11-1",
+   "SC-4-3-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-14-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-15-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "公升和毫公升",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-15",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-12-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-15-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-15-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "幾公升幾毫公升的計算",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-15",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-12-2"
+  ],
+  "successors": [
+   "NC-3-17-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-15-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-16-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "公斤和公克",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-16",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-12-2"
+  ],
+  "successors": [
+   "NC-5-13-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-16-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-16-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "幾公斤幾公克的計算",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-16",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-12-2"
+  ],
+  "successors": [
+   "NC-3-17-1",
+   "NC-5-13-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-16-2",
+  "done": false
+ },
+ {
+  "id": "NC-3-17-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "日、小時、分鐘、秒鐘",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-17",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-13-1",
+   "NC-2-14-1",
+   "NC-3-15-2",
+   "NC-3-16-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-17-1",
+  "done": false
+ },
+ {
+  "id": "NC-3-17-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "時間的加減",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-3-17",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-4-13-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-3-17-2",
+  "done": false
+ },
+ {
+  "id": "NC-4-1-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "一億以內的數",
+  "official": "一億以內數的命名及說、讀、聽、寫",
+  "indicators": [
+   {
+    "code": "N-4-1",
+    "text": "一億以內的數：位值單位「萬」、「十萬」、「百萬」、「千萬」。建立應用大數時之計算習慣，如「30萬1200」與「21萬300」的加減法。備註：教學可進行到最後的「一億」，但不進行超過一億的教學。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-1-1"
+  ],
+  "successors": [
+   "NC-5-1-1"
+  ],
+  "objectives": [
+   "能認識一億以內數的十進位記數法",
+   "能認識一億以內數的萬進位記數法",
+   "能進行一億以內數的十進位記數法與萬進位記數法的互換",
+   "能進行一億以內數的說、讀、聽、寫"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-1-1",
+  "done": true,
+  "page": 195,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u1-一億以內的數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u1"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u1"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "無",
+    "text": "108 課綱有大數的加減，學扶這兩個指標沒有列加減。",
+    "quote": "建立應用大數時之計算習慣，如「30萬1200」與「21萬300」的加減法。",
+    "page": 195,
+    "key": 0
+   }
+  ]
+ },
+ {
+  "id": "NC-4-1-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "萬位到千萬位",
+  "official": "認識「萬」、「十萬」、「百萬」、「千萬」的位名；一億以內數的位值單位的換算",
+  "indicators": [
+   {
+    "code": "N-4-1",
+    "text": "一億以內的數：位值單位「萬」、「十萬」、「百萬」、「千萬」。建立應用大數時之計算習慣，如「30萬1200」與「21萬300」的加減法。備註：教學可進行到最後的「一億」，但不進行超過一億的教學。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-1-2"
+  ],
+  "successors": [],
+  "objectives": [
+   "能認識「萬」、「十萬」、「百萬」、「千萬」的位名",
+   "能進行一億以內數的位值單位換算",
+   "能比較兩個一億以內的數的大小"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-1-2",
+  "done": true,
+  "page": 195,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u1-一億以內的數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u1"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u1"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "無",
+    "text": "108 課綱有大數的加減，學扶這兩個指標沒有列加減。",
+    "quote": "建立應用大數時之計算習慣，如「30萬1200」與「21萬300」的加減法。",
+    "page": 195,
+    "key": 0
+   }
+  ]
+ },
+ {
+  "id": "NC-4-2-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "大數的乘法直式",
+  "official": "熟練較大位數的乘法直式計算",
+  "indicators": [
+   {
+    "code": "N-4-2",
+    "text": "較大位數之乘除計算：處理乘數與除數為多位數之乘除直式計算。教師用位值的概念性說明直式計算的合理性。備註：直式計算乘數與除數限三位。直式計算須注意0的教學。較大位數除法須進行估商的教學。知道如「1600×200」與「60000÷400」這類算式，可發展出更簡單的計算方法。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-3-2"
+  ],
+  "successors": [],
+  "objectives": [
+   "能熟練四位數乘以一位數的乘法直式計算",
+   "能熟練二位數乘以二位數的乘法直式計算",
+   "能熟練三、四位數乘以二位數的乘法直式計算",
+   "能熟練二、三、四位數乘以三位數的乘法直式計算",
+   "能理解被乘數及乘數後面有多個0的計算問題"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-2-1",
+  "done": true,
+  "page": 198,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u2-整數的乘法",
+     "note": "乘以一、二位數"
+    },
+    {
+     "id": "4d-u1-多位數的乘與除",
+     "note": "乘以三位數、末幾位是 0"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u2"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u2",
+     "note": "乘以一、二位數"
+    },
+    {
+     "id": "nn-4b-u1",
+     "note": "乘以三位數、末尾是 0"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "被乘數最多四位、乘數最多三位（後面有好幾個 0 的不算）。108 課綱只限制乘數。",
+    "quote": "被乘數限四位數，乘數限三位數，但被乘數及乘數後面有多個0的計算不在此限。",
+    "page": 198,
+    "key": 1
+   }
+  ]
+ },
+ {
+  "id": "NC-4-2-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "大數的除法直式",
+  "official": "熟練較大位數的除法直式計算",
+  "indicators": [
+   {
+    "code": "N-4-2",
+    "text": "較大位數之乘除計算：處理乘數與除數為多位數之乘除直式計算。教師用位值的概念性說明直式計算的合理性。備註：直式計算乘數與除數限三位。直式計算須注意0的教學。較大位數除法須進行估商的教學。知道如「1600×200」與「60000÷400」這類算式，可發展出更簡單的計算方法。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-5-2"
+  ],
+  "successors": [
+   "NC-5-9-1"
+  ],
+  "objectives": [
+   "能熟練四位數除以一位數的除法直式計算",
+   "能熟練二、三、四位數除以二位數的除法直式計算",
+   "能熟練三、四位數除以三位數的除法直式計算",
+   "能理解被除數及除數後面有多個0的計算問題",
+   "能理解有餘數的乘除互逆"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-2-2",
+  "done": true,
+  "page": 198,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u4-整數的除法",
+     "note": "除以一、二位數"
+    },
+    {
+     "id": "4d-u1-多位數的乘與除",
+     "note": "除以三位數、末幾位是 0"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u6"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u4",
+     "note": "除以一、二位數"
+    },
+    {
+     "id": "nn-4b-u1",
+     "note": "四位數除以二位數、除以三位數、末尾是 0"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "被除數最多四位、除數最多三位（後面有好幾個 0 的不算）。108 課綱只限制除數。",
+    "quote": "被除數限四位數，除數限三位數，但被除數及除數後面有多個0的計算不在此限。",
+    "page": 201,
+    "key": 2
+   }
+  ]
+ },
+ {
+  "id": "NC-4-3-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "乘和除，要算兩次",
+  "official": "乘、除兩步驟問題(不含併式)",
+  "indicators": [
+   {
+    "code": "N-4-3",
+    "text": "解題：兩步驟應用問題（乘除，連除）。乘與除、連除之應用解題。備註：由於除法有等分除和包含除兩種類型，教學應注意題型的多元性。可和併式學習一起進行（R-4-1）。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-7-3"
+  ],
+  "successors": [
+   "RC-4-1-1",
+   "RC-4-1-2"
+  ],
+  "objectives": [
+   "能在具體情境中，解決先乘後除兩步驟問題，並用乘法及除法算式記錄解題活動",
+   "能在具體情境中，解決先除後乘兩步驟問題，並用除法及乘法算式記錄解題活動"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-3-1",
+  "done": true,
+  "page": 204,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u8-整數四則計算",
+     "note": "課本直接用併式來教"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u8",
+     "note": "課本直接用併式來教"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u8",
+     "note": "課本直接用併式來教"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "分",
+    "text": "這裡只要分兩個算式算，併成一個算式放在 RC-4-1-1。108 課綱說可以一起教。",
+    "quote": "NC-4-3-1乘、除兩步驟問題(不含併式)。NC-4-3-2連除兩步驟問題(不含併式)。",
+    "page": 204,
+    "key": 3
+   }
+  ]
+ },
+ {
+  "id": "NC-4-3-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "連除，要算兩次",
+  "official": "連除兩步驟問題(不含併式)",
+  "indicators": [
+   {
+    "code": "N-4-3",
+    "text": "解題：兩步驟應用問題（乘除，連除）。乘與除、連除之應用解題。備註：由於除法有等分除和包含除兩種類型，教學應注意題型的多元性。可和併式學習一起進行（R-4-1）。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-7-3"
+  ],
+  "successors": [
+   "RC-4-1-1",
+   "RC-4-1-2"
+  ],
+  "objectives": [
+   "能在具體情境中，解決連除兩步驟問題，並用兩個除法算式記錄解題活動"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-3-1",
+  "done": true,
+  "page": 204,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u8-整數四則計算",
+     "note": "課本直接用併式來教"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u8",
+     "note": "課本直接用併式來教"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u8",
+     "note": "課本直接用併式來教"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "分",
+    "text": "這裡只要分兩個算式算，併成一個算式放在 RC-4-1-1。108 課綱說可以一起教。",
+    "quote": "NC-4-3-1乘、除兩步驟問題(不含併式)。NC-4-3-2連除兩步驟問題(不含併式)。",
+    "page": 204,
+    "key": 3
+   }
+  ]
+ },
+ {
+  "id": "NC-4-4-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "多算一個，還是不算",
+  "official": "用無條件進入法、無條件捨去法取概數",
+  "indicators": [
+   {
+    "code": "N-4-4",
+    "text": "解題：對大數取概數。具體生活情境。四捨五入法、無條件進入、無條件捨去。含運用概數做估算。近似符號「≈」的使用。備註：估算解題的布題應貼近生活情境。以概數協助估算須包含四則估算。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-8-1",
+   "NC-3-8-2"
+  ],
+  "successors": [
+   "NC-4-4-2"
+  ],
+  "objectives": [
+   "能在具體情境中，使用無條件進入法取概數",
+   "能在具體情境中，使用無條件捨去法取概數"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-4-1",
+  "done": true,
+  "page": 206,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u3-概數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u1"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u4"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-4-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "四捨五入法",
+  "official": "用四捨五入法對大數在指定位數取概數",
+  "indicators": [
+   {
+    "code": "N-4-4",
+    "text": "解題：對大數取概數。具體生活情境。四捨五入法、無條件進入、無條件捨去。含運用概數做估算。近似符號「≈」的使用。備註：估算解題的布題應貼近生活情境。以概數協助估算須包含四則估算。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-4-1"
+  ],
+  "successors": [
+   "NC-4-4-3",
+   "NC-5-11-1"
+  ],
+  "objectives": [
+   "能使用四捨五入法，對大數在指定位數取概數",
+   "能使用四捨五入法解決生活中取概數的問題",
+   "能使用近似符號「≈」記錄利用四捨五入法取概數的結果"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-4-2",
+  "done": true,
+  "page": 206,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u3-概數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u1"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u4"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-4-3",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "先取概數，再加減",
+  "official": "用四捨五入法對大數在指定位數取概數後，再做加、減之計算",
+  "indicators": [
+   {
+    "code": "N-4-4",
+    "text": "解題：對大數取概數。具體生活情境。四捨五入法、無條件進入、無條件捨去。含運用概數做估算。近似符號「≈」的使用。備註：估算解題的布題應貼近生活情境。以概數協助估算須包含四則估算。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-4-2"
+  ],
+  "successors": [
+   "NC-6-5-2"
+  ],
+  "objectives": [
+   "能在具體情境中，使用四捨五入法對大數在指定位數取概數後，再做加、減之計算",
+   "能使用近似符號「≈」記錄利用四捨五入法取概數後之加、減計算結果"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-4-3",
+  "done": true,
+  "page": 206,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u3-概數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u1"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u4"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "取概數以後只做加和減。108 課綱加、減、乘、除都要估算。",
+    "quote": "四捨五入法對大數在指定位數取概數後，再做加、減之計算。",
+    "page": 206,
+    "base": "以概數協助估算須包含四則估算。",
+    "key": 4
+   }
+  ]
+ },
+ {
+  "id": "NC-4-5-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "比 1 大的分數",
+  "official": "真分數、假分數與帶分數的命名及說、讀、聽、寫、做",
+  "indicators": [
+   {
+    "code": "N-4-5",
+    "text": "同分母分數：一般同分母分數教學（包括「真分數」、「假分數」、「帶分數」名詞引入）。假分數和帶分數之變換。同分母分數的比較、加、減與整數倍。備註：本條目教學，分子和分母的數字都不用太大，以能流暢學習同分母分數計算為目標。帶分數整數倍教學不宜強迫學生化成假分數進行，其中隱含之分配律思維來自操作經驗與數感，此非分配律教學。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-9-1"
+  ],
+  "successors": [
+   "NC-4-5-2"
+  ],
+  "objectives": [
+   "能將大於1個單位量的分數情境記成假分數",
+   "能將大於1個單位量的分數情境記成帶分數",
+   "能進行假分數的說、讀、聽、寫、做",
+   "能進行帶分數的說、讀、聽、寫、做",
+   "能知道形如 q/p 的分數中，比1小的分數是真分數，大於或等於1的分數是假分數",
+   "能知道記錄大於1個單位量的分數中，強調由幾個1和幾個單位分數合起來的分數是帶分數(例如 3又5/7)，強調由幾個單位分數合起來的分數是假分數(例如 26/7)"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-5-1",
+  "done": true,
+  "page": 210,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u9-分數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u4"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u6"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "分母不超過 12，另外加上分母 100。108 課綱只說數字不要太大。",
+    "quote": "本基本學習內容限制分母的範圍應小於或等於12，但為了與小數連結，也要討論分母為100的分數。",
+    "page": 211,
+    "key": 5
+   }
+  ]
+ },
+ {
+  "id": "NC-4-5-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "假分數和帶分數換一換",
+  "official": "熟練假分數與帶分數的互換",
+  "indicators": [
+   {
+    "code": "N-4-5",
+    "text": "同分母分數：一般同分母分數教學（包括「真分數」、「假分數」、「帶分數」名詞引入）。假分數和帶分數之變換。同分母分數的比較、加、減與整數倍。備註：本條目教學，分子和分母的數字都不用太大，以能流暢學習同分母分數計算為目標。帶分數整數倍教學不宜強迫學生化成假分數進行，其中隱含之分配律思維來自操作經驗與數感，此非分配律教學。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-5-1"
+  ],
+  "successors": [
+   "NC-4-5-3"
+  ],
+  "objectives": [
+   "能將帶分數改記成假分數",
+   "能將假分數改記成帶分數"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-5-2",
+  "done": true,
+  "page": 210,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u9-分數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u4"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u6"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-5-3",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "分數的比、加、減、乘",
+  "official": "同分母分數的比較、加、減與整數倍的計算",
+  "indicators": [
+   {
+    "code": "N-4-5",
+    "text": "同分母分數：一般同分母分數教學（包括「真分數」、「假分數」、「帶分數」名詞引入）。假分數和帶分數之變換。同分母分數的比較、加、減與整數倍。備註：本條目教學，分子和分母的數字都不用太大，以能流暢學習同分母分數計算為目標。帶分數整數倍教學不宜強迫學生化成假分數進行，其中隱含之分配律思維來自操作經驗與數感，此非分配律教學。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-5-2"
+  ],
+  "successors": [
+   "NC-4-6-2",
+   "NC-5-5-1"
+  ],
+  "objectives": [
+   "能進行同分母分數的大小比較(含真、假分數及帶分數)",
+   "能進行同分母分數加、減的計算(含真、假分數及帶分數)",
+   "能進行同分母分數整數倍的計算(含真、假分數及帶分數)"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-5-3",
+  "done": true,
+  "page": 210,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u9-分數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u4",
+     "note": "比大小"
+    },
+    {
+     "id": "hl-4b-u4",
+     "note": "加、減、整數倍"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u3"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "別考",
+    "text": "「□＋幾分之幾＝幾分之幾」這種找未知數的分數題，不要多考。",
+    "quote": "五年級才完成分數加減的教學，因此四年級不宜過度評量分數情境加減互逆的問題。",
+    "page": 214,
+    "key": 6
+   }
+  ]
+ },
+ {
+  "id": "NC-4-6-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "一樣大的分數",
+  "official": "認識等值分數",
+  "indicators": [
+   {
+    "code": "N-4-6",
+    "text": "等值分數：由操作活動中理解等值分數的意義。簡單異分母分數的比較、加、減的意義。簡單分數與小數的互換。備註：簡單異分母分數指一分母為另一分母之倍數。與小數互換之簡單分數指分母為2、5、10、100。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-9-2"
+  ],
+  "successors": [
+   "NC-4-6-3",
+   "NC-5-4-1"
+  ],
+  "objectives": [
+   "能在連續量情境中認識等值分數",
+   "能在離散量情境中認識等值分數"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-6-1",
+  "done": true,
+  "page": 215,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u7-等值分數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u8"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u8"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-6-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "切法不一樣，怎麼比、怎麼算",
+  "official": "簡單異分母分數的大小比較與加減",
+  "indicators": [
+   {
+    "code": "N-4-6",
+    "text": "等值分數：由操作活動中理解等值分數的意義。簡單異分母分數的比較、加、減的意義。簡單分數與小數的互換。備註：簡單異分母分數指一分母為另一分母之倍數。與小數互換之簡單分數指分母為2、5、10、100。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-5-3"
+  ],
+  "successors": [
+   "NC-5-4-2"
+  ],
+  "objectives": [
+   "能進行簡單異分母分數的大小比較",
+   "能進行簡單異分母分數的加減"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-6-2",
+  "done": true,
+  "page": 215,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u7-等值分數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u8"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u8",
+     "note": "手冊只寫到比大小，加減待確認"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-6-3",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "分數和小數換一換",
+  "official": "簡單分數與小數的互換",
+  "indicators": [
+   {
+    "code": "N-4-6",
+    "text": "等值分數：由操作活動中理解等值分數的意義。簡單異分母分數的比較、加、減的意義。簡單分數與小數的互換。備註：簡單異分母分數指一分母為另一分母之倍數。與小數互換之簡單分數指分母為2、5、10、100。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-6-1",
+   "NC-4-7-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "能進行簡單分數與小數的互換"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-6-3",
+  "done": true,
+  "page": 215,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u7-等值分數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u8"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u8"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-7-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "小數點後面有兩位",
+  "official": "認識二位小數",
+  "indicators": [
+   {
+    "code": "N-4-7",
+    "text": "二位小數：位值單位「百分位」。位值單位換算。比較、計算與解題。用直式計算二位小數的加、減與整數倍。備註：小數之學習必須與整數經驗緊密連繫。直式計算應注意小數點位置的教學。小數應用情境以連續量為主。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-10-1"
+  ],
+  "successors": [
+   "NC-4-6-3",
+   "NC-5-1-1"
+  ],
+  "objectives": [
+   "能進行二位小數的命名",
+   "能進行二位小數的說、讀、聽、寫、做",
+   "能認識「百分位」的位名",
+   "能進行二位小數位值的單位換算",
+   "能比較二位小數的大小"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-7-1",
+  "done": true,
+  "page": 217,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u7-小數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u9"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u9"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-7-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "二位小數的直式",
+  "official": "熟練二位小數加、減和整數倍直式計算",
+  "indicators": [
+   {
+    "code": "N-4-7",
+    "text": "二位小數：位值單位「百分位」。位值單位換算。比較、計算與解題。用直式計算二位小數的加、減與整數倍。備註：小數之學習必須與整數經驗緊密連繫。直式計算應注意小數點位置的教學。小數應用情境以連續量為主。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-10-1"
+  ],
+  "successors": [
+   "NC-5-8-1"
+  ],
+  "objectives": [
+   "能用直式處理二位小數加、減計算，並解決生活中的問題",
+   "能用直式處理二位小數整數倍計算，並解決生活中的問題"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-7-2",
+  "done": true,
+  "page": 217,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u7-小數",
+     "note": "加、減"
+    },
+    {
+     "id": "4d-u5-小數乘法",
+     "note": "整數倍"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u9",
+     "note": "加、減"
+    },
+    {
+     "id": "hl-4b-u6",
+     "note": "整數倍"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u9",
+     "note": "加、減"
+    },
+    {
+     "id": "nn-4b-u6",
+     "note": "整數倍"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-8-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "有小數的數線",
+  "official": "認識一位小數數線",
+  "indicators": [
+   {
+    "code": "N-4-8",
+    "text": "數線與分數、小數：連結分小數長度量的經驗。以標記和簡單的比較與計算，建立整數、分數、小數一體的認識。備註：標記限一位小數（相當於分母等於10）與分母不大於5的分數。以等值分數思維（N-4-6）協助學生認識整數、分數、小數為一體。因初學等值分數，本條目不處理分數和小數的混合計算問題。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-11-1"
+  ],
+  "successors": [
+   "NC-4-8-2"
+  ],
+  "objectives": [
+   "能認識一位小數數線",
+   "能將一位小數標記在數線上",
+   "能在數線上比較兩個小數的大小及做加減的操作"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-8-1",
+  "done": true,
+  "page": 221,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u5-小數乘法"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u8",
+     "note": "和分數一起標在數線上"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u9"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "數線由老師先畫好，不要求學生自己畫。",
+    "quote": "本基本學習內容不要求學生自己繪製小數數線，教師教學或評量時應先繪製有刻度的小數數線。",
+    "page": 221,
+    "key": 7
+   }
+  ]
+ },
+ {
+  "id": "NC-4-8-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "有分數的數線",
+  "official": "認識分數數線",
+  "indicators": [
+   {
+    "code": "N-4-8",
+    "text": "數線與分數、小數：連結分小數長度量的經驗。以標記和簡單的比較與計算，建立整數、分數、小數一體的認識。備註：標記限一位小數（相當於分母等於10）與分母不大於5的分數。以等值分數思維（N-4-6）協助學生認識整數、分數、小數為一體。因初學等值分數，本條目不處理分數和小數的混合計算問題。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-11-1",
+   "NC-4-8-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "認識分數數線",
+   "將真分數、假分數及帶分數標記在數線上"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-8-2",
+  "done": true,
+  "page": 221,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u7-等值分數"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u4"
+    },
+    {
+     "id": "hl-4b-u8",
+     "note": "和小數一起標在數線上"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u6"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "數線由老師先畫好，不要求學生自己畫。",
+    "quote": "本基本學習內容不要求學生自己繪製分數數線，教師教學或評量時應先繪製有刻度的分數數線。",
+    "page": 222,
+    "key": 8
+   },
+   {
+    "tag": "多",
+    "text": "分母可以是 2、3、4、5、10。108 課綱的分母不超過 5。",
+    "quote": "簡單分數指的是分母為2、3、4、5、10的分數。",
+    "page": 222,
+    "base": "標記限一位小數（相當於分母等於10）與分母不大於5的分數。",
+    "key": 9
+   }
+  ]
+ },
+ {
+  "id": "NC-4-9-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識公里",
+  "official": "認識長度單位「公里」；「公里」與「公尺」、「公分」單位間的化聚(只處理大單位化為小單位)",
+  "indicators": [
+   {
+    "code": "N-4-9",
+    "text": "長度：「公里」。生活實例之應用。含其他長度單位的換算與計算。備註：量的大單位教學仍應協助學生建立基本量感。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-12-1"
+  ],
+  "successors": [
+   "NC-4-9-2"
+  ],
+  "objectives": [
+   "能認識長度單位「公里」",
+   "能以公里為單位作加、減及整數倍乘法計算",
+   "認識「1公里＝1000公尺」，並進行公里、公尺間的整數倍化聚(只處理大單位化為小單位)",
+   "認識「1公里＝100000公分」，並進行公里、公分間的整數倍化聚(只處理大單位化為小單位)",
+   "能選擇恰當的長度單位描述物長"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-9-1",
+  "done": true,
+  "page": 224,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u5-公里"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u5",
+     "note": "手冊只寫公里和公尺，公分待確認"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u10"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "公里和公分只做大單位換小單位（3 公里＝幾公分），不做反過來的。公里和公尺，說明裡的例子兩個方向都有。",
+    "quote": "公里和公分的整數倍化聚(只處理大單位化為小單位)。",
+    "page": 225,
+    "base": "含其他長度單位的換算與計算。",
+    "key": 10
+   }
+  ]
+ },
+ {
+  "id": "NC-4-9-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "公里和公尺一起算",
+  "official": "含公里單位複名數的加減及整數倍乘法計算",
+  "indicators": [
+   {
+    "code": "N-4-9",
+    "text": "長度：「公里」。生活實例之應用。含其他長度單位的換算與計算。備註：量的大單位教學仍應協助學生建立基本量感。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-12-2",
+   "NC-4-9-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "能作「公里、公尺」複名數的加減計算問題",
+   "能作「公里、公尺」複名數的整數倍乘法計算問題"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-9-2",
+  "done": true,
+  "page": 224,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u5-公里",
+     "note": "手冊只寫到加減，整數倍待確認"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u5",
+     "note": "手冊只寫到加減，整數倍待確認"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u10"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "「公尺、毫米」「公里、公分」「公里、毫米」這種不常一起用的單位，不放在一起算。",
+    "quote": "不宜進行「公尺、毫米」、「公里、公分」及「公里、毫米」等不常使用的化聚及複名數加減計算。",
+    "page": 225,
+    "base": "含其他長度單位的換算與計算。",
+    "key": 11
+   }
+  ]
+ },
+ {
+  "id": "NC-4-10-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "用量角器量角度",
+  "official": "認識角度單位「度」",
+  "indicators": [
+   {
+    "code": "N-4-10",
+    "text": "角度「度」（同S-4-1）：量角器的操作。實測、估測與計算。以角的合成認識180度到360度之間的角度。「平角」、「周角」。指定角度作圖。備註：量角器教學須包括從量角器左右兩側進行量角之活動。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-13-1"
+  ],
+  "successors": [
+   "SC-5-1-1",
+   "SC-4-2-1"
+  ],
+  "objectives": [
+   "能認識角度單位「度」",
+   "能使用量角器實測角度",
+   "能使用量角器畫出指定角度的角",
+   "能量出兩邊不在量角器刻度0上角的角度",
+   "能進行角度的加、減計算"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-10-1",
+  "done": true,
+  "page": 227,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u3-角度"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u3"
+    }
+   ]
+  },
+  "diffs": [],
+  "same": "SC-4-1-1"
+ },
+ {
+  "id": "NC-4-11-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識平方公尺",
+  "official": "認識面積單位「平方公尺」；「平方公分」、「平方公尺」單位間化聚(只處理大單位化為小單位)",
+  "indicators": [
+   {
+    "code": "N-4-11",
+    "text": "面積：「平方公尺」。實測、量感、估測與計算。備註：基於N-4-2，本條目不做「平方公分」換到「平方公尺」的問題。不用複名數進行計算。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-14-1"
+  ],
+  "successors": [
+   "NC-5-12-1",
+   "NC-5-12-2"
+  ],
+  "objectives": [
+   "能認識面積單位「平方公尺」，能以平方公尺為單位作相關的實測與估測",
+   "能以平方公尺為單位進行加、減及整數倍乘法計算",
+   "能認識「1平方公尺＝10000平方公分」，並進行平方公尺平方公分間的整數化聚(只處理大單位化為小單位)",
+   "能理解用不同個別單位測量同一面積時，其數值不同，並能說明原因"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-11-1",
+  "done": true,
+  "page": 229,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u6-周長與面積"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u7"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u7"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-12-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "體積和立方公分",
+  "official": "認識體積及體積單位「立方公分」，並進行實測、估測及計算",
+  "indicators": [
+   {
+    "code": "N-4-12",
+    "text": "體積與「立方公分」：以具體操作為主。體積認識基於1立方公分之正方體。備註：教學應注意體積不容易做直接與間接比較，應和1立方公分之正方體一起教學。同S-4-4。"
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-5-14-1",
+   "NC-5-15-1"
+  ],
+  "objectives": [
+   "能認識體積",
+   "能認識體積單位「立方公分」",
+   "能以立方公分為單位作相關的實測與估測",
+   "能以立方公分為單位作加、減及整數倍乘法計算"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-12-1",
+  "done": true,
+  "page": 231,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u10-立方公分"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u5"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u10"
+    }
+   ]
+  },
+  "diffs": [],
+  "same": "SC-4-4-1"
+ },
+ {
+  "id": "NC-4-13-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "上午、下午和 24 時制",
+  "official": "認識12時制及24時制，並能進行互換",
+  "indicators": [
+   {
+    "code": "N-4-13",
+    "text": "解題：日常生活的時間加減問題。跨時、跨午、跨日、24小時制。含時間單位換算。備註：教學須包含各種類型的時間加減問題。建議不直接談時差，與時差有關問題，可在布題時先處裡。"
+   }
+  ],
+  "prerequisites": [
+   "NC-1-6-1",
+   "NC-2-13-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "能認識12時制及24時制",
+   "能進行12時制及24時制的互換"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-13-1",
+  "done": true,
+  "page": 232,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "3d-u8-時間",
+     "note": "三年級就教 24 時制"
+    },
+    {
+     "id": "4d-u9-時間的計算",
+     "note": "跨日計算時會用到，手冊沒有另外列"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-3b-u6",
+     "note": "三年級先認識"
+    },
+    {
+     "id": "hl-4b-u9"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-3b-u3",
+     "note": "三年級就教 24 時制"
+    },
+    {
+     "id": "nn-4b-u9",
+     "note": "手冊沒有另外列，待確認"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-4-13-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "時間和時刻的計算",
+  "official": "解決複名數時間和時刻的加減問題",
+  "indicators": [
+   {
+    "code": "N-4-13",
+    "text": "解題：日常生活的時間加減問題。跨時、跨午、跨日、24小時制。含時間單位換算。備註：教學須包含各種類型的時間加減問題。建議不直接談時差，與時差有關問題，可在布題時先處裡。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-17-2"
+  ],
+  "successors": [
+   "NC-5-16-2"
+  ],
+  "objectives": [
+   "能解決複名數的時間量加減計算問題",
+   "能解決兩時刻間經過多少時間的問題",
+   "能解決甲時刻經過某時間量後是什麼時刻的問題",
+   "能解決甲時刻在某時間量之前是什麼時刻的問題"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-13-2",
+  "done": true,
+  "page": 232,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u9-時間的計算"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u9"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u9"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "NC-5-1-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "大到千兆，小到千分位",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-1-1",
+   "NC-4-7-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-1-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-2-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "三步驟的問題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-4-1-1"
+  ],
+  "successors": [
+   "NC-5-2-2",
+   "RC-5-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-2-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-2-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "三步驟的問題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-2-1",
+   "RC-4-1-1"
+  ],
+  "successors": [
+   "NC-6-5-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-2-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-3-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "因數和倍數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-6-1",
+   "NC-3-4-1"
+  ],
+  "successors": [
+   "NC-5-3-2",
+   "NC-6-1-1",
+   "NC-6-2-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-3-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-3-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "因數和倍數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-7-1",
+   "NC-5-3-1"
+  ],
+  "successors": [
+   "NC-5-3-3",
+   "NC-6-1-1",
+   "NC-6-2-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-3-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-3-3",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "怎麼看出是誰的倍數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-3-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-3-3",
+  "done": false
+ },
+ {
+  "id": "NC-5-4-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "擴分和約分",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-6-1"
+  ],
+  "successors": [
+   "NC-5-4-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-4-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-4-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "通分：加、減和比大小",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-6-2",
+   "NC-5-4-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-4-2",
+  "done": false
+ },
+ {
+  "id": "NC-5-5-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "整數乘以分數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-5-3",
+   "NC-5-6-1"
+  ],
+  "successors": [
+   "NC-5-5-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-5-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-5-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "分數乘以分數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-5-1",
+   "NC-5-7-1"
+  ],
+  "successors": [
+   "NC-5-8-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-5-2",
+  "done": false
+ },
+ {
+  "id": "NC-5-6-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "平分以後，每人幾張",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-4-1",
+   "NC-3-9-1"
+  ],
+  "successors": [
+   "NC-5-5-1",
+   "NC-5-7-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-6-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-6-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "4 顆是幾包",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-9-1"
+  ],
+  "successors": [
+   "NC-5-10-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-6-2",
+  "done": false
+ },
+ {
+  "id": "NC-5-7-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "分數除以整數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-6-1"
+  ],
+  "successors": [
+   "NC-5-5-2",
+   "NC-6-3-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-7-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-8-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "乘以小數的直式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-8",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-7-2",
+   "NC-5-5-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-8-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-9-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "除法算到小數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-9",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-2-2"
+  ],
+  "successors": [
+   "NC-6-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-9-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-10-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "比率、百分率和打折",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-10",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-6-2"
+  ],
+  "successors": [
+   "NC-6-6-1",
+   "DC-6-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-10-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-11-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "小數取概數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-11",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-4-2"
+  ],
+  "successors": [
+   "NC-6-5-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-11-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-12-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "公畝、公頃和平方公里",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-12",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-11-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-12-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-12-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "公畝、公頃的計算",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-12",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-11-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-12-2",
+  "done": false
+ },
+ {
+  "id": "NC-5-13-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識公噸",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-13",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-3-16-1",
+   "NC-3-16-2"
+  ],
+  "successors": [
+   "NC-5-16-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-13-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-13-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "公噸和公斤一起算",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-13",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-13-2",
+  "done": false
+ },
+ {
+  "id": "NC-5-14-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識立方公尺",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-14",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-12-1",
+   "SC-4-4-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-14-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-15-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "容量、容積和體積",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-15",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-12-1",
+   "NC-4-12-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-15-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-16-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "時間換單位：分數和小數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-16",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-13-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-16-1",
+  "done": false
+ },
+ {
+  "id": "NC-5-16-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "時間的幾倍",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-16",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-13-2"
+  ],
+  "successors": [
+   "NC-5-16-3"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-16-2",
+  "done": false
+ },
+ {
+  "id": "NC-5-16-3",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "時間的除法",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-5-16",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-16-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-16-3",
+  "done": false
+ },
+ {
+  "id": "NC-6-1-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "質數、合數和短除法",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-3-1",
+   "NC-5-3-2"
+  ],
+  "successors": [
+   "NC-6-1-2",
+   "NC-6-2-3",
+   "NC-6-2-4"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-1-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-1-2",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "質數、合數和短除法",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-1-1"
+  ],
+  "successors": [
+   "NC-6-2-1",
+   "NC-6-2-2",
+   "NC-6-2-4"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-1-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-2-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "最大公因數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-3-1",
+   "NC-6-1-2"
+  ],
+  "successors": [
+   "NC-6-2-3"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-2-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-2-2",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "最小公倍數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-3-2",
+   "NC-6-1-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-2-2",
+  "done": false
+ },
+ {
+  "id": "NC-6-2-3",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "數與量",
+  "title": "互質和最簡分數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-1-1",
+   "NC-6-2-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-2-3",
+  "done": false
+ },
+ {
+  "id": "NC-6-2-4",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 4,
+  "domain": "數與量",
+  "title": "互質和最簡分數",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-1-1",
+   "NC-6-1-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-2-3",
+  "done": false
+ },
+ {
+  "id": "NC-6-3-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "分數的除法",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-7-1"
+  ],
+  "successors": [
+   "RC-6-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-3-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-4-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "小數的除法",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-9-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-4-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-5-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "分數和小數的併式",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-2-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-5-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-5-2",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "先取概數再計算",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-4-3",
+   "NC-5-11-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-5-2",
+  "done": false
+ },
+ {
+  "id": "NC-6-6-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "比和比值",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-10-1"
+  ],
+  "successors": [
+   "NC-6-7-1",
+   "NC-6-8-1",
+   "SC-6-2-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-6-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-7-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "認識速度",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-6-1"
+  ],
+  "successors": [
+   "NC-6-7-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-7-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-7-2",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "數與量",
+  "title": "速度單位的換算",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-7-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-7-2",
+  "done": false
+ },
+ {
+  "id": "NC-6-8-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "基準量與比較量",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-8",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-6-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-8-1",
+  "done": false
+ },
+ {
+  "id": "NC-6-9-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "數與量",
+  "title": "年齡問題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "N-6-9",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-9-1-1",
+  "done": false
+ },
+ {
+  "id": "SC-1-1-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "誰比較長，誰比較高",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "SC-5-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-1-1-1",
+  "done": false
+ },
+ {
+  "id": "SC-1-1-2",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "不能放在一起，怎麼比",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-5-1"
+  ],
+  "successors": [
+   "NC-2-11-1",
+   "NC-2-11-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-1-1-2",
+  "done": false
+ },
+ {
+  "id": "SC-1-2-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "描一描，拼一拼，疊一疊",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-1-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "SC-4-6-1",
+   "SC-2-1-1",
+   "SC-2-1-2",
+   "SC-2-1-3",
+   "SC-2-2-1",
+   "SC-2-2-2",
+   "SC-3-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-1-2-1",
+  "done": false
+ },
+ {
+  "id": "SC-2-1-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "圖形的邊、角、頂點",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-1-2-1"
+  ],
+  "successors": [
+   "NC-3-13-1",
+   "SC-2-4-1",
+   "SC-3-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-1-1",
+  "done": false
+ },
+ {
+  "id": "SC-2-1-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "積木的面、邊、頂點",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-1-2-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-1-2",
+  "done": false
+ },
+ {
+  "id": "SC-2-1-3",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "空間與形狀",
+  "title": "圖形的裡面和外面",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-1-2-1"
+  ],
+  "successors": [
+   "SC-2-4-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-1-3",
+  "done": false
+ },
+ {
+  "id": "SC-2-2-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "三角形、正方形、長方形、圓形",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-1-2-1"
+  ],
+  "successors": [
+   "SC-3-3-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-2-1",
+  "done": false
+ },
+ {
+  "id": "SC-2-2-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "積木的樣子",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-1-2-1"
+  ],
+  "successors": [
+   "SC-5-6-1",
+   "SC-5-7-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-2-2",
+  "done": false
+ },
+ {
+  "id": "SC-2-3-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "用尺量長度",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-2-11-2"
+  ],
+  "successors": [
+   "NC-3-11-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-3-1",
+  "done": false
+ },
+ {
+  "id": "SC-2-4-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "哪些邊一樣長",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-1-1"
+  ],
+  "successors": [
+   "SC-3-2-1",
+   "SC-3-2-2",
+   "SC-4-7-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-4-1",
+  "done": false
+ },
+ {
+  "id": "SC-2-4-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "圖形的周長",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-1-3"
+  ],
+  "successors": [
+   "SC-4-3-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-2-4-2",
+  "done": false
+ },
+ {
+  "id": "SC-2-5-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "哪一個面比較大",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-2-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-12-3",
+  "done": false
+ },
+ {
+  "id": "SC-3-1-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "角的大小",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-3-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-1-1"
+  ],
+  "successors": [
+   "SC-4-5-1",
+   "SC-4-5-2",
+   "SC-4-2-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-3-1-1",
+  "done": false
+ },
+ {
+  "id": "SC-3-2-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "正方形的邊和角",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-3-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-4-1"
+  ],
+  "successors": [
+   "SC-4-8-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-3-2-1",
+  "done": false
+ },
+ {
+  "id": "SC-3-2-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "長方形的邊和角",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-3-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-4-1"
+  ],
+  "successors": [
+   "SC-4-8-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-3-2-2",
+  "done": false
+ },
+ {
+  "id": "SC-3-3-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "認識圓",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-3-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-2-1"
+  ],
+  "successors": [
+   "SC-5-3-1",
+   "SC-6-3-1",
+   "SC-6-3-2",
+   "SC-6-3-3"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-3-3-1",
+  "done": false
+ },
+ {
+  "id": "SC-3-4-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "剪開再拼",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-3-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-1-2-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-3-4-1",
+  "done": false
+ },
+ {
+  "id": "SC-4-1-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "用量角器量角度",
+  "official": "認識角度單位「度」",
+  "indicators": [
+   {
+    "code": "S-4-1",
+    "text": "角度:「度」（同N-4-10）：量角器的操作。實測、估測與計算。以角的合成認識180度到360度之間的角度。「平角」、「周角」。指定角度作圖。備註：量角器教學須包括從量角器左右兩側進行量角之活動。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-13-1"
+  ],
+  "successors": [
+   "SC-5-1-1",
+   "SC-4-2-1"
+  ],
+  "objectives": [
+   "能認識角度單位「度」",
+   "能使用量角器實測角度",
+   "能使用量角器畫出指定角度的角",
+   "能量出兩邊不在量角器刻度0上角的角度",
+   "能進行角度的加、減計算"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-10-1",
+  "done": true,
+  "page": 236,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u3-角度"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u3"
+    }
+   ]
+  },
+  "diffs": [],
+  "same": "NC-4-10-1"
+ },
+ {
+  "id": "SC-4-2-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "旋轉角、平角和周角",
+  "official": "理解旋轉角的意義，並能認識平角及周角",
+  "indicators": [
+   {
+    "code": "S-4-2",
+    "text": "解題：旋轉角。以具體操作為主，並結合計算。以鐘面為模型討論從始邊轉到終邊所轉的角度。旋轉有兩個方向：「順時針」、「逆時針」。「平角」、「周角」。備註：不處理超過360度的問題。"
+   }
+  ],
+  "prerequisites": [
+   "SC-3-1-1",
+   "SC-4-1-1",
+   "NC-4-10-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "能理解旋轉角的意義",
+   "能認識順時針旋轉及逆時針旋轉的意義",
+   "能認識平角的意義，知道平角的角度是180度",
+   "能認識周角的意義，知道周角的角度是360度",
+   "知道分針(時針)轉1圈時旋轉了360度，轉1大格時旋轉了30度，轉1小格時旋轉了6度"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-2-1",
+  "done": true,
+  "page": 237,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u3-角度"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u3"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "SC-4-3-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "長方形和正方形的周長",
+  "official": "理解長方形和正方形的周長公式",
+  "indicators": [
+   {
+    "code": "S-4-3",
+    "text": "正方形與長方形的面積與周長：理解邊長與周長或面積的關係，並能理解其公式與應用。簡單複合圖形。備註：邊長限整數。最後學生的計算是依據定義以乘法計算，而非測量合成之結果。簡單複合圖形限兩圖形之組合。"
+   }
+  ],
+  "prerequisites": [
+   "SC-2-4-2"
+  ],
+  "successors": [
+   "RC-4-3-1"
+  ],
+  "objectives": [
+   "能理解長方形的周長公式",
+   "能理解正方形的周長公式",
+   "能計算由正方形及長方形組成簡單複合圖形的周長"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-3-1",
+  "done": true,
+  "page": 240,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u6-周長與面積"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u7"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u7"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "兩個圖形拼起來的周長才算；一個圖形包在另一個裡面的不算。",
+    "quote": "簡單複合圖形限兩圖形之組合，如下圖圖一與圖二，不包含一圖形包含於另一圖形的問題",
+    "page": 242,
+    "key": 12
+   }
+  ]
+ },
+ {
+  "id": "SC-4-3-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "長方形和正方形的面積",
+  "official": "理解長方形和正方形的面積公式",
+  "indicators": [
+   {
+    "code": "S-4-3",
+    "text": "正方形與長方形的面積與周長：理解邊長與周長或面積的關係，並能理解其公式與應用。簡單複合圖形。備註：邊長限整數。最後學生的計算是依據定義以乘法計算，而非測量合成之結果。簡單複合圖形限兩圖形之組合。"
+   }
+  ],
+  "prerequisites": [
+   "NC-3-14-1"
+  ],
+  "successors": [
+   "SC-5-5-2",
+   "RC-4-3-2",
+   "SC-5-2-1",
+   "SC-5-5-1"
+  ],
+  "objectives": [
+   "能理解長方形的面積公式",
+   "能理解正方形的面積公式",
+   "能計算由正方形及長方形組成簡單複合圖形的面積"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-3-2",
+  "done": true,
+  "page": 240,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u6-周長與面積"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u7"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u7"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "SC-4-4-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "體積和立方公分",
+  "official": "認識體積及體積單位「立方公分」，並進行實測、估測及計算",
+  "indicators": [
+   {
+    "code": "S-4-4",
+    "text": "體積：以具體操作為主。在活動中認識體積的意義與比較。認識1立方公分之正方體，能理解並計數正方體堆疊的體積。備註：教學應注意體積不容易做直接與間接比較，應和1立方公分之正方體一起教學。同N-4-12。"
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "NC-5-14-1",
+   "SC-5-5-1"
+  ],
+  "objectives": [
+   "能認識體積",
+   "能認識體積單位「立方公分」",
+   "能以立方公分為單位作相關的實測與估測",
+   "能以立方公分為單位作加、減及整數倍乘法計算"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-4-12-1",
+  "done": true,
+  "page": 243,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u10-立方公分"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u5"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u10"
+    }
+   ]
+  },
+  "diffs": [],
+  "same": "NC-4-12-1"
+ },
+ {
+  "id": "SC-4-5-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "兩條直線互相垂直",
+  "official": "理解平面上兩線垂直的意義",
+  "indicators": [
+   {
+    "code": "S-4-5",
+    "text": "垂直與平行：以具體操作為主。直角是90度。直角常用記號。垂直於一線的兩線相互平行。平行線間距離處處相等。作垂直線；作平行線。備註：透過操作和觀察知道平行線間距離處處相等，非數學證明。"
+   }
+  ],
+  "prerequisites": [
+   "SC-3-1-1"
+  ],
+  "successors": [
+   "SC-5-6-1"
+  ],
+  "objectives": [
+   "能理解平面上垂直的意義",
+   "能理解直角是90度並認識直角記號",
+   "能用直尺或三角板畫出直角",
+   "能用直尺或三角板畫出互相垂直的兩線段(包含過線上一點或線外一點作垂直線)"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-5-1",
+  "done": true,
+  "page": 244,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u2-四邊形"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u2"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "只看平面上的兩條線，不討論立體空間裡的線。",
+    "quote": "本基本學習內容不討論空間中線與線的平行與垂直關係。",
+    "page": 245,
+    "key": 13
+   }
+  ]
+ },
+ {
+  "id": "SC-4-5-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "兩條直線互相平行",
+  "official": "理解平面上兩線平行的意義",
+  "indicators": [
+   {
+    "code": "S-4-5",
+    "text": "垂直與平行：以具體操作為主。直角是90度。直角常用記號。垂直於一線的兩線相互平行。平行線間距離處處相等。作垂直線；作平行線。備註：透過操作和觀察知道平行線間距離處處相等，非數學證明。"
+   }
+  ],
+  "prerequisites": [
+   "SC-3-1-1"
+  ],
+  "successors": [
+   "SC-4-8-2",
+   "SC-5-2-1",
+   "SC-5-6-1"
+  ],
+  "objectives": [
+   "能理解平面上平行的意義",
+   "能用直尺或三角板畫出互相平行的兩直線(包含過線外一點作平行線)",
+   "能認識平行線間的距離處處相等。"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-5-2",
+  "done": true,
+  "page": 244,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u2-四邊形"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u2"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "只看平面上的兩條線，不討論立體空間裡的線。",
+    "quote": "本基本學習內容不討論空間中線與線的平行與垂直關係。",
+    "page": 245,
+    "key": 13
+   }
+  ]
+ },
+ {
+  "id": "SC-4-6-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "全等的圖形",
+  "official": "認識平面圖形全等的意義",
+  "indicators": [
+   {
+    "code": "S-4-6",
+    "text": "平面圖形的全等：以具體操作為主。形狀大小一樣的兩圖形全等。能用平移、旋轉、翻轉做全等疊合。全等圖形之對應角相等、對應邊相等。備註：在具有平移或旋轉對稱特性的圖形上，學生可察覺豐富的全等模式。平移、旋轉、翻轉描述操作的方式，非名詞教學，名詞不應出現。"
+   }
+  ],
+  "prerequisites": [
+   "SC-1-2-1"
+  ],
+  "successors": [
+   "SC-5-4-1",
+   "SC-6-1-1"
+  ],
+  "objectives": [
+   "能判斷兩平面圖形是否全等",
+   "能用「對應點」、「對應邊」及「對應角」描述兩全等圖形對應的關係",
+   "知道全等圖形的性質，在平移、旋轉、翻轉的操作下不會改變"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-6-1",
+  "done": true,
+  "page": 248,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u6-三角形"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u7"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u5"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "SC-4-7-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "三角形的種類",
+  "official": "運用「角」與「邊」的特徵比對辨認三角形",
+  "indicators": [
+   {
+    "code": "S-4-7",
+    "text": "三角形：以邊與角的特徵認識特殊三角形並能作圖。如正三角形、等腰三角形、直角三角形、銳角三角形、鈍角三角形。"
+   }
+  ],
+  "prerequisites": [
+   "SC-2-4-1"
+  ],
+  "successors": [
+   "SC-4-7-2"
+  ],
+  "objectives": [
+   "理解有一個角是直角、另兩個角是銳角的三角形為直角三角形",
+   "理解有一個角是鈍角、另兩個角是銳角的三角形為鈍角三角形",
+   "理解三個角都是銳角的三角形為銳角三角形",
+   "理解有兩邊等長或三邊都等長的三角形為等腰三角形",
+   "理解三邊都等長的三角形為正三角形",
+   "理解有一個角是直角的等腰三角形為等腰直角三角形"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-7-1",
+  "done": true,
+  "page": 250,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u6-三角形"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u7"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u5"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "無",
+    "text": "108 課綱要會畫特殊三角形，學扶只列辨認，沒有列作圖。",
+    "quote": "三角形：以邊與角的特徵認識特殊三角形並能作圖。",
+    "page": 250,
+    "key": 14
+   }
+  ]
+ },
+ {
+  "id": "SC-4-7-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "等腰三角形和正三角形的角",
+  "official": "透過操作，認識三角形的簡單性質",
+  "indicators": [
+   {
+    "code": "S-4-7",
+    "text": "三角形：以邊與角的特徵認識特殊三角形並能作圖。如正三角形、等腰三角形、直角三角形、銳角三角形、鈍角三角形。"
+   }
+  ],
+  "prerequisites": [
+   "SC-4-7-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "認識等腰三角形兩底角相等",
+   "認識正三角形的三個角都會相等"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-7-2",
+  "done": true,
+  "page": 250,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u6-三角形",
+     "note": "手冊目標沒有寫到「底角相等」，待確認"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u7",
+     "note": "手冊目標沒有寫到「底角相等」，待確認"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u5"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "SC-4-8-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "菱形、長方形、正方形",
+  "official": "運用「角」與「邊」的特徵比對，辨識正方形、長方形、菱形",
+  "indicators": [
+   {
+    "code": "S-4-8",
+    "text": "四邊形：以邊與角的特徵（含平行）認識特殊四邊形並能作圖。如正方形、長方形、平行四邊形、菱形、梯形。備註：作圖包含正方形、長方形、平行四邊形。"
+   }
+  ],
+  "prerequisites": [
+   "SC-3-2-1",
+   "SC-3-2-2"
+  ],
+  "successors": [
+   "SC-4-8-2",
+   "SC-4-8-3"
+  ],
+  "objectives": [
+   "理解四邊等長且四個角都是直角的四邊形為正方形",
+   "理解四個角都是直角的四邊形為長方形",
+   "理解四邊等長的四邊形為菱形"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-8-1",
+  "done": true,
+  "page": 253,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u2-四邊形"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u2"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "無",
+    "text": "108 課綱要會畫正方形、長方形、平行四邊形，學扶只列辨認，沒有列作圖。",
+    "quote": "備註：作圖包含正方形、長方形、平行四邊形。",
+    "page": 253,
+    "key": 15
+   },
+   {
+    "tag": "別考",
+    "text": "「正方形是不是長方形」可以討論，但不要拿來考。",
+    "quote": "但不宜評量兩類圖形的包含關係。",
+    "page": 253,
+    "key": 16
+   }
+  ]
+ },
+ {
+  "id": "SC-4-8-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "平行四邊形和梯形",
+  "official": "運用「有幾雙對邊平行」的特徵比對，辨識平行四邊形、梯形",
+  "indicators": [
+   {
+    "code": "S-4-8",
+    "text": "四邊形：以邊與角的特徵（含平行）認識特殊四邊形並能作圖。如正方形、長方形、平行四邊形、菱形、梯形。備註：作圖包含正方形、長方形、平行四邊形。"
+   }
+  ],
+  "prerequisites": [
+   "SC-4-5-2",
+   "SC-4-8-1"
+  ],
+  "successors": [
+   "SC-4-8-3",
+   "SC-5-1-3"
+  ],
+  "objectives": [
+   "理解兩雙對邊平行的四邊形是平行四邊形",
+   "理解一雙對邊平行，另一雙對邊不平行的四邊形是梯形",
+   "理解兩腰等長的梯形是等腰梯形"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-8-2",
+  "done": true,
+  "page": 253,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u2-四邊形"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u2"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "無",
+    "text": "108 課綱要會畫正方形、長方形、平行四邊形，學扶只列辨認，沒有列作圖。",
+    "quote": "備註：作圖包含正方形、長方形、平行四邊形。",
+    "page": 253,
+    "key": 15
+   }
+  ]
+ },
+ {
+  "id": "SC-4-8-3",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "空間與形狀",
+  "title": "摺一摺、剪一剪四邊形",
+  "official": "透過操作，認識四邊形的簡單性質",
+  "indicators": [
+   {
+    "code": "S-4-8",
+    "text": "四邊形：以邊與角的特徵（含平行）認識特殊四邊形並能作圖。如正方形、長方形、平行四邊形、菱形、梯形。備註：作圖包含正方形、長方形、平行四邊形。"
+   }
+  ],
+  "prerequisites": [
+   "SC-4-8-1",
+   "SC-4-8-2"
+  ],
+  "successors": [],
+  "objectives": [
+   "認識等腰梯形的兩個底角相等",
+   "理解平行四邊形沿對角線分開的兩三角形全等",
+   "認識長方形兩雙對邊等長"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-4-8-3",
+  "done": true,
+  "page": 253,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u2-四邊形"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u3"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u2"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "SC-5-1-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "三角形的三個角",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-4-10-1",
+   "SC-4-1-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-1-1",
+  "done": false
+ },
+ {
+  "id": "SC-5-1-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "圍成三角形的三條邊",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-5-1",
+   "SC-1-1-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-1-2",
+  "done": false
+ },
+ {
+  "id": "SC-5-1-3",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "空間與形狀",
+  "title": "平行四邊形的邊和角",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-4-8-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-1-3",
+  "done": false
+ },
+ {
+  "id": "SC-5-2-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "平行四邊形、三角形、梯形的面積",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-4-3-2",
+   "SC-4-5-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-2-1",
+  "done": false
+ },
+ {
+  "id": "SC-5-3-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "扇形和圓心角",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-3-3-1"
+  ],
+  "successors": [
+   "SC-6-3-1",
+   "SC-6-3-2",
+   "SC-6-3-3"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-3-1",
+  "done": false
+ },
+ {
+  "id": "SC-5-4-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "線對稱圖形",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-4-6-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-4-1",
+  "done": false
+ },
+ {
+  "id": "SC-5-5-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "長方體和正方體的體積",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-4-3-2",
+   "SC-4-4-1"
+  ],
+  "successors": [
+   "SC-6-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-5-1",
+  "done": false
+ },
+ {
+  "id": "SC-5-5-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "長方體和正方體的表面積",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-5",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-4-3-2"
+  ],
+  "successors": [
+   "SC-6-4-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-5-2",
+  "done": false
+ },
+ {
+  "id": "SC-5-6-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "面和面的垂直與平行",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-6",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-2-2",
+   "SC-4-5-1",
+   "SC-4-5-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-6-1",
+  "done": false
+ },
+ {
+  "id": "SC-5-7-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "球、柱體和錐體",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-5-7",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-2-2-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-5-7-1",
+  "done": false
+ },
+ {
+  "id": "SC-6-1-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "放大圖和縮小圖",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-6-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-4-6-1"
+  ],
+  "successors": [
+   "SC-6-2-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-6-1-1",
+  "done": false
+ },
+ {
+  "id": "SC-6-2-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "比例尺",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-6-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-6-1",
+   "SC-6-1-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-6-2-1",
+  "done": false
+ },
+ {
+  "id": "SC-6-3-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "圓周率",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-6-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-3-3-1",
+   "SC-5-3-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-6-3-1",
+  "done": false
+ },
+ {
+  "id": "SC-6-3-2",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "扇形的周長",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-6-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-3-3-1",
+   "SC-5-3-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-6-3-2",
+  "done": false
+ },
+ {
+  "id": "SC-6-3-3",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "空間與形狀",
+  "title": "圓面積和扇形面積",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-6-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-3-3-1",
+   "SC-5-3-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-6-3-3",
+  "done": false
+ },
+ {
+  "id": "SC-6-4-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "空間與形狀",
+  "title": "柱體的體積",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-6-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-5-5-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-6-4-1",
+  "done": false
+ },
+ {
+  "id": "SC-6-4-2",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "空間與形狀",
+  "title": "柱體的表面積",
+  "official": "",
+  "indicators": [
+   {
+    "code": "S-6-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "SC-5-5-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "SC-6-4-2",
+  "done": false
+ },
+ {
+  "id": "RC-1-1-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "從合成、分解的活動中，理解加法與減法的意義，並用加法或減法算式記錄合成或分解活動的結果",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "RC-2-1-1",
+   "RC-2-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "",
+  "done": false
+ },
+ {
+  "id": "RC-1-1-2",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "用加法與減法，解決生活中的問題。（和數或被減數小於100）",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "",
+  "done": false
+ },
+ {
+  "id": "RC-1-2-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "換位置，答案一樣",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-1-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "RC-6-1-1",
+   "RC-2-2-1",
+   "RC-2-3-1",
+   "RC-4-2-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-1-2-1",
+  "done": false
+ },
+ {
+  "id": "RC-2-1-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "大於、小於、等於",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-1",
+   "RC-1-1-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-2-1-1",
+  "done": false
+ },
+ {
+  "id": "RC-2-1-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "用兩個比較想出第三個",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-1",
+   "NC-1-5-2",
+   "RC-1-1-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-2-1-2",
+  "done": false
+ },
+ {
+  "id": "RC-2-2-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "三個數相加，先算哪兩個",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-2-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-1-2-1"
+  ],
+  "successors": [
+   "RC-4-2-2",
+   "RC-6-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-2-2-1",
+  "done": false
+ },
+ {
+  "id": "RC-2-3-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "兩個數換過來乘",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-2-3",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-1-2-1"
+  ],
+  "successors": [
+   "RC-4-2-1",
+   "RC-6-1-1",
+   "RC-4-2-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-2-3-1",
+  "done": false
+ },
+ {
+  "id": "RC-2-4-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "加和減的關係",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-2-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-1-2-2",
+   "NC-2-2-2"
+  ],
+  "successors": [
+   "NC-3-6-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-2-3-1",
+  "done": false
+ },
+ {
+  "id": "RC-3-1-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "乘法和除法的關係",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-3-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-3-1-1",
+  "done": false
+ },
+ {
+  "id": "RC-3-2-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "找規律",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-3-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "RC-4-4-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-3-2-1",
+  "done": false
+ },
+ {
+  "id": "RC-4-1-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "兩個算式變成一個",
+  "official": "用併式列出兩步驟問題的算式，並利用逐次減項的記法記錄解題活動",
+  "indicators": [
+   {
+    "code": "R-4-1",
+    "text": "兩步驟問題併式：併式是代數學習的重要基礎。含四則混合計算的約定（由左往右算、先乘除後加減、括號先算）。學習逐次減項計算。備註：限整數。2、3年級已學習之兩步驟問題（N-2-8、N-3-7），也應複習並進行併式學習。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-3-1",
+   "NC-4-3-2"
+  ],
+  "successors": [
+   "NC-5-2-1",
+   "NC-5-2-2",
+   "RC-5-1-2"
+  ],
+  "objectives": [
+   "能在具體情境中，解決兩步驟問題，並用一個併式記錄解題過程",
+   "能用併式列出兩步驟問題的算式，並利用逐次減項的記法記錄解題活動"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-4-1-1",
+  "done": true,
+  "page": 256,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u8-整數四則計算"
+    },
+    {
+     "id": "4d-u8-簡化計算"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u8"
+    },
+    {
+     "id": "hl-4b-u2"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u8"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "RC-4-1-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "先算哪一個",
+  "official": "整數四則混合計算(兩步驟)",
+  "indicators": [
+   {
+    "code": "R-4-1",
+    "text": "兩步驟問題併式：併式是代數學習的重要基礎。含四則混合計算的約定（由左往右算、先乘除後加減、括號先算）。學習逐次減項計算。備註：限整數。2、3年級已學習之兩步驟問題（N-2-8、N-3-7），也應複習並進行併式學習。"
+   }
+  ],
+  "prerequisites": [
+   "NC-4-3-1",
+   "NC-4-3-2"
+  ],
+  "successors": [
+   "RC-5-2-3"
+  ],
+  "objectives": [
+   "能認識整數兩步驟四則混合計算「括號先算」的約定",
+   "能認識整數兩步驟四則混合計算「先乘除後加減」的約定",
+   "能認識整數兩步驟四則混合計算「由左往右算」的約定",
+   "能用逐次減項的記法記錄整數四則混合計算(兩步驟)解題"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-4-1-2",
+  "done": true,
+  "page": 256,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u8-整數四則計算"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u8",
+     "note": "先學括號裡的先算"
+    },
+    {
+     "id": "hl-4b-u2"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u8"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "RC-4-2-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "三個數相乘",
+  "official": "理解乘法結合律",
+  "indicators": [
+   {
+    "code": "R-4-2",
+    "text": "四則計算規律（I）：兩步驟計算規則。加減混合計算、乘除混合計算。在四則混合計算中運用數的運算性質。備註：加減部分，不做a－(b－c)之去括號。乘除只做「三數相乘，順序改變不影響其積」、「先乘後除與先除後乘的結果相同」。必須呈現以下原則的範例：將應用問題轉化成算式後，再利用計算規律調整算式進行計算解題（其中調整後的算式已無法以原情境來解釋）。"
+   }
+  ],
+  "prerequisites": [
+   "RC-2-3-1"
+  ],
+  "successors": [
+   "RC-5-2-1",
+   "RC-4-2-2"
+  ],
+  "objectives": [
+   "能在具體情境中，理解乘法結合律",
+   "能在具體情境中，利用乘法結合律來簡化計算"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-4-2-1",
+  "done": true,
+  "page": 260,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u8-簡化計算"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u2"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u8",
+     "note": "手冊只寫連乘、連減、連除的計算，沒有逐條寫運算性質，待確認"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "RC-4-2-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "換順序，算得更快",
+  "official": "在四則混合計算中，應用數的運算性質簡化計算",
+  "indicators": [
+   {
+    "code": "R-4-2",
+    "text": "四則計算規律（I）：兩步驟計算規則。加減混合計算、乘除混合計算。在四則混合計算中運用數的運算性質。備註：加減部分，不做a－(b－c)之去括號。乘除只做「三數相乘，順序改變不影響其積」、「先乘後除與先除後乘的結果相同」。必須呈現以下原則的範例：將應用問題轉化成算式後，再利用計算規律調整算式進行計算解題（其中調整後的算式已無法以原情境來解釋）。"
+   }
+  ],
+  "prerequisites": [
+   "RC-1-2-1",
+   "RC-2-2-1",
+   "RC-2-3-1",
+   "RC-4-2-1"
+  ],
+  "successors": [
+   "RC-5-2-2"
+  ],
+  "objectives": [
+   "能在四則混合計算中，應用數的運算性質簡化計算"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-4-2-2",
+  "done": true,
+  "page": 260,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u8-簡化計算"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u2"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u8",
+     "note": "手冊只寫連乘、連減、連除的計算，沒有逐條寫運算性質，待確認"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "加減混合換順序不處理，例如 a＋b－c＝a－c＋b、a－b－c＝a－（b＋c）。",
+    "quote": "本基本學習內容不處理下列加減混合的運算性質。",
+    "page": 261,
+    "key": 17
+   },
+   {
+    "tag": "小",
+    "text": "乘除混合換順序不處理，例如 a×b÷c＝a÷c×b。108 課綱有「先乘後除和先除後乘結果相同」。",
+    "quote": "本基本學習內容不處理下列乘除混合的運算性質。",
+    "page": 261,
+    "base": "「先乘後除與先除後乘的結果相同」",
+    "key": 18
+   }
+  ]
+ },
+ {
+  "id": "RC-4-3-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "用文字寫周長公式",
+  "official": "用文字表示長方形和正方形的周長公式",
+  "indicators": [
+   {
+    "code": "R-4-3",
+    "text": "以文字表示數學公式:理解以文字和運算符號聯合表示的數學公式，並能應用公式。可併入其他教學活動(如S-4-3)。備註：如S-4-3的「長方形面積=長×寬」、「正方形周長=邊長×4」等。"
+   }
+  ],
+  "prerequisites": [
+   "SC-4-3-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "能用文字表示長方形的周長公式",
+   "能用文字表示正方形的周長公式"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "",
+  "done": true,
+  "page": 262,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u6-周長與面積"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u7"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u7"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "RC-4-3-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "用文字寫面積公式",
+  "official": "用文字表示長方形和正方形的面積公式",
+  "indicators": [
+   {
+    "code": "R-4-3",
+    "text": "以文字表示數學公式:理解以文字和運算符號聯合表示的數學公式，並能應用公式。可併入其他教學活動(如S-4-3)。備註：如S-4-3的「長方形面積=長×寬」、「正方形周長=邊長×4」等。"
+   }
+  ],
+  "prerequisites": [
+   "SC-4-3-2"
+  ],
+  "successors": [],
+  "objectives": [
+   "能用文字表示長方形的面積公式",
+   "能用文字表示正方形的面積公式"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "",
+  "done": true,
+  "page": 262,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u6-周長與面積"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u7"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u7"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "RC-4-4-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "圖和表的規律",
+  "official": "找出二維變化模式的下一項，並說明理由",
+  "indicators": [
+   {
+    "code": "R-4-4",
+    "text": "數量模式與推理（II）：以操作活動為主。二維變化模式之觀察與推理，如二維數字圖之推理。奇數與偶數，及其加、減、乘模式。備註：含學生之簡單推理與說明。如百數表模式、月曆模式之數字模式等。不可出現公式，此非本條目之學習目標。"
+   }
+  ],
+  "prerequisites": [
+   "RC-3-2-1"
+  ],
+  "successors": [],
+  "objectives": [
+   "觀察二維圖表之變化模式並說明",
+   "觀察數字模式之變化並說明",
+   "根據觀察之模式進行下一項推理"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-4-4-1",
+  "done": true,
+  "page": 264,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4d-u4-數量規律"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4b-u10"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4a-u7"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "九宮格、數獨、魔方陣不在範圍內。",
+    "quote": "涉及整理結構的九宮格、數獨和魔方陣，非本基本學習內容探討之範圍。",
+    "page": 265,
+    "key": 19
+   }
+  ]
+ },
+ {
+  "id": "RC-5-1-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "三步驟的問題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-5-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-2-1",
+  "done": false
+ },
+ {
+  "id": "RC-5-1-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "三步驟的問題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-5-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-4-1-1",
+   "NC-5-2-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-5-2-1",
+  "done": false
+ },
+ {
+  "id": "RC-5-2-1",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "合起來乘和分開乘",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-5-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-4-2-1"
+  ],
+  "successors": [
+   "RC-6-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-5-2-1",
+  "done": false
+ },
+ {
+  "id": "RC-5-2-2",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "怎麼算比較快",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-5-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-4-2-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-5-2-2",
+  "done": false
+ },
+ {
+  "id": "RC-5-2-3",
+  "publisher": "xuefu",
+  "grade": 5,
+  "semester": 0,
+  "unit_number": 3,
+  "domain": "關係",
+  "title": "一步一步算",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-5-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-4-1-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-5-2-3",
+  "done": false
+ },
+ {
+  "id": "RC-6-1-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "分數和小數的計算規律",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-6-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "RC-1-2-1",
+   "RC-2-3-1",
+   "RC-5-2-1",
+   "RC-2-2-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-6-1-1",
+  "done": false
+ },
+ {
+  "id": "RC-6-1-2",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "關係",
+  "title": "除法改成乘法",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-6-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-6-3-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "RC-6-1-2",
+  "done": false
+ },
+ {
+  "id": "RC-6-4-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "關係",
+  "title": "年齡問題",
+  "official": "",
+  "indicators": [
+   {
+    "code": "R-6-4",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "NC-6-9-1-1",
+  "done": false
+ },
+ {
+  "id": "DC-1-1-1",
+  "publisher": "xuefu",
+  "grade": 1,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "資料與不確定性",
+  "title": "分一分，記下來",
+  "official": "",
+  "indicators": [
+   {
+    "code": "D-1-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [
+   "DC-2-1-1",
+   "DC-2-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-1-1-1",
+  "done": false
+ },
+ {
+  "id": "DC-2-1-1",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "資料與不確定性",
+  "title": "分一分，再分一分",
+  "official": "",
+  "indicators": [
+   {
+    "code": "D-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "DC-1-1-1"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-2-1-1",
+  "done": false
+ },
+ {
+  "id": "DC-2-1-2",
+  "publisher": "xuefu",
+  "grade": 2,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "資料與不確定性",
+  "title": "看表格和圖回答",
+  "official": "",
+  "indicators": [
+   {
+    "code": "D-2-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "DC-1-1-1"
+  ],
+  "successors": [
+   "DC-3-1-1"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-2-1-2",
+  "done": false
+ },
+ {
+  "id": "DC-3-1-1",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "資料與不確定性",
+  "title": "看表格",
+  "official": "",
+  "indicators": [
+   {
+    "code": "D-3-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "DC-2-1-2"
+  ],
+  "successors": [
+   "DC-4-1-1",
+   "DC-4-1-2"
+  ],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-3-1-1",
+  "done": false
+ },
+ {
+  "id": "DC-3-1-2",
+  "publisher": "xuefu",
+  "grade": 3,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "資料與不確定性",
+  "title": "往下看、往旁邊看的表格",
+  "official": "",
+  "indicators": [
+   {
+    "code": "D-3-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-3-1-2",
+  "done": false
+ },
+ {
+  "id": "DC-4-1-1",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "資料與不確定性",
+  "title": "看懂長條圖",
+  "official": "報讀長條圖",
+  "indicators": [
+   {
+    "code": "D-4-1",
+    "text": "報讀長條圖與折線圖以及製作長條圖：報讀與說明生活中的長條圖與折線圖。配合其他領域課程，學習製作長條圖。備註：教學與示例應注意處理「分類資料」與「有序變化性資料」之差別。"
+   }
+  ],
+  "prerequisites": [
+   "DC-3-1-1"
+  ],
+  "successors": [
+   "DC-4-1-2",
+   "DC-6-1-1"
+  ],
+  "objectives": [
+   "能報讀生活中常用的簡單長條圖",
+   "能報讀生活中常用的複雜長條圖(包含省略符號的長條圖)"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-4-1-1",
+  "done": true,
+  "page": 266,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u10-統計圖"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u10"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u5"
+    }
+   ]
+  },
+  "diffs": [
+   {
+    "tag": "小",
+    "text": "只要會看長條圖，不要求自己畫。108 課綱要學習製作長條圖。",
+    "quote": "本基本學習內容只要求學生報讀長條圖，並沒有要求學生繪製長條圖。",
+    "page": 268,
+    "base": "學習製作長條圖。",
+    "key": 20
+   }
+  ]
+ },
+ {
+  "id": "DC-4-1-2",
+  "publisher": "xuefu",
+  "grade": 4,
+  "semester": 0,
+  "unit_number": 2,
+  "domain": "資料與不確定性",
+  "title": "看懂折線圖",
+  "official": "報讀折線圖",
+  "indicators": [
+   {
+    "code": "D-4-1",
+    "text": "報讀長條圖與折線圖以及製作長條圖：報讀與說明生活中的長條圖與折線圖。配合其他領域課程，學習製作長條圖。備註：教學與示例應注意處理「分類資料」與「有序變化性資料」之差別。"
+   }
+  ],
+  "prerequisites": [
+   "DC-3-1-1",
+   "DC-4-1-1"
+  ],
+  "successors": [
+   "DC-6-1-1"
+  ],
+  "objectives": [
+   "能報讀生活中常用的折線圖",
+   "能報讀生活中常用的複雜折線圖"
+  ],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-4-1-2",
+  "done": true,
+  "page": 266,
+  "units": {
+   "kangxuan": [
+    {
+     "id": "4u-u10-統計圖"
+    }
+   ],
+   "hanlin": [
+    {
+     "id": "hl-4a-u10"
+    }
+   ],
+   "nani": [
+    {
+     "id": "nn-4b-u5"
+    }
+   ]
+  },
+  "diffs": []
+ },
+ {
+  "id": "DC-6-1-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "資料與不確定性",
+  "title": "圓形圖",
+  "official": "",
+  "indicators": [
+   {
+    "code": "D-6-1",
+    "text": ""
+   }
+  ],
+  "prerequisites": [
+   "NC-5-10-1",
+   "DC-4-1-1",
+   "DC-4-1-2"
+  ],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-6-1-1",
+  "done": false
+ },
+ {
+  "id": "DC-6-2-1",
+  "publisher": "xuefu",
+  "grade": 6,
+  "semester": 0,
+  "unit_number": 1,
+  "domain": "資料與不確定性",
+  "title": "可能性的大小",
+  "official": "",
+  "indicators": [
+   {
+    "code": "D-6-2",
+    "text": ""
+   }
+  ],
+  "prerequisites": [],
+  "successors": [],
+  "objectives": [],
+  "activities": [],
+  "tools": [],
+  "guide": "DC-6-2-1",
+  "done": false
+ }
+]
