@@ -128,6 +128,21 @@ function xfActInds(unit, k) {
   }).join('、') + '</span>' : '';
 }
 
+// ── 學生常犯的錯：怎麼錯、怎麼帶、哪裡寫的 ─────────────
+function xfErrs(list) {
+  return (list || []).map(function(r) {
+    return '<div class="xf-err"><b>' + r.e + '</b>' + (r.h ? '<span class="xf-help">' + r.h + '</span>' : '') + '<span class="xf-note">' + r.s + '</span></div>';
+  }).join('');
+}
+// 兩個指標共用同一份教材時，同一條只列一次
+function xfUnitErrs(items) {
+  var seen = {};
+  return items.map(function(x) {
+    var list = (x.errors || []).filter(function(r) { var k = r.e + r.s, first = !seen[k]; seen[k] = 1; return first; });
+    return list.length ? '<details class="xf-errs"><summary>' + x.title + '（' + list.length + '個）</summary>' + xfErrs(list) + '</details>' : '';
+  }).join('');
+}
+
 function xfUnitItem(pub, ref) {
   if (!ref.id) return '<div class="empty-hint xf-none">' + ref.note + '</div>';
   var u = pubUnitById(pub, ref.id);
@@ -158,6 +173,7 @@ function xfCardHTML(x) {
     Object.keys(PUBLISHERS).filter(function(p) { return DATA[p].length; }).map(function(p) {
       return '<div class="xf-pub">' + PUBLISHERS[p] + '</div>' + x.units[p].map(function(r) { return xfUnitItem(p, r); }).join('');
     }).join('') +
+    ((x.errors || []).length ? '<div class="section-label">學生常犯的錯、怎麼帶（' + x.errors.length + '個）</div>' + xfErrs(x.errors) : '') +
     '<div class="section-label">和 108 課綱不一樣的地方</div>' +
     (x.diffs.map(xfDiffHTML).join('') || '<div class="empty-hint">沒有看到範圍不同的地方</div>') +
     '<div class="section-label">學扶要學會的事</div><ul class="objectives-list">' + x.objectives.map(function(o) { return '<li>' + o + '</li>'; }).join('') + '</ul>' +
@@ -204,6 +220,7 @@ function xfUnitTab(unit) {
         '<span class="xf-code">' + x.id + '</span>' + (note ? '<span class="xf-note">' + note + '</span>' : '') + xfActLines(publisher, unit, ref.acts) + '</span></div>';
     }).join('') +
     (items.length ? '' : '<div class="empty-hint">這個單元教的，學扶沒有列成指標</div>') +
+    (xfUnitErrs(items) ? '<div class="section-label">學生常犯的錯、怎麼帶</div>' + xfUnitErrs(items) : '') +
     '<div class="section-label">學扶和 108 課綱不一樣的地方</div>' +
     (gaps.map(xfGapHTML).concat(diffs.map(function(g) {
       return '<div class="xf-on">' + g.on.map(function(x) { return x.title; }).join('、') + '</div>' + xfDiffHTML(g.d);

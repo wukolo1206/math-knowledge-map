@@ -11,12 +11,25 @@ XF = ROOT.parent.parent / '31_學扶數學'
 GRADES = [1, 2, 3, 4, 5, 6]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from xuefu_acts import ACTS
+from xuefu_errors import HL, SAME_GUIDE
 FOOT = '著作財產權為教育部國民及學前教育署所有'
 same = lambda s: re.sub('[\u2e80-\u2fdf\uf900-\ufaff]', lambda m: unicodedata.normalize('NFKC', m[0]), s)  # PDF 裡有長得一樣但編碼不同的字
 RAW = [same(p.get_text()) for p in fitz.open(XF / '課綱/110年國民小學數學科基本學習內容(修).pdf')]
 squash = lambda s: re.sub(r'\s+', '', s).replace(FOOT, '').replace('\uf02d', '－').replace('\uf0b4', '×')
 PAGE = {i + 1: squash(t) for i, t in enumerate(RAW)}
 nat = lambda c: ('NSRD'.index(c[0]), [int(x) for x in re.findall(r'\d+', c)])
+
+
+def errors(c, guide):
+    """學生常犯的錯：教育部學扶教材的（讀互動引導的老師說明頁）＋翰林手冊補的（xuefu_errors.py）"""
+    out = []
+    for g in SAME_GUIDE.get(c, [guide] if guide else []):
+        t = next((XF / '互動引導').glob(f'g*/{g}/teacher.html')).read_text('utf8')
+        m = re.search(r'學生容易卡住的地方</b></p><ul>(.*?)</ul>', t, re.S)
+        for li in re.findall(r'<li>(.*?)</li>', m[1], re.S) if m else []:
+            s = re.search(r'<small>（教師版(第.*?頁)）</small>', li); x = re.sub(r'<[^>]+>', '', re.sub(r'<small>.*?</small>', '', li, flags=re.S)).strip()
+            a, _, b = x.partition('：'); out.append(dict(e=a.rstrip('。'), h=b.strip(), s='教育部學扶教材' + (s[1] if s else '')))
+    return out + [dict(e=e, h=h + '。' if h else '', s=f'翰林 {v} 手冊第 {p} 頁') for x, e, h, v, p in HL if x == c]
 
 
 def tables():
@@ -129,9 +142,11 @@ for c in CODES:
         else: item.update(page=hit[0][0] - 3, objectives=[x.rstrip('。') for x in hit[0][1]])
         for a, b in m.FIX.items(): item['objectives'] = [o.replace(a, b) for o in item['objectives']]
         item.update(units=with_acts(c, m.UNITS[c]), diffs=[dict(tag=d['tag'], text=d['text'], quote=d['quote'], page=d['page'] - 3, **({'base': d['base']} if 'base' in d else {}), key=i) for i, d in enumerate(m.DIFFS) if c in d['on']])
+        item['errors'] = errors(c, item['guide'])
         if c in m.SAME: item['same'] = m.SAME[c]
     if not item['title']: bad.append(f'{c} 沒有名稱')
     out.append(item)
+bad += [f'xuefu_errors.py 有不存在的指標 {x[0]}' for x in HL if x[0] not in done]
 bad += [f'xuefu_acts.py 有不存在的指標 {c}' for c in ACTS if c not in done]
 used = {x['id'] for i in out + gaps if i.get('units') for us in i['units'].values() for x in us}
 for f in ('units', 'units_hanlin', 'units_nani'):  # 課本每個單元都要有學扶指標，或寫明學扶不做
