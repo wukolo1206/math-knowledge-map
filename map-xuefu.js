@@ -108,7 +108,7 @@ function xfPages(u, acts) {
       if (last && a <= last[1] + 1) last[1] = Math.max(last[1], b); else runs.push([a, b]);
     });
   });
-  return runs.length ? '課本 ' + runs.map(function(r) { return 'p' + r[0] + (r[1] > r[0] ? '–' + r[1] : ''); }).join('、') : '';
+  return runs.length ? '課本 ' + runs.map(function(r) { return 'p' + r[0] + (r[1] > r[0] ? '–' + r[1] : ''); }).join('、') : '頁碼待確認';
 }
 function xfActLines(pub, u, acts) {
   var n = u.activities.length;

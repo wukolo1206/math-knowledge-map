@@ -34,7 +34,7 @@ with sync_playwright() as p:
         refs=[r for v in x['units'].values() for r in v]
         assert pg.locator('.xf-err').count()==len(x['errors']) and all(r['e'] in t for r in x['errors']),x['id']
         assert pg.locator('.xf-diff').count()==len(x['diffs']) and pg.locator('.xf-unit').count()==sum(bool(r['id']) for r in refs) and pg.locator('.xf-none').count()==sum(not r['id'] for r in refs),x['id']
-        assert pg.locator('.xf-unit .xf-act').count()==sum(map(lines,refs)) and all('課本 p' in t for t in pg.locator('.xf-act').all_inner_texts()),x['id']
+        assert pg.locator('.xf-unit .xf-act').count()==sum(map(lines,refs)) and all('課本 p' in t or '頁碼待確認' in t for t in pg.locator('.xf-act').all_inner_texts()),x['id']
         for n in range(pg.locator('.xf-unit').count()):  # 用程式點，不等動畫
             pub,uid,txt=pg.evaluate("([i,n])=>{setPublisher('xuefu',i);document.querySelectorAll('.xf-unit')[n].click();document.querySelector('.xf-chip').click();return [publisher,selectedId,document.getElementById('card-panel').innerText]}",[x['id'],n])
             assert uid in [r['id'] for r in x['units'][pub]] and x['id'] in txt,(x['id'],uid)

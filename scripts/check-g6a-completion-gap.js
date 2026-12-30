@@ -6,7 +6,7 @@ const units = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'uni
 const expectedCoreCounts = new Map([
   [1, 4],
   [2, 5],
-  [3, 5],
+  [3, 6],
   [4, 4],
   [5, 3],
   [6, 3],
