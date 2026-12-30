@@ -10,7 +10,7 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,director
 threading.Thread(target=srv.serve_forever,daemon=True).start()
 B=f'http://127.0.0.1:{srv.server_address[1]}/'
 U={u['id']:(p,u) for p,f in (('kangxuan','units'),('hanlin','units_hanlin'),('nani','units_nani')) for u in json.loads((R/f'data/{f}.json').read_text('utf8'))}
-assert set(P)=={i for i,(p,u) in U.items() if u['grade'] in (4,5)}
+assert set(P)=={i for i,(p,u) in U.items() if u['grade'] in (4,5,6)}
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1366,'height':768}); er=[]
     pg.on('pageerror',lambda e:er.append(str(e))); pg.on('response',lambda r:er.append(r.url) if r.status>=400 and 'favicon' not in r.url else None)
@@ -21,14 +21,14 @@ with sync_playwright() as p:
             r=pg.evaluate('''()=>[document.documentElement.scrollWidth,(document.body.innerText.match(/[{}_]|undefined|樣本/g)||[]).length,[...document.querySelectorAll(".grid>div,li,h1,h2,h3,h4,p")].filter(e=>e.scrollWidth>e.clientWidth+1).length,[...document.querySelectorAll("a[href^='#']")].filter(a=>!document.querySelector(a.hash)).length]''')
             assert r[0]<=w and not any(r[1:]),(f.name,w,r); pg.screenshot(path=f'{S}/prep_{f.parent.name}_{f.stem}_{w}.png')
         links|=set(pg.eval_on_selector_all('.head a','a=>a.map(x=>x.href)'))
-    assert len(links)==120
+    assert len(links)==163
     pg.set_viewport_size({'width':1366,'height':768})
     # 單元卡、單元比一比、對照頁三邊的連結都要接得起來
     for i,(pub,u) in U.items():
         if i in P or i in ('3u-u1','4u-u9-分數'):
             src=B+'index.html?'+('' if pub=='kangxuan' else f'pub={pub}&')+'unit='+quote(i)
             assert src in links,src
-    for i in ('4u-u9-分數','hl-4a-u8','nn-4b-u3','5d-u7-表面積','hl-5a-u5','nn-5b-u9'):
+    for i in ('4u-u9-分數','hl-4a-u8','nn-4b-u3','5d-u7-表面積','hl-5a-u5','nn-5b-u9','6u-u8-認識速率','hl-6a-u5','nn-6b-u4'):
         pub=U[i][0]; pg.goto(B+'index.html?'+('' if pub=='kangxuan' else f'pub={pub}&')+'unit='+quote(i)); pg.wait_for_selector(f'a[href="{P[i]}"]'); pg.wait_for_timeout(700)
         assert U[i][1]['title'] in pg.inner_text('.card-title'); pg.locator(f'a[href="{P[i]}"]').scroll_into_view_if_needed(); pg.screenshot(path=f'{S}/prep_card_{i[:5]}.png')
         pg.click(f'a[href="{P[i]}"]'); pg.wait_for_selector('section'); assert P[i] in pg.url and U[i][1]['title'] in pg.inner_text('#'+P[i].split('#')[1])
