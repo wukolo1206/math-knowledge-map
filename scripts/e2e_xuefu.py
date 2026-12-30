@@ -9,6 +9,8 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,director
 threading.Thread(target=srv.serve_forever,daemon=True).start()
 B=f'http://127.0.0.1:{srv.server_address[1]}/'
 BAD=('undefined','NaN','[object','null','還在整理')
+U={u['id']:u for f in ('units','units_hanlin','units_nani') for u in json.loads((R/f'data/{f}.json').read_text('utf8'))}
+lines=lambda r:1 if len(r['acts'])==len(U[r['id']]['activities']) else len(r['acts'])  # 整個單元都在教就只寫一行
 VIS="nodesDS.get().filter(n=>!n.hidden)"
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1366,'height':768}); er=[]
@@ -31,6 +33,7 @@ with sync_playwright() as p:
         assert pg.evaluate("[xfGrade,document.querySelector('[data-xfgrade].active').dataset.xfgrade].join()")==f"{x['grade']},{x['grade']}"
         refs=[r for v in x['units'].values() for r in v]
         assert pg.locator('.xf-diff').count()==len(x['diffs']) and pg.locator('.xf-unit').count()==sum(bool(r['id']) for r in refs) and pg.locator('.xf-none').count()==sum(not r['id'] for r in refs),x['id']
+        assert pg.locator('.xf-unit .xf-act').count()==sum(map(lines,refs)) and all('課本 p' in t for t in pg.locator('.xf-act').all_inner_texts()),x['id']
         for n in range(pg.locator('.xf-unit').count()):  # 用程式點，不等動畫
             pub,uid,txt=pg.evaluate("([i,n])=>{setPublisher('xuefu',i);document.querySelectorAll('.xf-unit')[n].click();document.querySelector('.xf-chip').click();return [publisher,selectedId,document.getElementById('card-panel').innerText]}",[x['id'],n])
             assert uid in [r['id'] for r in x['units'][pub]] and x['id'] in txt,(x['id'],uid)
@@ -44,6 +47,8 @@ with sync_playwright() as p:
             want=[x['id'] for x in D if i in [r['id'] for r in x['units'][pub]]]; gap=[d['id'] for d in GAPS if i in [r['id'] for r in d['units'][pub]]]
             assert pg.locator('.xf-ind').count()==len(want) and all('108 課綱 '+c in t for c in gap) and pg.locator('.xf-chip').count()==1,i
             assert want or gap,('單元沒有對應指標',i)
+            has=[r for x in D for r in x['units'][pub] if r['id']==i]; assert pg.locator('.xf-ind .xf-act').count()==sum(map(lines,has)),i
+            pg.evaluate("setCardTab('source')"); assert pg.locator('.activity-item').count()==len(U[i]['activities']) and pg.locator('.xf-act-inds a').count()==sum(len(r['acts']) for r in has),i
             if not want: only.append(i)
         print(pub,'單元',len(us),'只有「學扶不做」的',only,flush=True)
     # 真的用滑鼠點地圖上的指標

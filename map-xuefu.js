@@ -90,13 +90,51 @@ function xfDiffHTML(d) {
 }
 var XF_SOURCE = '<div class="source-note">依教育部《110 年國民小學數學科基本學習內容（修）》。</div>';
 
+// ── 單元裡的哪幾個活動在教這個指標（xuefu.json 的 acts，是活動的序號） ─────────────
+function xfActParts(a) {
+  var m = /^(.*?)（(?:課本 )?(p[\d–、p]+)）/.exec(a);
+  return m ? { name: m[1], page: m[2] } : { name: a, page: '' };
+}
+// 翰林課本印的是 4-2 這種編號，其他兩版叫「活動 2」
+function xfActNo(pub, u, k) { return pub === 'hanlin' ? u.unit_number + '-' + k : '活動 ' + k; }
+// 好幾個活動的頁碼，接得起來的併成一段
+function xfPages(u, acts) {
+  var runs = [];
+  acts.forEach(function(k) {
+    xfActParts(u.activities[k - 1]).page.split('、').forEach(function(s) {
+      var n = s.match(/\d+/g), last = runs[runs.length - 1];
+      if (!n) return;
+      var a = +n[0], b = +n[n.length - 1];
+      if (last && a <= last[1] + 1) last[1] = Math.max(last[1], b); else runs.push([a, b]);
+    });
+  });
+  return runs.length ? '課本 ' + runs.map(function(r) { return 'p' + r[0] + (r[1] > r[0] ? '–' + r[1] : ''); }).join('、') : '';
+}
+function xfActLines(pub, u, acts) {
+  var n = u.activities.length;
+  if (!acts || !acts.length) return '';
+  if (acts.length === n && n > 1) return '<span class="xf-act">整個單元（' + xfActNo(pub, u, 1) + '～' + (pub === 'hanlin' ? xfActNo(pub, u, n) : n) + '）<span class="xf-page">' + xfPages(u, acts) + '</span></span>';
+  return acts.map(function(k) {
+    return '<span class="xf-act"><b>' + xfActNo(pub, u, k) + '</b> ' + xfActParts(u.activities[k - 1]).name + '<span class="xf-page">' + xfPages(u, [k]) + '</span></span>';
+  }).join('');
+}
+// 單元卡的課本活動下面：這個活動在教哪些學扶指標
+function xfActInds(unit, k) {
+  var hit = DATA.xuefu.filter(function(x) {
+    return x.units && x.units[publisher] && x.units[publisher].some(function(r) { return r.id === unit.id && (r.acts || []).indexOf(k) >= 0; });
+  });
+  return hit.length ? '<span class="xf-act-inds">學扶：' + hit.map(function(x) {
+    return '<a href="#" title="' + x.id + '" onclick="setPublisher(\'xuefu\',\'' + x.id + '\');return false">' + x.title + '</a>';
+  }).join('、') + '</span>' : '';
+}
+
 function xfUnitItem(pub, ref) {
   if (!ref.id) return '<div class="empty-hint xf-none">' + ref.note + '</div>';
   var u = pubUnitById(pub, ref.id);
   if (!u) return '';
   return '<div class="layer-item xf-unit" onclick="setPublisher(\'' + pub + '\',\'' + u.id + '\')">' +
     '<span class="layer-grade">' + unitWhen(u) + '</span><span class="layer-title">第 ' + u.unit_number + ' 單元　' + u.title +
-    (ref.note ? '<span class="xf-note">' + ref.note + '</span>' : '') + '</span></div>';
+    (ref.note ? '<span class="xf-note">' + ref.note + '</span>' : '') + xfActLines(pub, u, ref.acts) + '</span></div>';
 }
 
 function xfCodeItem(x, cls) {
@@ -116,7 +154,7 @@ function xfCardHTML(x) {
     '<div class="card-summary"><b>' + x.id + '</b>' + (x.official ? '　' + x.official : '') + '</div>' +
     (x.guide ? '<div class="tool-list"><a class="tool-link" target="_blank" rel="noopener" href="' + XF_GUIDE + x.guide + '">學生動手做的網頁 →</a></div>' : '') +
     (same ? '<div class="source-note">和 <a href="#" onclick="setPublisher(\'xuefu\',\'' + same.id + '\');return false">' + same.id + '</a> 是同一件事，教育部兩個主題各列一次。</div>' : '') +
-    '<div class="section-label">在課本的哪個單元</div>' +
+    '<div class="section-label">在課本的哪個單元、哪幾個活動</div>' +
     Object.keys(PUBLISHERS).filter(function(p) { return DATA[p].length; }).map(function(p) {
       return '<div class="xf-pub">' + PUBLISHERS[p] + '</div>' + x.units[p].map(function(r) { return xfUnitItem(p, r); }).join('');
     }).join('') +
@@ -161,9 +199,9 @@ function xfUnitTab(unit) {
   if (!items.length && !gaps.length) return '<div class="empty-hint">這個單元沒有對應的學扶指標</div>';
   return '<div class="section-label">對應的學扶指標（' + items.length + '個）</div>' +
     items.map(function(x) {
-      var note = x.units[publisher].find(function(r) { return r.id === unit.id; }).note;
+      var ref = x.units[publisher].find(function(r) { return r.id === unit.id; }), note = ref.note;
       return '<div class="layer-item xf-ind" onclick="setPublisher(\'xuefu\',\'' + x.id + '\')"><span class="layer-title">' + x.title +
-        '<span class="xf-code">' + x.id + '</span>' + (note ? '<span class="xf-note">' + note + '</span>' : '') + '</span></div>';
+        '<span class="xf-code">' + x.id + '</span>' + (note ? '<span class="xf-note">' + note + '</span>' : '') + xfActLines(publisher, unit, ref.acts) + '</span></div>';
     }).join('') +
     (items.length ? '' : '<div class="empty-hint">這個單元教的，學扶沒有列成指標</div>') +
     '<div class="section-label">學扶和 108 課綱不一樣的地方</div>' +

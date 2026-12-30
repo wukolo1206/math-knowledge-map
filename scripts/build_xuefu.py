@@ -1,7 +1,7 @@
 """產生 data/xuefu.json（學扶指標、先後關係、三個版本的單元、和 108 課綱不一樣的地方）：python -X utf8 scripts/build_xuefu.py
 
 來源：31_學扶數學 的基本學習內容 PDF（指標名稱、要會的事、108 課綱原文）、edges_combined.txt（先後關係）、互動引導 catalog.js（白話名稱、連結）
-人工核對的內容在 scripts/xuefu_g<年級>.py；加年級就新增一個檔並列進 GRADES。
+人工核對的內容在 scripts/xuefu_g<年級>.py，單元裡的哪幾個活動在 scripts/xuefu_acts.py；加年級就新增一個檔並列進 GRADES。
 任何一條引用原文不在那一頁、單元 ID 不存在、指標漏填，都會停下來不產生。
 """
 import importlib, json, pathlib, re, subprocess, sys, unicodedata
@@ -10,6 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 XF = ROOT.parent.parent / '31_學扶數學'
 GRADES = [1, 2, 3, 4, 5, 6]
 sys.path.insert(0, str(ROOT / 'scripts'))
+from xuefu_acts import ACTS
 FOOT = '著作財產權為教育部國民及學前教育署所有'
 same = lambda s: re.sub('[\u2e80-\u2fdf\uf900-\ufaff]', lambda m: unicodedata.normalize('NFKC', m[0]), s)  # PDF 裡有長得一樣但編碼不同的字
 RAW = [same(p.get_text()) for p in fitz.open(XF / '課綱/110年國民小學數學科基本學習內容(修).pdf')]
@@ -71,7 +72,25 @@ EDGES = [tuple(l.split(' --> ')) for l in (XF / '知識圖譜資料/edges_combin
 EDGES = [(a.strip(), b.strip()) for a, b in EDGES if a[3] < '7' and b.strip()[3] < '7']
 CODES = sorted({c for e in EDGES for c in e} | {c for c in GUIDE if c.count('-') == 3} | set(NAME), key=nat)
 for a, b in EDGES: pre.setdefault(b, []).append(a); suc.setdefault(a, []).append(b)
-UNIT_IDS = {pub: {x['id'] for x in json.loads((ROOT / f'data/{f}.json').read_text('utf8'))} for pub, f in (('kangxuan', 'units'), ('hanlin', 'units_hanlin'), ('nani', 'units_nani'))}
+ACT_N = {pub: {x['id']: len(x['activities']) for x in json.loads((ROOT / f'data/{f}.json').read_text('utf8'))} for pub, f in (('kangxuan', 'units'), ('hanlin', 'units_hanlin'), ('nani', 'units_nani'))}
+UNIT_IDS = {pub: set(x) for pub, x in ACT_N.items()}
+
+
+def with_acts(c, units):  # 每個單元加上 acts：教這個指標的活動序號（xuefu_acts.py）
+    out = {}
+    for (pub, us), line in zip(units.items(), ACTS.get(c, ('', '', ''))):
+        want = dict(x.split(':') for x in line.split())
+        out[pub] = []
+        for x in us:
+            key = re.sub(r'^(hl|nn)-', '', re.match(r'(?:hl-|nn-)?\d[abud]-u\d+', x['id'])[0])
+            v = want.pop(key, None)
+            acts = [int(n) for n in v.split(',')] if v and v != '-' else []
+            if v is None: bad.append(f'{c} {pub} {key} 沒有填活動')
+            if v == '-' and not x.get('note'): bad.append(f'{c} {pub} {key} 沒有活動，要寫說明')
+            if acts != sorted(set(acts)) or (acts and not 1 <= acts[0] <= acts[-1] <= ACT_N[pub][x['id']]): bad.append(f'{c} {pub} {key} 活動序號不對：{v}')
+            out[pub].append(dict(x, acts=acts))
+        bad.extend(f'{c} {pub} 填了多的單元 {k}' for k in want)
+    return out
 kind = lambda c: c.replace('C', '').rsplit('-', 1)[0]  # NC-4-1-1 → N-4-1
 G = goals(); bad = []; done = {}; gaps = []
 for g in GRADES:
@@ -109,10 +128,11 @@ for c in CODES:
         if not hit or not name or not item['indicators'][0]['text']: bad.append(f'{c} 名稱、課綱原文或學習表現抓不到')
         else: item.update(page=hit[0][0] - 3, objectives=[x.rstrip('。') for x in hit[0][1]])
         for a, b in m.FIX.items(): item['objectives'] = [o.replace(a, b) for o in item['objectives']]
-        item.update(units=m.UNITS[c], diffs=[dict(tag=d['tag'], text=d['text'], quote=d['quote'], page=d['page'] - 3, **({'base': d['base']} if 'base' in d else {}), key=i) for i, d in enumerate(m.DIFFS) if c in d['on']])
+        item.update(units=with_acts(c, m.UNITS[c]), diffs=[dict(tag=d['tag'], text=d['text'], quote=d['quote'], page=d['page'] - 3, **({'base': d['base']} if 'base' in d else {}), key=i) for i, d in enumerate(m.DIFFS) if c in d['on']])
         if c in m.SAME: item['same'] = m.SAME[c]
     if not item['title']: bad.append(f'{c} 沒有名稱')
     out.append(item)
+bad += [f'xuefu_acts.py 有不存在的指標 {c}' for c in ACTS if c not in done]
 used = {x['id'] for i in out + gaps if i.get('units') for us in i['units'].values() for x in us}
 for f in ('units', 'units_hanlin', 'units_nani'):  # 課本每個單元都要有學扶指標，或寫明學扶不做
     bad += [f"單元沒有對應的學扶指標：{x['id']}" for x in json.loads((ROOT / f'data/{f}.json').read_text('utf8')) if x['grade'] in GRADES and x['id'] not in used]

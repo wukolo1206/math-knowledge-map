@@ -834,7 +834,7 @@ function renderCard(unit, selectedId) {
 
   var actHTML = unit.activities.length
     ? unit.activities.map(function(a,i) {
-        return '<div class="activity-item"><div class="activity-num">'+(i+1)+'</div><span>'+a+'</span></div>';
+        return '<div class="activity-item"><div class="activity-num">'+(i+1)+'</div><span>'+a+xfActInds(unit, i+1)+'</span></div>';
       }).join('') : '<div class="empty-hint">' + (publisher === 'kangxuan' ? '待填入' : '這個單元的活動名稱待補') + '</div>';
 
   var isOther = publisher !== 'kangxuan';
