@@ -774,6 +774,8 @@ function crossPairs(unit, other) {
   return out;
 }
 
+var PREP = {}; // 單元 → 備課對照頁（data/prep.json，由 31_學扶數學/docs/三版對照_四年級/build.py 產生）
+
 function crossPublisherHTML(unit) {
   var html = Object.keys(PUBLISHERS).filter(function(k) { return k !== publisher && DATA[k].length; }).map(function(other) {
     var pairs = crossPairs(unit, other).filter(function(p) { return p.unit; });
@@ -788,6 +790,7 @@ function crossPublisherHTML(unit) {
       }).join('');
   }).join('');
   return html && html +
+    (PREP[unit.id] ? '<a class="cross-compare" href="' + PREP[unit.id] + '">三版備課對照 →</a><br>' : '') +
     '<a class="cross-compare" href="compare.html?tab=unit&unit=' + encodeURIComponent(unit.id) + '">並排比較各版 →</a>';
 }
 
@@ -1297,6 +1300,11 @@ async function init() {
       var rx = await fetch('data/xuefu.json');
       if (rx.ok) { var xf = await rx.json(); DATA.xuefu = xf.items; DATA.xuefuGaps = xf.gaps; }
     } catch (e) { DATA.xuefu = []; }
+
+    try {
+      var rp = await fetch('data/prep.json');
+      if (rp.ok) PREP = await rp.json();
+    } catch (e) { PREP = {}; }
 
     fetch('data/exam_questions.json')
       .then(function(r) { return r.json(); })

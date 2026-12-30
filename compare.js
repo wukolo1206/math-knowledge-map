@@ -5,7 +5,7 @@
   var TABS = [['overview', '差異總覽'], ['transfer', '轉學銜接'], ['progress', '進度對照表'], ['unit', '單元比一比'], ['code', '查課綱']];
   var DEFAULTS = { tab: 'overview', only: '', from: 'kangxuan', to: 'hanlin', when: '5', grade: '3', diff: '', unit: '4u-u9-分數', code: 'N-3-14' };
   var st = {};
-  var main = document.getElementById('main');
+  var main = document.getElementById('main'), PREP = {}; // PREP：單元 → 備課對照頁
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function(c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function semTag(u) { return '<span class="sem s' + u.semester + '">' + Core.semName(Core.sem(u)) + '</span>'; }
@@ -126,6 +126,7 @@
       '<label>版本<select data-pick="ver">' + options(versionPairs(), ver) + '</select></label>' +
       '<label>年級<select data-pick="grade">' + options([1, 2, 3, 4, 5, 6].map(function(g) { return [g, g + ' 年級']; }), u.grade) + '</select></label>' +
       '<label>單元<select data-key="unit">' + options(units.map(function(x) { return [x.id, Core.semName(Core.sem(x)) + ' 第' + x.unit_number + '單元 ' + x.title]; }), u.id) + '</select></label>' + PRINT + '</div>' +
+      (PREP[u.id] ? '<p class="lead"><a class="tool" href="' + PREP[u.id] + '">看三版備課對照：核心概念、學生容易卡住的地方、備課提醒 →</a></p>' : '') +
       '<div class="scroll"><div class="cols" style="--n:' + total + '">' +
       row('', function(c) {
         return '<h3 class="ver">' + NAME[c.key] + '</h3><div class="main">' + list(c.units.map(function(x) {
@@ -210,9 +211,10 @@
   });
   window.addEventListener('popstate', function() { st = {}; read(); render(); });
 
-  Promise.all(Core.VERSIONS.map(function(v) {
-    return fetch(v.file).then(function(r) { return r.ok ? r.json() : []; }).catch(function() { return []; });
+  Promise.all(Core.VERSIONS.map(function(v) { return v.file; }).concat('data/prep.json').map(function(file) {
+    return fetch(file).then(function(r) { return r.ok ? r.json() : []; }).catch(function() { return []; });
   })).then(function(all) {
+    PREP = all.pop();
     var data = {}; Core.VERSIONS.forEach(function(v, i) { data[v.key] = all[i]; });
     if (all.filter(function(x) { return x.length; }).length < 2) { main.textContent = '資料讀取失敗，請重新整理再試一次。'; return; }
     C = Core.create(data); codes = C.codeIndex(); read(); render();
