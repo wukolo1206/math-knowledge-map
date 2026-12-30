@@ -5902,14 +5902,12 @@
     "partial": true,
     "skip": {
      "concepts": [
+      "相離和相遇問題",
       "追趕問題",
       "流水問題"
      ],
      "misconceptions": [],
-     "tools": [],
-     "unsure": [
-      "相離和相遇問題"
-     ]
+     "tools": []
     }
    }
   ],
@@ -6039,11 +6037,13 @@
     "partial": true,
     "skip": {
      "concepts": [
-      "平均速率問題",
-      "相離和相遇問題"
+      "平均速率問題"
      ],
      "misconceptions": [],
-     "tools": []
+     "tools": [],
+     "remarks": {
+      "相離和相遇問題": "翰林放在「追趕問題」這個活動裡：兩人反方向前進、面對面前進。"
+     }
     }
    }
   ],

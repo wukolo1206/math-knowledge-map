@@ -126,8 +126,8 @@ TEACH = {
         '5上U10': {'5u-u5': '扇形與圓心角'},
         '5下U1': {'5d-u5': '億以上的數 數的十進位結構'},
         '6上U8': {'6d-u5': '和差問題 組合問題'},
-        '6下U3': {'6d-u2': '平均速率問題 相離和相遇問題?'},
-        '6下U5': {'6d-u5': '年齡問題 雞兔問題', '6d-u2': '追趕問題 流水問題'},
+        '6下U3': {'6d-u2': '平均速率問題'},
+        '6下U5': {'6d-u5': '年齡問題 雞兔問題', '6d-u2': '相離和相遇問題 追趕問題 流水問題'},  # 2026-12-30 對過 115 下課本：反方向、相向前進都在 5-1
     },
     'nani': {
         '1上U7': {'1u-u5': '堆疊與分類 認識平面圖形', '1d-u3': '排圖形 分類活動'},
@@ -203,7 +203,8 @@ for uid, per in TEACH.items():
         if any(n.endswith('?') for n in marks):
             x['skip']['unsure'] = [n.rstrip('?') for n in marks if n.endswith('?')]
 # 同一個概念在這個版本教的範圍和康軒不同時，卡片上加的說明
-REMARK = {'hanlin': {('4上U2', '三四位數乘以三位數'): '翰林課本教三位數乘以三位數的直式；四位數乘以三位數只看到末尾有 0 的題目。'}, 'nani': {}}[PUB]
+REMARK = {'hanlin': {('4上U2', '三四位數乘以三位數'): '翰林課本教三位數乘以三位數的直式；四位數乘以三位數只看到末尾有 0 的題目。',
+                     ('6下U5', '相離和相遇問題'): '翰林放在「追趕問題」這個活動裡：兩人反方向前進、面對面前進。'}, 'nani': {}}[PUB]
 for (uid, name), note in REMARK.items():
     hits = [x for x in by[uid]['kx'] if 'skip' in x and name in {c['name'] for c in kx_by[x['id']]['concepts']} - set(x['skip']['concepts'])]
     assert len(hits) == 1, (uid, name)
