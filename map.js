@@ -758,9 +758,14 @@ function crossPairs(unit, other) {
     return (unit.kx || []).map(function(x) { return { unit: pubUnitById('kangxuan', x.id), partial: !!x.partial }; });
   }
   // 兩個都不是康軒：透過共同對到的康軒單元找；有一條兩邊都完整對到就不算部分
+  // 對到同一個康軒單元還不夠（康軒的「容量與重量」在別版是兩個單元），要有一樣的概念才算對應
+  function names(k, x) { return onlyTaught(k, x.skip).concepts.map(function(c) { return c.name; }); }
   var found = {}, out = [];
   (unit.kx || []).forEach(function(x) {
+    var k = pubUnitById('kangxuan', x.id), mine = names(k, x);
     unitsForKx(other, x.id).forEach(function(p) {
+      var theirs = names(k, p.unit.kx.filter(function(y) { return y.id === x.id; })[0]);
+      if (!mine.some(function(n) { return theirs.indexOf(n) >= 0; })) return;
       var partial = !!x.partial || p.partial;
       if (found[p.unit.id]) found[p.unit.id].partial = found[p.unit.id].partial && partial;
       else { found[p.unit.id] = { unit: p.unit, partial: partial }; out.push(found[p.unit.id]); }

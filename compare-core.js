@@ -25,6 +25,7 @@
     ['數量規律', '4d-u4-數量規律', 'hl-4b-u10', 'nn-4a-u7'],
     ['多位小數', '5u-u1-多位小數與加減', 'hl-5b-u1', 'nn-5b-u2'],
     ['折線圖', '5d-u5-大數與折線圖', 'hl-5a-u1', 'nn-5a-u1'],
+    ['扇形', '5u-u5-多邊形與扇形', 'hl-5a-u10', 'nn-5b-u4'],
     ['線對稱圖形', '5u-u7-線對稱圖形', 'hl-5b-u10', 'nn-5a-u5'],
     ['時間的乘除', '5d-u9-時間的乘除', 'hl-5b-u6', 'nn-5a-u9'],
     ['圓面積', '6u-u7-圓面積與扇形面積', 'hl-6b-u2', 'nn-6a-u4'],
@@ -65,6 +66,20 @@
     function toPivot(u) {
       return verOf[u.id] === PIVOT ? [u] : (u.kx || []).map(function(x) { return byId[x.id]; }).filter(Boolean);
     }
+    function link(u, p) { return (u.kx || []).filter(function(x) { return x.id === p.id; })[0]; }
+    // 康軒單元 p 裡，單元 u 有教的概念
+    function taught(u, p) {
+      var skip = verOf[u.id] === PIVOT ? null : (link(u, p) || {}).skip;
+      return (p.concepts || []).map(function(c) { return c.name; }).filter(function(n) { return !skip || skip.concepts.indexOf(n) < 0; });
+    }
+    // 對到同一個康軒單元還不夠（康軒的「容量與重量」在別版是兩個單元），要有一樣的概念才算對應
+    function shares(a, b) {
+      return toPivot(a).some(function(p) {
+        if (!link(b, p)) return false;
+        var t = taught(b, p);
+        return taught(a, p).some(function(n) { return t.indexOf(n) >= 0; });
+      });
+    }
     // 單元 u 在 ver 版的對應單元
     function counterparts(u, ver) {
       if (verOf[u.id] === ver) return [u];
@@ -72,7 +87,7 @@
       if (ver === PIVOT) return ps.slice().sort(order);
       var out = [];
       ps.forEach(function(p) { out = out.concat(inverse[ver][p.id] || []); });
-      return uniq(out).sort(order);
+      return uniq(out).filter(function(c) { return verOf[u.id] === PIVOT || shares(u, c); }).sort(order);
     }
 
     // 兩個單元是不是「只有部分內容相同」
@@ -186,7 +201,9 @@
     function tools(u) {
       var out = [];
       toPivot(u).forEach(function(p) {
+        var skip = p === u ? null : link(u, p).skip;  // 這個版本沒教的部分，教具不列
         (p.tools || []).forEach(function(t) {
+          if (skip && skip.tools.indexOf(t.url) >= 0) return;
           if (!out.some(function(o) { return o.url === t.url; })) out.push(t);
         });
       });
