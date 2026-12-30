@@ -10,27 +10,27 @@ srv=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(H,director
 threading.Thread(target=srv.serve_forever,daemon=True).start()
 B=f'http://127.0.0.1:{srv.server_address[1]}/'
 U={u['id']:(p,u) for p,f in (('kangxuan','units'),('hanlin','units_hanlin'),('nani','units_nani')) for u in json.loads((R/f'data/{f}.json').read_text('utf8'))}
-assert set(P)=={i for i,(p,u) in U.items() if u['grade']==4}
+assert set(P)=={i for i,(p,u) in U.items() if u['grade'] in (4,5)}
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1366,'height':768}); er=[]
     pg.on('pageerror',lambda e:er.append(str(e))); pg.on('response',lambda r:er.append(r.url) if r.status>=400 and 'favicon' not in r.url else None)
     links=set()
-    for f in sorted((R/'prep/g4').glob('*.html')):
+    for f in sorted((R/'prep').glob('g*/*.html')):
         for w in (1366,768,390):
-            pg.set_viewport_size({'width':w,'height':900}); pg.goto(B+'prep/g4/'+f.name)
+            pg.set_viewport_size({'width':w,'height':900}); pg.goto(B+f'prep/{f.parent.name}/{f.name}')
             r=pg.evaluate('''()=>[document.documentElement.scrollWidth,(document.body.innerText.match(/[{}_]|undefined|樣本/g)||[]).length,[...document.querySelectorAll(".grid>div,li,h1,h2,h3,h4,p")].filter(e=>e.scrollWidth>e.clientWidth+1).length,[...document.querySelectorAll("a[href^='#']")].filter(a=>!document.querySelector(a.hash)).length]''')
-            assert r[0]<=w and not any(r[1:]),(f.name,w,r); pg.screenshot(path=f'{S}/prep_{f.stem}_{w}.png')
+            assert r[0]<=w and not any(r[1:]),(f.name,w,r); pg.screenshot(path=f'{S}/prep_{f.parent.name}_{f.stem}_{w}.png')
         links|=set(pg.eval_on_selector_all('.head a','a=>a.map(x=>x.href)'))
-    assert len(links)==60
+    assert len(links)==120
     pg.set_viewport_size({'width':1366,'height':768})
     # 單元卡、單元比一比、對照頁三邊的連結都要接得起來
     for i,(pub,u) in U.items():
         if i in P or i in ('3u-u1','4u-u9-分數'):
             src=B+'index.html?'+('' if pub=='kangxuan' else f'pub={pub}&')+'unit='+quote(i)
             assert src in links,src
-    for i in ('4u-u9-分數','hl-4a-u8','nn-4b-u3'):
+    for i in ('4u-u9-分數','hl-4a-u8','nn-4b-u3','5d-u7-表面積','hl-5a-u5','nn-5b-u9'):
         pub=U[i][0]; pg.goto(B+'index.html?'+('' if pub=='kangxuan' else f'pub={pub}&')+'unit='+quote(i)); pg.wait_for_selector(f'a[href="{P[i]}"]'); pg.wait_for_timeout(700)
-        assert U[i][1]['title'] in pg.inner_text('.card-title'); pg.locator(f'a[href="{P[i]}"]').scroll_into_view_if_needed(); pg.screenshot(path=f'{S}/prep_card_{i[:2]}.png')
+        assert U[i][1]['title'] in pg.inner_text('.card-title'); pg.locator(f'a[href="{P[i]}"]').scroll_into_view_if_needed(); pg.screenshot(path=f'{S}/prep_card_{i[:5]}.png')
         pg.click(f'a[href="{P[i]}"]'); pg.wait_for_selector('section'); assert P[i] in pg.url and U[i][1]['title'] in pg.inner_text('#'+P[i].split('#')[1])
     pg.goto(B+'compare.html?tab=unit&unit=hl-4a-u8'); pg.wait_for_selector(f'a[href="{P["hl-4a-u8"]}"]'); pg.screenshot(path=f'{S}/prep_cmp.png')
     pg.goto(B+'compare.html?tab=unit&unit=hl-3a-u1'); pg.wait_for_selector('.cols'); assert not pg.locator('a[href^="prep/"]').count()
