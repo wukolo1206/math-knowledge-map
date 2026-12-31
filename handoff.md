@@ -1,13 +1,13 @@
 # 工作交接 — 2026-12-31（康軒六上 U3「數量關係」更正）
 
 ## 目前狀態
-活動改成圖形和數形的規律、和差積商不變、間隔問題。**只在電腦裡，還沒上線、沒 push。**
+活動改成圖形和數形的規律、和差積商不變、間隔問題。**GitHub 和校內都已上線，線上檔案和本機一致。**
 
 ## 本次驗證
 - `check-data-quality.js`、`check-g6a-completion-gap.js`、`check-all-completion-gaps.js`、`compare-core.test.js`、`e2e_prep.py`（163 個單元）、`e2e_xuefu.py`（215 個指標）、`e2e_compare.py` 通過；`prep/g6/relations.html` 三種寬度沒有超出，1366 寬的截圖看過。
 
 ## 下次接續
-1. 老師同意後上線（GitHub＋校內，要 VPN）；互動引導的 `book-map.js` 也要一起上線。
+1. 四～六年級三版對照一次一個主題送 Codex 審查，修好再送下一個（送之前先跟老師說送什麼）。
 2. 向老師要這個單元三個活動的課本頁碼，補進 `data/units.json` 的 activities 後重新產生。
 
 ## 注意事項
