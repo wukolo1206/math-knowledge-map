@@ -39,7 +39,7 @@ with sync_playwright() as p:
     print('課綱',len(cs)); pg.select_option('[data-key=code]','N-3-14'); shot('c4')
     pg.go_back(); print('上一頁',pg.input_value('[data-key=code]')); pg.go_forward()
     pg.locator('tbody a.unit').nth(1).click(); pg.wait_for_selector('.cross-item'); pg.wait_for_timeout(600); print('到地圖',pg.inner_text('.card-title'),pg.url)
-    pg.screenshot(path=S+'/c5.png'); pg.click('.cross-compare'); pg.wait_for_selector('.cols'); print(pg.url)
+    pg.screenshot(path=S+'/c5.png'); pg.click('.cross-compare[href^="compare.html"]'); pg.wait_for_selector('.cols'); print(pg.url)
     # 地圖：三版逐張卡點開
     ds=pg.evaluate("Promise.all(['units','units_hanlin','units_nani'].map(f=>fetch('data/'+f+'.json').then(r=>r.json()))).then(a=>a.map(d=>d.map(u=>u.id)))")
     for pub,idl in zip(('kangxuan','hanlin','nani'),ds):
