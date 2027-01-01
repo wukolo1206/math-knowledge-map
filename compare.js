@@ -57,7 +57,7 @@
           return '<tr><td>' + semTag(n.unit) + ' <strong>' + esc(n.unit.title) + '</strong></td><td class="say">' + esc(n.text) + '</td>' +
             n.cols.map(function(c) { return '<td>' + list(c.prerequisites.map(function(u) { return unitLink(u); })) + '</td>'; }).join('') + go2(n.unit) + '</tr>';
         })) : '<div class="none">' + who + '沒有舉例，請到「單元比一比」查。</div>') +
-      '<p class="note">康軒是 114 學年教冊，翰林、南一是 115 學年教師手冊。各版單元的對應是依單元名稱、課綱和手冊整理的，不是出版社提供，正式引用前請翻課本確認。手冊沒有列出的先備，不代表不需要先會。</p>';
+      '<p class="note">康軒是 114 學年教冊（上學期的課本頁碼已改成 115 學年），翰林、南一是 115 學年教師手冊。各版單元的對應是依單元名稱、課綱和手冊整理的，不是出版社提供，正式引用前請翻課本確認。手冊沒有列出的先備，不代表不需要先會。</p>';
   }
 
   // ── 轉學銜接 ──
