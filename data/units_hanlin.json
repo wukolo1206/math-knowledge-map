@@ -2435,7 +2435,13 @@
    }
   ],
   "source": "翰林115學年 3上教師手冊 p.79",
-  "corrections": []
+  "corrections": [],
+  "hide_relations": [
+   [
+    "公升與毫升關係",
+    "公斤公克換算"
+   ]
+  ]
  },
  {
   "id": "hl-3a-u8",

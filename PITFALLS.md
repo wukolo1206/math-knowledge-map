@@ -60,4 +60,4 @@
 - 現象：「3u-u1 概念銜接數量應為 6」。
 - 原因：補別的年級時，在 `relations.csv` 加了跨年級銜接，只同步了那個年級，三上的單元卡少 8 條。
 - 處理：只補 `units.json` 缺的 `concept_relations`，不重跑 `sync-g3a-concepts.js`（會蓋掉後來改過的內容）。
-- 未修：其他年級用概念名稱比對，還有 40 個單元、68 條總表有而單元卡沒有，可能是漏補，也可能是名稱不同，要逐條看。
+- 其他年級同樣漏了 68 條，同日補完。以後改 `relations.csv`，要跑 `node scripts/check-relations-sync.js`，再重產翰林、南一（`build_units_version.py hanlin`、`nani`），先後相反的才會隱藏。
